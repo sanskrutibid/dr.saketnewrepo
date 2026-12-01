@@ -1,0 +1,140 @@
+<div class="container mt-5 pt-5">
+
+  <h1 class="text-center p-4 text-uppercase h2">Clinic Gallery</h1>
+
+
+  <!-- =========================================================
+       POST IMAGES
+       ========================================================= -->
+
+  <div class="row g-4">
+
+    <div class="row my-2">
+
+      <div
+        class="col-12 col-md-4 mb-4"
+        *ngFor="let item of post">
+
+        <div class="gallery-item shadow-sm rounded overflow-hidden">
+
+          <!-- Show Image -->
+          <img
+            *ngIf="item.type === 'image'"
+            [src]="item.url"
+            [alt]="item.alt"
+            [title]="item.title"
+            class="img-fluid w-100 h-75" />
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <hr>
+
+
+  <!-- =========================================================
+       GALLERY IMAGES
+       ========================================================= -->
+
+  <div class="row g-4 my-2">
+
+    <div
+      class="col-sm-6 col-md-4 col-lg-3"
+      *ngFor="let item of gallery">
+
+      <div class="gallery-item shadow-sm rounded overflow-hidden">
+
+        <!-- Show Image -->
+        <img
+          *ngIf="item.type === 'image'"
+          [src]="item.url"
+          [alt]="item.alt"
+          [title]="item.title"
+          class="img-fluid w-100" />
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <hr>
+
+
+  <!-- =========================================================
+       OLD DYNAMIC VIDEO SECTION
+       COMMENTED OUT - NOT REMOVED
+       ========================================================= -->
+
+  <!--
+
+  <div class="row my-5">
+
+    <div
+      class="col-12 col-md-6 mb-4"
+      *ngFor="let item of vedio">
+
+      <div
+        *ngIf="item.type === 'video'"
+        class="gallery-item shadow-sm rounded overflow-hidden ratio ratio-16x9">
+
+        <video
+          controls
+          preload="metadata"
+          class="w-100 h-100"
+          style="object-fit: cover;">
+
+          <source
+            [src]="item.url"
+            type="video/mp4" />
+
+          Your browser does not support the video tag.
+
+        </video>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  -->
+
+
+  <!-- VIDEO SECTION HIDDEN (commented out because the video does not play).
+       To show it again, remove this comment wrapper.
+
+  <div class="row my-5">
+
+    <div class="col-12 col-md-6 mb-4" *ngFor="let item of vedio">
+
+      <div class="gallery-item shadow-sm rounded overflow-hidden ratio ratio-16x9">
+
+        <video
+          controls
+          playsinline
+          preload="metadata"
+          class="w-100 h-100"
+          style="object-fit: cover; background: #000;">
+
+          <source [src]="item.url" type="video/mp4" />
+
+          Your browser does not support the video tag.
+
+        </video>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  -->
+
+</div>

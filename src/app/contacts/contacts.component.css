@@ -1,0 +1,45 @@
+.card {
+  border-radius: 1rem;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-title {
+  font-weight: 600;
+}
+
+form input,
+form textarea {
+  border-radius: 0.5rem;
+  border: 1px solid #ccc;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+form button {
+  border-radius: 0.5rem;
+}
+
+.shadow {
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+}
+
+.contact-heading {
+   background: linear-gradient(to right,#004694, #d92027); /* red to blue */
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  font-size: 2.5rem;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  margin: 0 auto;
+  width: 100%;
+}
+

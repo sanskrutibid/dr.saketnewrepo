@@ -1,0 +1,60 @@
+<!-- Banner Section --> 
+<section class="blog-hero-banner text-white py-5 position-relative"> 
+  <div class="container text-center py-4"> 
+    <span class="badge bg-light text-primary px-4 py-2 rounded-pill fw-bold mb-3 blog-hero-badge"> 
+      Health Articles & Patient Guides 
+    </span> 
+    <h1 class="display-4 fw-bold mb-3">Orthopaedic Health Articles</h1> 
+    <p class="lead mx-auto text-light opacity-90" style="max-width: 750px;"> 
+      Explore expert insights, medical treatment guides, and recovery tips written by Dr. Saket Mundhada, Orthopaedic & Joint Replacement Specialist in Nagpur. 
+    </p> 
+  </div> 
+</section> 
+ 
+<!-- Blog Listing Grid --> 
+<section class="py-5 bg-light"> 
+  <div class="container"> 
+    <div class="row g-4 align-items-stretch"> 
+      <div class="col-lg-4 col-md-6" *ngFor="let blog of blogs"> 
+        <div class="card blog-card h-100 border-0 shadow-sm rounded-4 overflow-hidden d-flex flex-column"> 
+          <!-- Card Image Container --> 
+          <div class="blog-image-wrapper position-relative overflow-hidden"> 
+            <img [src]="blog.image" [alt]="blog.title" class="card-img-top blog-card-img" /> 
+            <span class="badge bg-primary position-absolute top-0 start-0 m-3 px-3 py-2 rounded-pill font-sm shadow-sm"> 
+              {{ blog.category }} 
+            </span> 
+          </div> 
+ 
+          <!-- Card Body --> 
+          <div class="card-body p-4 d-flex flex-column"> 
+            <!-- Meta Details --> 
+            <div class="d-flex flex-wrap align-items-center text-muted small mb-3 gap-3 blog-meta"> 
+              <span><i class="far fa-calendar me-1"></i> {{ blog.date }}</span> 
+              <span><i class="far fa-clock me-1"></i> {{ blog.readTime }}</span> 
+            </div> 
+ 
+            <!-- Blog Title --> 
+            <h2 class="card-title fw-bold text-dark mb-3 line-clamp-2 title-hover h5 blog-title"> 
+              <a [routerLink]="['/', blogService.getBlogSlug(blog)]" class="text-decoration-none text-dark"> 
+                {{ blog.title }} 
+              </a> 
+            </h2> 
+ 
+            <!-- Short Description --> 
+            <p class="card-text text-secondary line-clamp-3 mb-4 flex-grow-1 blog-desc"> 
+              {{ blog.shortDescription }} 
+            </p> 
+ 
+            <!-- Read More Link / Button --> 
+            <div class="mt-auto pt-3 border-top d-flex align-items-center justify-content-between"> 
+              <span class="small text-muted fw-medium"><i class="fas fa-circle-user me-1"></i> {{ blog.author }}</span> 
+              <a [routerLink]="['/', blogService.getBlogSlug(blog)]" class="btn btn-outline-primary rounded-pill px-3 py-1 btn-sm fw-semibold read-more-btn"> 
+                Read More <i class="fas fa-arrow-right ms-1"></i> 
+              </a> 
+            </div> 
+          </div> 
+        </div> 
+      </div> 
+    </div> 
+  </div> 
+</section>

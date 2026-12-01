@@ -1,0 +1,11 @@
+:host {
+  display: block;
+  overflow-x: hidden;
+  width: 100%;
+  position: relative;
+}
+
+.main-content {
+  padding-top: 100px;
+  min-height: 80vh;
+}

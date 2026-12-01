@@ -1,0 +1,87 @@
+<div class="appointment-wrapper">
+  <div class="appointment-overlay"></div>
+  <section class="appointment-section mt-5 py-5 position-relative">
+    <div class="container position-relative">
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="card overflow-hidden">
+            <div class="row g-0">
+           <div class="col-md-5 left-card card-left d-flex flex-column justify-content-center p-5">
+                <div>
+                  <h1 class="h2">Book an appointment with Dr. Saket Mundhada</h1>
+                  <p class="mb-3"><strong>Orthopedic Specialist</strong></p>
+                  <p>Book an appointment for expert orthopedic consultation with Dr. Saket Mundhada. Providing compassionate care and advanced treatments for bones, joints, and injuries.</p>
+                  <hr class="text-white"/>
+                  <p><strong>Call:</strong> +91 8518881929</p>
+                  <p><strong>Email:</strong>dr.saketmundhada38&#64;gmail.com</p>
+                </div>
+              </div>
+              <div class="col-md-7 p-4 p-lg-5">
+                <h2 class="mb-4 h4">Appointment Form</h2>
+              <form #appointmentForm="ngForm" (ngSubmit)="sendWhatsApp(appointmentForm)">
+  <div class="row g-3 mb-3">
+    <div class="col-md-6">
+      <input type="text" class="form-control" placeholder="Full Name"
+             [(ngModel)]="formData.fullName" name="fullName" #fullNameRef="ngModel" required />
+      <div *ngIf="fullNameRef.invalid && fullNameRef.touched" class="text-danger small mt-1">
+        Full Name is required.
+      </div>
+    </div>
+    <div class="col-md-6">
+      <input type="email" class="form-control" placeholder="Email Address"
+             [(ngModel)]="formData.email" name="email" #emailRef="ngModel" required email />
+      <div *ngIf="emailRef.invalid && emailRef.touched" class="text-danger small mt-1">
+        <div *ngIf="emailRef.errors?.['required']">Email is required.</div>
+        <div *ngIf="emailRef.errors?.['email']">Enter a valid email.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row g-3 mb-3">
+    <div class="col-md-6">
+      <input type="tel" class="form-control" placeholder="Phone Number"
+             [(ngModel)]="formData.phone" name="phone" #phoneRef="ngModel" required pattern="^[0-9]{10}$" />
+      <div *ngIf="phoneRef.invalid && phoneRef.touched" class="text-danger small mt-1">
+        <div *ngIf="phoneRef.errors?.['required']">Phone number is required.</div>
+        <div *ngIf="phoneRef.errors?.['pattern']">Enter a valid 10-digit phone number.</div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <input type="date" class="form-control"
+             [(ngModel)]="formData.date" name="date" #dateRef="ngModel" required />
+      <div *ngIf="dateRef.invalid && dateRef.touched" class="text-danger small mt-1">
+        Appointment date is required.
+      </div>
+    </div>
+  </div>
+
+  <div class="mb-3">
+    <select class="form-select" [(ngModel)]="formData.department" name="department" #deptRef="ngModel" required>
+      <option selected disabled value="">Select Department</option>
+      <option>Orthopedics</option>
+      <option>Joint Replacement</option>
+      <option>Spine Consultation</option>
+      <option>Sports Injury</option>
+    </select>
+    <div *ngIf="deptRef.invalid && deptRef.touched" class="text-danger small mt-1">
+      Department selection is required.
+    </div>
+  </div>
+
+  <div class="mb-3">
+    <textarea class="form-control" rows="3" placeholder="Symptoms or Message"
+              [(ngModel)]="formData.message" name="message"></textarea>
+  </div>
+
+  <button type="submit" class="btn btn-primary w-100">Confirm Appointment</button>
+</form>
+
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>

@@ -1,0 +1,125 @@
+.knee-specialist-page {
+  background-color: #f8fafc;
+}
+
+/* Hero Section */
+.hero-banner {
+  background: linear-gradient(135deg, #06182e 0%, #0c4396 50%, #0d6efd 100%);
+  position: relative;
+  min-height: 480px;
+  margin-top: 56px;
+  overflow: hidden;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 80% 30%, rgba(13, 110, 253, 0.3) 0%, transparent 60%);
+  z-index: 1;
+}
+
+.hero-title {
+  letter-spacing: -0.5px;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.hero-subtitle {
+  line-height: 1.6;
+}
+
+.hero-image-card {
+  max-width: 380px;
+  z-index: 2;
+}
+
+.hero-img-backdrop {
+  position: absolute;
+  top: 15%;
+  left: 10%;
+  width: 80%;
+  height: 80%;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  filter: blur(40px);
+  z-index: -1;
+}
+
+.hero-doctor-img {
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+  filter: drop-shadow(0 15px 25px rgba(0, 0, 0, 0.4));
+  transition: transform 0.4s ease;
+}
+
+.hero-doctor-img:hover {
+  transform: scale(1.02);
+}
+
+.hero-badge-floating {
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  z-index: 3;
+}
+
+.bg-gradient-primary {
+  background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+}
+
+.max-w-700 {
+  max-width: 700px;
+}
+
+.max-w-800 {
+  max-width: 800px;
+}
+
+.area-chip {
+  transition: all 0.25s ease-in-out;
+  cursor: pointer;
+}
+
+.area-chip:hover {
+  transform: translateY(-3px);
+  border-color: #0d6efd !important;
+  box-shadow: 0 4px 12px rgba(13, 110, 253, 0.15) !important;
+}
+
+.step-card {
+  transition: transform 0.25s ease;
+}
+
+.step-card:hover {
+  transform: translateY(-4px);
+}
+
+.step-number {
+  width: 40px;
+  height: 40px;
+  font-size: 1.1rem;
+}
+
+.faq-button {
+  cursor: pointer;
+  outline: none;
+  font-size: 1.05rem;
+  color: #1e293b;
+  transition: background-color 0.2s ease;
+}
+
+.faq-button:hover {
+  background-color: #f1f5f9 !important;
+}
+
+.faq-answer {
+  line-height: 1.6;
+  font-size: 0.98rem;
+}
+
+.active-area-chip {
+  background-color: #0d6efd !important;
+  color: #ffffff !important;
+  border-color: #0d6efd !important;
+  box-shadow: 0 4px 14px rgba(13, 110, 253, 0.35) !important;
+  transform: translateY(-2px);
+}

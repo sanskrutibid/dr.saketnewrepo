@@ -1,0 +1,43 @@
+.location-section {
+  min-height: 80vh;
+}
+
+.location-banner-section {
+  background: url('/assets/images/knee/image-14.jpg') no-repeat center center;
+  background-size: cover;
+  position: relative;
+  padding: 120px 0 80px 0;
+  margin-top: 56px;
+}
+
+.location-banner-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(13, 27, 62, 0.9), rgba(13, 110, 253, 0.8));
+  z-index: 1;
+}
+
+.location-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+}
+
+.location-content h1 {
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+.max-w-700 {
+  max-width: 700px;
+}
+
+.location-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.location-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12) !important;
+}

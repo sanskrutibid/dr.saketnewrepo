@@ -1,0 +1,148 @@
+/* Main container styling */
+.container-fluid {
+    background-color: #f8f9fa;
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+  
+  /* Vertical tab styling */
+  .nav-pills {
+    border-right: 2px solid #ddd;
+  }
+  
+  .nav-pills .nav-link {
+    border-radius: 0;
+    padding: 15px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #5a5a5a;
+  }
+  
+  .nav-pills .nav-link.active {
+    background-color: #ee253f;
+    color: #fff;
+    border-color: #007bff;
+  }
+  
+  .nav-pills .nav-item + .nav-item {
+    margin-top: 10px;
+  }
+  
+  /* Tab content area */
+  .tab-content {
+    border-radius: 8px;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ddd;
+  }
+  
+  /* Title & Description */
+  h3.text-primary {
+    font-size: 1.75rem;
+    font-weight: bold;
+  }
+  
+  p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #555;
+  }
+  
+  /* Video Styling */
+  .ratio {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+  
+  /* Section Styling */
+  .mb-3 {
+    margin-bottom: 1.5rem;
+  }
+  
+  .fw-semibold {
+    font-weight: 600;
+  }
+  
+  .text-secondary {
+    color: #6c757d;
+  }
+  
+  /* Types and Benefits List */
+  ul.list-unstyled {
+    padding-left: 20px;
+  }
+  
+  ul {
+    list-style-type: none;
+    padding-left: 0;
+  }
+  
+  li {
+    font-size: 1rem;
+    margin-bottom: 10px;
+  }
+  
+  li::before {
+    font-size: 1.2rem;
+    color: #007bff;
+  }
+  
+  ul li i {
+    color: #28a745;
+  }
+  
+  .text-danger {
+    color: #dc3545;
+  }
+  
+  .text-success {
+    color: #28a745;
+  }
+  
+  /* Image Styling */
+  img.img-fluid {
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  }
+  
+  .row.text-center {
+    text-align: center;
+  }
+  
+  /* Responsive Adjustments */
+  @media (max-width: 768px) {
+    .nav-pills {
+      border-right: none;
+      border-bottom: 2px solid #ddd;
+    }
+  
+    .col-md-3,
+    .col-md-9 {
+      width: 100%;
+      padding-right: 0;
+      padding-left: 0;
+    }
+  
+    .tab-content {
+      padding: 10px;
+    }
+  }
+
+  .nav-link i {
+    font-size: 1.2rem; /* Increase size */
+    color: #007bff; /* Change icon color */
+  }
+  
+  /* Add space between icon and text */
+  .nav-link i {
+    margin-right: 8px;
+  }
+  

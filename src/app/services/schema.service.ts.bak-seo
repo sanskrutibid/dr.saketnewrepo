@@ -1,0 +1,273 @@
+// schema.service.ts  -  JSON-LD structured data (Physician + Clinic + Breadcrumb + WebPage)
+// app.component.ts mein pehle se: this.schema.init();
+import { Inject, Injectable } from '@angular/core';
+import { DOCUMENT } from '@angular/common';
+import { Router, NavigationEnd } from '@angular/router';
+import { filter } from 'rxjs/operators';
+
+// ================== YAHAN DATA BADLO ==================
+const SITE = 'https://drsaketmundhada.com';
+const LOGO_IMAGE = `${SITE}/assets/og/dr-saket-mundhada.jpg`;
+
+const DOCTOR = {
+  name: 'Dr. Saket Mundhada',
+  phone: '+91 85188 81929',
+  specialty: 'Orthopedic',
+  degrees: 'MBBS, MS Orthopaedics (KEM Mumbai), FARS',
+  description:
+    'Orthopaedic and joint replacement surgeon in Nagpur with 13+ years of experience, 2,000+ joint replacements and 800+ arthroscopies.',
+  knowsAbout: [
+    'Knee replacement',
+    'Hip replacement',
+    'Shoulder surgery',
+    'Arthroscopy',
+    'ACL reconstruction',
+    'Sports injuries',
+    'Deformity correction',
+    'PRP and regenerative medicine'
+  ]
+};
+
+const CLINIC = {
+  name: 'SMC Orthopaedic SuperSpeciality Centre',
+  street: 'Model Mill Square, Ganeshpeth',
+  city: 'Nagpur',
+  state: 'Maharashtra',
+  postalCode: '440018', // !! verify karo
+  country: 'IN',
+  days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+  opens: '11:00',
+  closes: '16:00'
+};
+
+// Social / directory profile links (sahi URLs ho to hi daalo, warna khali chhodo)
+const SAME_AS: string[] = [
+  // 'https://www.facebook.com/....',
+  // 'https://www.instagram.com/....',
+  // 'https://g.page/....',
+];
+// ======================================================
+
+const ID_DOCTOR = `${SITE}/#physician`;
+const ID_CLINIC = `${SITE}/#clinic`;
+const ID_WEBSITE = `${SITE}/#website`;
+
+@Injectable({
+  providedIn: 'root'
+})
+export class SchemaService {
+  private readonly SCRIPT_ATTR = 'data-seo-schema';
+
+  // blog-detail component ne jo post bheji (blogPost() se)
+  private blog: { path: string; json: any } | null = null;
+
+  constructor(
+    private router: Router,
+    @Inject(DOCUMENT) private document: Document
+  ) {}
+
+  /** AppComponent ke constructor mein ek baar call hota hai */
+  init(): void {
+    this.router.events
+      .pipe(filter((e): e is NavigationEnd => e instanceof NavigationEnd))
+      .subscribe(e => this.update(e.urlAfterRedirects));
+
+    this.update(this.router.url);
+  }
+
+  private update(url: string): void {
+    const path = url.split('?')[0].split('#')[0].replace(/\/+$/, '') || '/';
+    const pageUrl = path === '/' ? `${SITE}/` : `${SITE}${path}`;
+
+    const graph: any[] = [this.physician(), this.clinic(), this.website()];
+    graph.push(this.webPage(path, pageUrl));
+
+    const crumbs = this.breadcrumb(path, pageUrl);
+    if (crumbs) graph.push(crumbs);
+
+    if (this.blog && this.blog.path === path) graph.push(this.blog.json);
+
+    this.write({ '@context': 'https://schema.org', '@graph': graph });
+  }
+
+  /**
+   * blog-detail.component.ts se call hota hai jab post load ho jaye.
+   * Saari fields optional hain, jo ho wahi bhejo.
+   *   this.schema.blogPost({ slug, title, description, image, datePublished, dateModified });
+   */
+  blogPost(p: {
+    slug?: string;
+    path?: string;
+    title?: string;
+    headline?: string;
+    description?: string;
+    excerpt?: string;
+    image?: string;
+    datePublished?: string;
+    date?: string;
+    dateModified?: string;
+    [key: string]: any;
+  }): void {
+    const path = p.path || (p.slug ? `/blog/${p.slug}` : this.router.url.split('?')[0].split('#')[0].replace(/\/+$/, ''));
+    const pageUrl = `${SITE}${path}`;
+    const published = p.datePublished || p.date;
+
+    const article: any = {
+      '@type': 'BlogPosting',
+      '@id': `${pageUrl}#article`,
+      mainEntityOfPage: { '@id': `${pageUrl}#webpage` },
+      headline: (p.headline || p.title || this.document.title || '').slice(0, 110),
+      description: p.description || p.excerpt || '',
+      image: p.image || LOGO_IMAGE,
+      author: { '@id': ID_DOCTOR },
+      publisher: { '@id': ID_DOCTOR },
+      inLanguage: 'en-IN'
+    };
+    if (published) article.datePublished = published;
+    if (p.dateModified || published) article.dateModified = p.dateModified || published;
+
+    this.blog = { path, json: article };
+    this.update(path);
+  }
+
+  // ---------------- Schema blocks ----------------
+
+  private physician(): any {
+    const data: any = {
+      '@type': 'Physician',
+      '@id': ID_DOCTOR,
+      name: DOCTOR.name,
+      url: `${SITE}/`,
+      image: LOGO_IMAGE,
+      telephone: DOCTOR.phone,
+      description: DOCTOR.description,
+      medicalSpecialty: DOCTOR.specialty,
+      knowsAbout: DOCTOR.knowsAbout,
+      hasCredential: DOCTOR.degrees,
+      areaServed: { '@type': 'City', name: CLINIC.city },
+      worksFor: { '@id': ID_CLINIC }
+    };
+    if (SAME_AS.length) data.sameAs = SAME_AS;
+    return data;
+  }
+
+  private clinic(): any {
+    return {
+      '@type': ['MedicalClinic', 'LocalBusiness'],
+      '@id': ID_CLINIC,
+      name: CLINIC.name,
+      url: `${SITE}/`,
+      image: LOGO_IMAGE,
+      telephone: DOCTOR.phone,
+      medicalSpecialty: DOCTOR.specialty,
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: CLINIC.street,
+        addressLocality: CLINIC.city,
+        addressRegion: CLINIC.state,
+        postalCode: CLINIC.postalCode,
+        addressCountry: CLINIC.country
+      },
+      openingHoursSpecification: [
+        {
+          '@type': 'OpeningHoursSpecification',
+          dayOfWeek: CLINIC.days,
+          opens: CLINIC.opens,
+          closes: CLINIC.closes
+        }
+      ],
+      employee: { '@id': ID_DOCTOR }
+    };
+  }
+
+  private website(): any {
+    return {
+      '@type': 'WebSite',
+      '@id': ID_WEBSITE,
+      url: `${SITE}/`,
+      name: DOCTOR.name,
+      inLanguage: 'en-IN',
+      publisher: { '@id': ID_DOCTOR }
+    };
+  }
+
+  private webPage(path: string, pageUrl: string): any {
+    const lastSeg = path.split('/').pop() || '';
+    const isService = this.isServiceSlug(lastSeg, path);
+
+    const page: any = {
+      '@type': isService ? 'MedicalWebPage' : 'WebPage',
+      '@id': `${pageUrl}#webpage`,
+      url: pageUrl,
+      name: this.document.title,
+      isPartOf: { '@id': ID_WEBSITE },
+      about: { '@id': ID_DOCTOR },
+      inLanguage: 'en-IN'
+    };
+
+    if (isService) {
+      page.about = { '@type': 'MedicalProcedure', name: this.nameFromSlug(lastSeg) };
+      page.mainEntity = { '@id': ID_DOCTOR };
+    }
+    return page;
+  }
+
+  private breadcrumb(path: string, pageUrl: string): any | null {
+    if (path === '/') return null;
+
+    const segs = path.split('/').filter(Boolean);
+    const items: any[] = [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` }
+    ];
+
+    let acc = '';
+    segs.forEach((seg, i) => {
+      acc += `/${seg}`;
+      items.push({
+        '@type': 'ListItem',
+        position: i + 2,
+        name: this.nameFromSlug(seg),
+        item: `${SITE}${acc}`
+      });
+    });
+
+    return {
+      '@type': 'BreadcrumbList',
+      '@id': `${pageUrl}#breadcrumb`,
+      itemListElement: items
+    };
+  }
+
+  // ---------------- Helpers ----------------
+
+  // Service page: URL ka aakhri hissa "-in-nagpur" par khatam ho (aur blog na ho)
+  private isServiceSlug(slug: string, path: string): boolean {
+    return !path.startsWith('/blog') && slug.endsWith('-in-nagpur');
+  }
+
+  private nameFromSlug(slug: string): string {
+    return slug
+      .replace(/-in-nagpur$/, '')
+      .replace(/-treatment$/, '')
+      .split('-')
+      .map(w =>
+        /^(acl|pcl|hto|prp|gfc|avn|slap|goldic)$/i.test(w)
+          ? w.toUpperCase()
+          : w.charAt(0).toUpperCase() + w.slice(1)
+      )
+      .join(' ');
+  }
+
+  /** Purana schema hata kar naya <script type="application/ld+json"> lagata hai */
+  private write(json: object): void {
+    this.document.head
+      .querySelectorAll(`script[${this.SCRIPT_ATTR}]`)
+      .forEach(el => el.remove());
+
+    const script = this.document.createElement('script');
+    script.type = 'application/ld+json';
+    script.setAttribute(this.SCRIPT_ATTR, 'true');
+    script.text = JSON.stringify(json);
+    this.document.head.appendChild(script);
+  }
+}

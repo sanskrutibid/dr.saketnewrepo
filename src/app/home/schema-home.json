@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://drsaketmundhada.com/#website",
+      "name": "Dr. Saket Mundhada",
+      "url": "https://drsaketmundhada.com/",
+      "inLanguage": "en-IN",
+      "publisher": { "@id": "https://drsaketmundhada.com/#physician" }
+    },
+    {
+      "@type": "Physician",
+      "@id": "https://drsaketmundhada.com/#physician",
+      "name": "Dr. Saket Mundhada",
+      "alternateName": ["Dr. Saket G. Mundhada", "Dr. Saket Ghanshyam Mundhada"],
+      "jobTitle": "Orthopaedic and Joint Replacement Surgeon",
+      "url": "https://drsaketmundhada.com/",
+      "image": "https://drsaketmundhada.com/assets/images/dr.png",
+      "telephone": "+918518881929",
+      "description": "Orthopaedic and joint replacement surgeon in Nagpur with over 13 years of practice. MBBS, MS Orthopaedics (KEM Mumbai), FARS. Knee, hip and shoulder replacement, arthroscopy, sports injuries and trauma.",
+      "medicalSpecialty": "https://schema.org/Orthopedic",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Seth G.S. Medical College and KEM Hospital, Mumbai"
+      },
+      "hasCredential": [
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "MBBS" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "MS (Orthopaedics)" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "fellowship", "name": "FARS" }
+      ],
+      "knowsAbout": [
+        "Knee replacement",
+        "Hip replacement",
+        "Shoulder replacement",
+        "Arthroscopy",
+        "ACL reconstruction",
+        "Sports injuries",
+        "Fracture and trauma surgery",
+        "Regenerative medicine"
+      ],
+      "hospitalAffiliation": {
+        "@type": "Hospital",
+        "name": "NSH Hospital, Nagpur"
+      },
+      "worksFor": { "@id": "https://drsaketmundhada.com/#clinic" },
+      "areaServed": { "@type": "City", "name": "Nagpur" },
+      "sameAs": [
+        "https://www.facebook.com/drsaketmundhada",
+        "https://www.instagram.com/dr.saketmundhada/",
+        "https://www.linkedin.com/in/drsaketmundhada",
+        "https://www.youtube.com/@drsaket.mundhada"
+      ]
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://drsaketmundhada.com/#clinic",
+      "name": "SMC Orthopaedic SuperSpeciality Centre",
+      "description": "Orthopaedic clinic of Dr. Saket Mundhada for joint replacement, arthroscopy and sports injury, in Ganeshpeth, Nagpur.",
+      "url": "https://drsaketmundhada.com/location",
+      "image": "https://drsaketmundhada.com/assets/images/Image-6.jpeg",
+      "telephone": "+918518881929",
+      "medicalSpecialty": "https://schema.org/Orthopedic",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Model Mill Square, opposite Gajanan Mandir, near Ganeshpeth Police Station, Ganeshpeth",
+        "addressLocality": "Nagpur",
+        "addressRegion": "Maharashtra",
+        "addressCountry": "IN"
+      },
+      "hasMap": "https://share.google/sYzM2EYU3IbWPWU1R",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "17:00",
+        "closes": "20:30"
+      },
+      "employee": { "@id": "https://drsaketmundhada.com/#physician" }
+    }
+  ]
+}

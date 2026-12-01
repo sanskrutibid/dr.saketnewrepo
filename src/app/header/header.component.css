@@ -1,0 +1,233 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: 'Alevia', 'Montserrat', sans-serif;
+}
+
+body {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+.header-wrapper {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 999; /* Make sure it's above all other content */
+    transition: all 0.3s ease-in-out;
+}
+
+.header-wrapper .nabvar {
+    -webkit-transition: all .2s linear;
+    -o-transition: all .2s linear;
+    transition: all .2s linear;
+    background: white;
+    color: black;
+    height: 50px;
+}
+
+.header-value {
+    padding-top: 50px;
+    height: 120px;
+}
+
+.navbar-nav {
+    background-color: white;
+}
+
+.header-wrapper .nabvar ul {
+    color: white;
+}
+
+.header-wrapper .navbar-brand img {
+    max-width: 200px;
+    height: auto;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.header-wrapper .navbar-toggler {
+    border: 0;
+    color: black;
+    margin-right: 40px;
+    background: white;
+}
+
+.header-wrapper .navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.header-wrapper .nav-item {
+    margin: 0 10px;
+}
+
+/* ============================================================
+   NAV LINK HIGHLIGHT
+   - Normal link: black, no underline
+   - Current page (Angular adds .active): blue, bold, underline
+   - Hover preview: only on devices that really have a mouse
+     (on phones/tablets a tapped link would otherwise stay
+      highlighted because :hover "sticks")
+   ============================================================ */
+.header-wrapper .nav-item .nav-link {
+    position: relative;
+    font-size: 20px;
+    font-weight: 500;
+    color: black;
+    display: inline-block;
+    text-decoration: none;
+    outline: none;
+    box-shadow: none;
+}
+
+/* underline bar (hidden by default) */
+.header-wrapper .nav-item .nav-link::after {
+    position: absolute;
+    content: '';
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: blue;
+    transition: 0.3s;
+}
+
+/* CURRENT PAGE ONLY */
+.header-wrapper .nav-item .nav-link.active {
+    color: blue;
+    font-weight: bold;
+}
+
+.header-wrapper .nav-item .nav-link.active::after {
+    width: 100%;
+}
+
+/* Hover preview – only real mouse devices, never on the active link */
+@media (hover: hover) and (pointer: fine) {
+    .header-wrapper .nav-item .nav-link:not(.active):hover {
+        color: blue;
+    }
+
+    .header-wrapper .nav-item .nav-link:not(.active):hover::after {
+        width: 100%;
+    }
+}
+
+/* Clicked/focused links must not stay highlighted after you leave the page */
+.header-wrapper .nav-item .nav-link:not(.active):focus,
+.header-wrapper .nav-item .nav-link:not(.active):active {
+    color: black;
+    font-weight: 500;
+}
+
+.header-wrapper .nav-item .nav-link:not(.active):focus::after,
+.header-wrapper .nav-item .nav-link:not(.active):active::after {
+    width: 0;
+}
+
+/* For larger screens */
+/* Desktop: the mega menu is centred on the screen, not on the "Services" link.
+   The Services item stops being the positioning parent, so the menu is placed
+   against the (full-width, fixed) navbar instead. */
+@media (min-width: 993px) {
+    .header-wrapper .services-item.dropdown {
+        position: static;
+    }
+
+    .dropdown-menu.dropdown-large {
+        left: 50% !important;
+        right: auto !important;
+        top: 100%;
+        transform: translateX(-50%);
+        width: min(1000px, calc(100vw - 32px));
+        max-height: calc(100vh - 100px);
+        overflow-y: auto;
+        margin-top: 0;
+    }
+}
+
+.dropdown-menu.dropdown-large {
+    padding: 1rem;
+    z-index: 1050;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border: 1px solid #dee2e6;
+}
+
+.dropdown-row {
+    width: 100%;
+    margin: 0;
+    min-height: 500px;
+}
+
+.dropdown-header {
+    color: red;
+    padding: 10px;
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.dropdown-item::before {
+    content: "•";               /* Bullet character */
+    color: #007bff;             /* Customize bullet color */
+    margin-right: 0.5rem;       /* Space between bullet and text */
+    font-weight: bold;
+}
+
+/* For small screens (max-width: 768px) */
+@media (max-width: 768px) {
+    .dropdown-menu.dropdown-large {
+        position: absolute;
+        left: 0;
+        right: 0;
+        width: 100%;
+        min-width: 300px;
+        max-height: 200px;
+        overflow-y: auto;
+        overflow-x: auto;
+        margin: 0 auto;
+        top: 60px; /* Adjust as needed */
+    }
+
+    .header-value {
+        margin-top: 30px;
+    }
+
+    .navbar-nav {
+        margin: 10px;
+        padding: 10px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 992px) {
+    .dropdown-menu.dropdown-large {
+        position: absolute;
+        left: 0;
+        right: 0;
+        width: 100%;
+        min-width: 300px;
+        max-height: 400px;
+        overflow-y: auto;
+        overflow-x: auto;
+        margin: 0 auto;
+        top: 60px;
+    }
+
+    .header-value {
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 767px) {
+    .header-value {
+        margin-top: -30px;
+    }
+}

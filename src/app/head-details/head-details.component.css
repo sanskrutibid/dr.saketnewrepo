@@ -1,0 +1,43 @@
+ .top-bar {
+      position: fixed;
+      top: 0;
+      z-index: 1051; /* higher than navbar */
+      background-color: #f8f9fa;
+      padding: 0rem 0.5rem;
+      font-size: 0.9rem;
+      border-bottom: 1px solid #dee2e6;
+    }
+    .top-bar .icon {
+      margin-right: 8px;
+      color: #007bff;
+      padding-top: 5px;
+    }
+    .top-bar a {
+      color: #000;
+      text-decoration: none;
+      margin: 0 5px;
+    }
+    .top-bar a:hover {
+      color: #007bff;
+    }
+
+.icon-color {
+  font-size: 22px; /* or any desired size */
+  color: #4267B2; /* Example for Facebook */
+}
+
+::ng-deep .icon-color {
+  font-size: 28px; /* base size */
+  transition: transform 0.3s ease;
+  display: inline-block; /* helps with transform */
+}
+
+::ng-deep .icon-color:hover {
+  transform: scale(1.5); /* scale up on hover */
+}
+
+
+
+
+
+

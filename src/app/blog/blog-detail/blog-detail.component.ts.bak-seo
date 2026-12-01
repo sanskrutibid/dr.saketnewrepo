@@ -1,0 +1,89 @@
+import { Component, OnInit } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { ActivatedRoute, RouterModule, Router } from '@angular/router';
+import { BlogService } from '../blog.service';
+import { BlogPost } from '../blog.model';
+import { SchemaService } from '../../services/schema.service'; // ADDED
+import { SeoService } from '../../services/seo.service'; // ADDED
+
+@Component({
+  selector: 'app-blog-detail',
+  standalone: true,
+  imports: [CommonModule, RouterModule],
+  templateUrl: './blog-detail.component.html',
+  styleUrls: ['./blog-detail.component.css']
+})
+export class BlogDetailComponent implements OnInit {
+  blog?: BlogPost;
+  relatedBlogs: BlogPost[] = [];
+
+  constructor(
+    private route: ActivatedRoute,
+    private router: Router,
+    private blogService: BlogService,
+    private schema: SchemaService, // ADDED
+    private seo: SeoService // ADDED
+  ) {}
+
+  ngOnInit(): void {
+    this.route.paramMap.subscribe(params => {
+      const slug = params.get('slug');
+      if (slug) {
+        this.blog = this.blogService.getBlogBySlug(slug);
+        if (this.blog) {
+          // ADDED: the URL must always show the blog's own slug. If the visitor came through a
+          // different URL (for example an old long one), switch to the real slug and stop here;
+          // this component runs again for the new URL.
+          if (this.blog.slug !== slug) {
+            this.router.navigate(['/blog', this.blog.slug], { replaceUrl: true });
+            return;
+          }
+
+          this.relatedBlogs = this.blogService.getRelatedBlogs(this.blog.slug);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+
+          const description = this.blog.metaDescription || this.blog.shortDescription;
+          const rawImage = this.blog.image.startsWith('http')
+            ? this.blog.image
+            : 'https://drsaketmundhada.com/' + this.blog.image.replace(/^\//, '');
+          // Some image file names contain spaces (e.g. "PRP Regenerative Treatment_ _Blog Post_.png").
+          // WhatsApp / Facebook need a properly encoded URL, so encode it once.
+          const image = rawImage.includes('%') ? rawImage : encodeURI(rawImage);
+
+          // ADDED: BlogPosting + breadcrumb schema for this post
+          this.schema.blogPost({
+            title: this.blog.title,
+            description,
+            image,
+            slug: this.blog.slug,
+            published: this.toIsoDate(this.blog.date)
+          });
+
+          // ADDED: title, description, og:url, og:image and og:type=article for this post
+          this.seo.setBlogSeo({
+            slug: this.blog.slug,
+            title: this.blog.metaTitle || this.blog.title,
+            description,
+            image
+          });
+        } else {
+          this.router.navigate(['/blog']);
+        }
+      }
+    });
+  }
+
+  // ADDED: Google ko date ISO format (YYYY-MM-DD) mein chahiye.
+  private toIsoDate(value: string): string {
+    if (/^\d{4}-\d{2}-\d{2}/.test(value)) {
+      return value;
+    }
+    const d = new Date(value);
+    if (isNaN(d.getTime())) {
+      return value;
+    }
+    const mm = String(d.getMonth() + 1).padStart(2, '0');
+    const dd = String(d.getDate()).padStart(2, '0');
+    return `${d.getFullYear()}-${mm}-${dd}`;
+  }
+}

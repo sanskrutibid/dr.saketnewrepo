@@ -1,0 +1,153 @@
+<div class="container py-5 mt-5">
+<h1 class="text-center mb-5 contact-heading h2">
+  Contact and Clinic Details
+</h1>
+
+
+  <!-- Top Section: Info Cards -->
+  <div class="row g-4 mb-5">
+    <!-- NSH Hospital Card -->
+    <div class="col-md-6">
+      <div class="card shadow-sm border-0 h-100">
+        <div class="card-body">
+          <h2 class="card-title text-primary mb-3 h5">NSH Hospital, Nagpur</h2>
+          <p class="card-text">
+            <strong>Timings:</strong> Monday to Saturday: 11.00 AM - 4.00 PM<br>
+            <strong>Emergency:</strong> 24 Hours (Appointment only)
+          </p>
+        </div>
+        <div class="ratio ratio-16x9">
+          <iframe
+            src="https://www.google.com/maps?q=NSH+Critical+Care+Hospital+and+Diagnostic+Centre,21.1830959,79.0915222&hl=en&z=16&output=embed"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+
+    <!-- Clinic Card -->
+    <div class="col-md-6">
+      <div class="card shadow-sm border-0 h-100">
+        <div class="card-body">
+          <h2 class="card-title text-primary mb-3 h5">SMC Orthopaedic SuperSpeciality Centre for Joint Replacement, Arthroscopy and Sports Injury, Nagpur</h2>
+          <p class="card-text">
+            <strong>Timings:</strong> Monday to Saturday: 5:00PM - 8:30 PM<br>
+            <strong>Emergency:</strong> 24 Hours (Appointment only)
+          </p>
+        </div>
+        <div class="ratio ratio-16x9">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14978.426393518744!2d79.1005478!3d21.1414967!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDA4JzI5LjQiTiA3OcKwMDYnMDIuMCJF!5e0!3m2!1sen!2sin!4v1714388410000!5m2!1sen!2sin"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Form and Info -->
+  <div class="row g-4">
+    <!-- Contact Info -->
+    <div class="col-md-5">
+      <div class="p-4 shadow rounded bg-light h-100">
+        <h2 class="mb-3 text-primary h5">Clinic Address</h2>
+        <p><i class="fas fa-location-dot me-2 text-primary"></i>SMC Orthopaedic SuperSpeciality Centre for Joint Replacement, Arthroscopy and Sports Injury, Model Mill square, Opposite Gajanan Mandir,
+Near Ganeshpeth Police station, Ganeshpeth, Nagpur</p>
+        
+        <h2 class="mt-4 mb-3 text-primary h5">Contact</h2>
+        <p><i class="fas fa-phone me-2 text-primary"></i>+91 8518881929</p>
+        <p><i class="fas fa-envelope me-2 text-primary"></i>dr.saketmundhada38&#64;gmail.com</p>
+        <h2 class="mt-4 mb-3 text-primary h5">Timings</h2>
+        <p><i class="fas fa-clock me-2 text-primary"></i>Mon–Sat: 05:00 PM – 08:30 PM</p>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="col-md-7">
+<form #contactForm="ngForm" class="p-4 shadow rounded bg-white" (ngSubmit)="sendWhatsAppMessage(contactForm)" novalidate>
+  <h2 class="mb-4 text-primary h5">Get in Touch</h2>
+
+  <!-- Full Name -->
+  <div class="mb-3">
+    <label for="name" class="form-label">Full Name</label>
+    <input
+      type="text"
+      class="form-control"
+      id="name"
+      name="name"
+      [(ngModel)]="name"
+      #nameRef="ngModel"
+      required
+      placeholder="Your full name"
+    />
+    <div *ngIf="nameRef.invalid && (nameRef.dirty || nameRef.touched)" class="text-danger">
+      <div *ngIf="nameRef.errors?.['required']">Name is required.</div>
+    </div>
+  </div>
+
+  <!-- Email Field -->
+  <div class="mb-3">
+    <label for="email" class="form-label">Email address</label>
+    <input
+      type="email"
+      class="form-control"
+      id="email"
+      name="email"
+      [(ngModel)]="email"
+      #emailRef="ngModel"
+      required
+      email
+      placeholder="name@example.com"
+    />
+    <div *ngIf="emailRef.invalid && (emailRef.dirty || emailRef.touched)" class="text-danger">
+      <div *ngIf="emailRef.errors?.['required']">Email is required.</div>
+      <div *ngIf="emailRef.errors?.['email']">Please enter a valid email address.</div>
+    </div>
+  </div>
+
+  <!-- Phone Field -->
+  <div class="mb-3">
+    <label for="phone" class="form-label">Phone Number</label>
+    <input
+      type="tel"
+      class="form-control"
+      id="phone"
+      name="phone"
+      [(ngModel)]="phone"
+      #phoneRef="ngModel"
+      required
+      pattern="^[0-9]{10}$"
+      placeholder="e.g., 9876543210"
+    />
+    <div *ngIf="phoneRef.invalid && (phoneRef.dirty || phoneRef.touched)" class="text-danger">
+      <div *ngIf="phoneRef.errors?.['required']">Phone number is required.</div>
+      <div *ngIf="phoneRef.errors?.['pattern']">Enter a valid 10-digit phone number.</div>
+    </div>
+  </div>
+
+  <!-- Message -->
+  <div class="mb-3">
+    <label for="message" class="form-label">Your Message</label>
+    <textarea
+      class="form-control"
+      id="message"
+      rows="4"
+      [(ngModel)]="message"
+      name="message"
+      #messageRef="ngModel"
+      required
+      placeholder="How can we help you?"
+    ></textarea>
+    <div *ngIf="messageRef.invalid && (messageRef.dirty || messageRef.touched)" class="text-danger">
+      <div *ngIf="messageRef.errors?.['required']">Message is required.</div>
+    </div>
+  </div>
+
+  <!-- Submit -->
+  <button type="submit" class="btn btn-success px-4" [disabled]="contactForm.invalid">Submit</button>
+</form>
+
+
+    </div>
+  </div>
+</div>

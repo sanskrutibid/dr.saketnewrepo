@@ -1,0 +1,51 @@
+ /* Chat Container */
+.chat-container {
+    position: fixed;
+    bottom: 20px;
+    left: 5px;
+    z-index: 1000;
+    text-align: center;
+    align-items: end;
+  }
+  
+  /* Icon Styling */
+  .chat-icon {
+    display: block;
+    margin: 10px;
+    background-color: #25D366; /* WhatsApp Green */
+    color: white;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    font-size: 30px;
+    transition: background-color 0.3s ease;
+  }
+  
+  /* WhatsApp Icon */
+  .chat-icon.whatsapp {
+    background-color: #25D366;
+  }
+  
+  .chat-icon.whatsapp:hover {
+    background-color: #128C7E; /* Darker Green */
+  }
+  
+  /* Call Icon */
+  .chat-icon.call {
+    background-color: #007bff; /* Blue for Call */
+    
+  }
+  
+  .chat-icon.call:hover {
+    background-color: #0056b3; /* Darker Blue */
+  }
+  
+  /* Optional: Add some spacing between icons */
+  .chat-icon + .chat-icon {
+    margin-top: 10px;
+  }
+  

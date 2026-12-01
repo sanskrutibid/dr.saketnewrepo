@@ -1,0 +1,46 @@
+.appointment-wrapper {
+  position: relative;
+  background-image: url('/assets/images/knee/bg.JPG');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+
+.card-left {
+  background: linear-gradient(to right,#004694, #d92027); /* red to blue */
+  color: white; /* white text for contrast */
+  border-radius: 10px; /* optional rounded corners */
+}
+
+
+.appointment-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* Dark overlay */
+  z-index: 1;
+}
+
+.appointment-section {
+  z-index: 2;
+  position: relative;
+  color: black; /* Optional for contrast */
+  background: transparent;
+}
+
+.appointment-wrapper .form-control,
+.appointment-wrapper .form-select {
+  height: 48px;
+}
+.appointment-wrapper textarea.form-control {
+  height: auto;
+}
+.appointment-wrapper .btn-primary {
+  height: 48px;
+}

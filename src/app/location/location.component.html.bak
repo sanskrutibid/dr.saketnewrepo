@@ -1,0 +1,51 @@
+<section class="location-section container-fluid px-0 bg-light pb-5">
+  <!-- Hero Section -->
+  <div class="location-banner-section mb-5">
+    <div class="container position-relative z-2">
+      <div class="location-content text-center text-white p-4 p-md-5 mx-auto">
+        <h1 class="fw-bold display-5 mb-3">Locations & Specializations</h1>
+        <p class="lead mb-0 text-white-50">
+          Find expert orthopedic care and joint replacement consultations across Nagpur region.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Locations Card Section -->
+  <div class="container my-4">
+    <div class="text-center max-w-700 mx-auto mb-5">
+      <span class="badge bg-primary-subtle text-primary px-3 py-2 rounded-pill fw-semibold text-uppercase">Clinic Locations</span>
+      <h2 class="fw-bold text-dark mt-2">Specialized Location Pages</h2>
+      <p class="text-muted">Select a location card below to view detailed clinic information, doctor consultation details, and treated areas.</p>
+    </div>
+
+    <div class="row justify-content-center g-4">
+      <div class="col-md-6 col-lg-5 col-xl-4" *ngFor="let card of locationCards">
+        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden location-card">
+          <div class="position-relative">
+            <img [src]="card.image" [alt]="card.title" class="card-img-top object-fit-cover" style="height: 220px;" />
+            <span class="badge bg-primary position-absolute top-0 end-0 m-3 px-3 py-2 shadow-sm">Nagpur</span>
+          </div>
+          <div class="card-body p-4 d-flex flex-column">
+            <small class="text-primary fw-semibold text-uppercase mb-1">{{ card.subtitle }}</small>
+            <h4 class="card-title fw-bold text-dark mb-3">{{ card.title }}</h4>
+            <p class="card-text text-muted small mb-3 flex-grow-1">
+              {{ card.description }}
+            </p>
+
+            <div class="mb-4">
+              <span class="badge bg-light text-secondary border me-1 mb-1" *ngFor="let area of card.areas">
+                <i class="fas fa-map-marker-alt text-danger me-1"></i>{{ area }}
+              </span>
+              <span class="badge bg-light text-secondary border me-1 mb-1">+ more</span>
+            </div>
+
+            <a [routerLink]="card.link" class="btn btn-outline-primary fw-bold w-100 rounded-3 py-2 mt-auto">
+              View Details <i class="fas fa-arrow-right ms-2"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

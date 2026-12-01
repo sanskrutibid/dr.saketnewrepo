@@ -1,0 +1,238 @@
+# ===============================================================
+# Dr. Saket Mundhada - Apache .htaccess (drsaketmundhada.com)
+# Updated 28 Nov 2026 (SEO fix pack, all stages)
+#
+# DEPLOY: run  npm run build  (ng build + scripts/postbuild.cjs), then upload
+# everything inside dist/dr.saket/browser/ to public_html/, INCLUDING this file.
+# Every page is prerendered to its own flat .html file (about.html,
+# knee-replacement-guide.html, ...). An address with no file returns a real 404
+# and shows /404.html. A new Angular route is prerendered automatically.
+# ===============================================================
+
+Options -Indexes
+DirectoryIndex index.html
+
+# Real 404 page
+ErrorDocument 404 /404.html
+
+# Serve llms.txt as plain text with UTF-8
+<Files "llms.txt">
+    ForceType "text/plain; charset=utf-8"
+</Files>
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+
+# ---------------------------------------------------------------
+# 1. Redirect HTTP to HTTPS and www to non-www
+#    One permanent redirect
+# ---------------------------------------------------------------
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^(.*)$ https://drsaketmundhada.com/$1 [R=301,L]
+
+# ---------------------------------------------------------------
+# 2. Remove trailing slash, except for real directories
+#    and the homepage
+# ---------------------------------------------------------------
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.+)/$ https://drsaketmundhada.com/$1 [R=301,L]
+
+# ---------------------------------------------------------------
+# 2b. SEO redirects (fix pack)
+#     These stay ABOVE the "serve .html" rule in section 3b,
+#     so old files left on the server are never served as pages.
+# ---------------------------------------------------------------
+
+# /index.html is a second copy of the homepage
+RewriteCond %{THE_REQUEST} \s/+index\.html[\s?]
+RewriteRule ^index\.html$ https://drsaketmundhada.com/ [R=301,L]
+
+# /page.html is a second copy of /page (the Google verification file is left alone)
+RewriteCond %{THE_REQUEST} \s/+(?!google[0-9a-f]+\.html)[^\s?]+\.html[\s?]
+RewriteRule ^(.+)\.html$ https://drsaketmundhada.com/$1 [R=301,L]
+
+# Old treatment addresses -> new addresses
+RewriteRule ^acl-pcl-tear-in-nagpur/?$              https://drsaketmundhada.com/acl-pcl-tear-treatment-in-nagpur [R=301,L]
+RewriteRule ^meniscus-tear-in-nagpur/?$             https://drsaketmundhada.com/meniscus-tear-treatment-in-nagpur [R=301,L]
+RewriteRule ^cartilage-injury-in-nagpur/?$          https://drsaketmundhada.com/cartilage-injury-treatment-in-nagpur [R=301,L]
+RewriteRule ^hto-in-nagpur/?$                       https://drsaketmundhada.com/high-tibial-osteotomy-hto-in-nagpur [R=301,L]
+RewriteRule ^knee-deformity-in-nagpur/?$            https://drsaketmundhada.com/knee-deformity-correction-in-nagpur [R=301,L]
+RewriteRule ^knee-arthritis-in-nagpur/?$            https://drsaketmundhada.com/knee-arthritis-treatment-in-nagpur [R=301,L]
+RewriteRule ^shoulder-dislocation-in-nagpur/?$      https://drsaketmundhada.com/shoulder-dislocation-treatment-in-nagpur [R=301,L]
+RewriteRule ^rotator-cuff-tear-in-nagpur/?$         https://drsaketmundhada.com/rotator-cuff-tear-treatment-in-nagpur [R=301,L]
+RewriteRule ^frozen-shoulder-in-nagpur/?$           https://drsaketmundhada.com/frozen-shoulder-treatment-in-nagpur [R=301,L]
+RewriteRule ^slap-tear-in-nagpur/?$                 https://drsaketmundhada.com/slap-tear-treatment-in-nagpur [R=301,L]
+RewriteRule ^shoulder-arthritis-in-nagpur/?$        https://drsaketmundhada.com/shoulder-arthritis-treatment-in-nagpur [R=301,L]
+RewriteRule ^hemi-replacement-in-nagpur/?$          https://drsaketmundhada.com/hemi-hip-replacement-in-nagpur [R=301,L]
+RewriteRule ^avn-hip-in-nagpur/?$                   https://drsaketmundhada.com/avn-hip-treatment-in-nagpur [R=301,L]
+RewriteRule ^pelvi-acetabular-fracture-in-nagpur/?$ https://drsaketmundhada.com/pelvi-acetabular-fracture-treatment-in-nagpur [R=301,L]
+RewriteRule ^gfc-in-nagpur/?$                       https://drsaketmundhada.com/gfc-therapy-in-nagpur [R=301,L]
+RewriteRule ^goldic-in-nagpur/?$                    https://drsaketmundhada.com/goldic-therapy-in-nagpur [R=301,L]
+RewriteRule ^foot-and-ankle-in-nagpur/?$            https://drsaketmundhada.com/foot-and-ankle-treatment-in-nagpur [R=301,L]
+RewriteRule ^prp-in-nagpur/?$                       https://drsaketmundhada.com/prp-therapy-in-nagpur [R=301,L]
+
+# Blog: long title addresses -> short guide addresses
+RewriteRule ^blog/knee-replacement-a-complete-guide-to-treatment-surgery-and-recovery/?$ https://drsaketmundhada.com/knee-replacement-guide [R=301,L]
+RewriteRule ^blog/prp-regenerative-treatment-can-your-own-blood-help-support-healing/?$  https://drsaketmundhada.com/prp-regenerative-treatment-guide [R=301,L]
+RewriteRule ^blog/shoulder-replacement-when-pain-starts-limiting-your-everyday-life/?$   https://drsaketmundhada.com/shoulder-replacement-guide [R=301,L]
+RewriteRule ^blog/meniscus-tear-causes-symptoms-diagnosis-treatment-and-recovery/?$      https://drsaketmundhada.com/meniscus-tear-guide [R=301,L]
+RewriteRule ^blog/fracture-treatment-in-nagpur-types-treatment-options-and-recovery/?$   https://drsaketmundhada.com/fracture-treatment-guide [R=301,L]
+RewriteRule ^blog/when-do-you-need-hip-replacement-surgery-early-signs-and-treatment-options-in-nagpur/?$ https://drsaketmundhada.com/hip-replacement-surgery-guide [R=301,L]
+RewriteRule ^blog/foot-and-ankle-pain-when-to-stop-waiting-and-see-a-specialist/?$       https://drsaketmundhada.com/foot-and-ankle-pain-guide [R=301,L]
+
+# Blog: /blog/<short-slug> -> /<short-slug>
+RewriteRule ^blog/(knee-replacement-guide|prp-regenerative-treatment-guide|shoulder-replacement-guide|meniscus-tear-guide|hip-replacement-surgery-guide|fracture-treatment-guide|foot-and-ankle-pain-guide)/?$ https://drsaketmundhada.com/$1 [R=301,L]
+
+# Two pages targeted "knee replacement Nagpur": keep the treatment page
+RewriteRule ^(location/)?knee-replacement-specialist-nagpur/?$ https://drsaketmundhada.com/knee-replacement-in-nagpur [R=301,L]
+
+# Fourteen "Knee Replacement Specialist Near [area]" pages.
+# DECISION: check traffic first.
+#   a) Search Console > Performance > Pages, filter "knee-replacement-specialist-near",
+#      note clicks per URL over 3 months.
+#   b) Keep ONLY the areas with ZERO clicks in the list below, then remove the leading "#".
+#   c) Report the areas that DO get clicks.
+# RewriteRule ^(location/)?knee-replacement-specialist-near-(dharampeth|civil-lines|sadar|wardha-road|manish-nagar|pratap-nagar|trimurti-nagar|narendra-nagar|somalwada|khamla|ramdaspeth|bajaj-nagar|laxmi-nagar|sitabuldi)-nagpur/?$ https://drsaketmundhada.com/knee-replacement-in-nagpur [R=301,L]
+
+# The /location/<page> copies of the area pages are duplicates of /<page>
+# (each page's canonical already points to /<page>); redirect them.
+RewriteRule ^location/(knee-replacement-specialist-near-[a-z-]+-nagpur)/?$ https://drsaketmundhada.com/$1 [R=301,L]
+
+# ---------------------------------------------------------------
+# 3. Legacy category URLs with ?tab=N
+# ---------------------------------------------------------------
+
+# Knee category
+RewriteCond %{QUERY_STRING} (^|&)tab=0(&|$)
+RewriteRule ^knee$ https://drsaketmundhada.com/knee-replacement-in-nagpur? [R=301,L]
+
+RewriteCond %{QUERY_STRING} (^|&)tab=1(&|$)
+RewriteRule ^knee$ https://drsaketmundhada.com/acl-pcl-tear-treatment-in-nagpur? [R=301,L]
+
+RewriteCond %{QUERY_STRING} (^|&)tab=2(&|$)
+RewriteRule ^knee$ https://drsaketmundhada.com/meniscus-tear-treatment-in-nagpur? [R=301,L]
+
+RewriteCond %{QUERY_STRING} (^|&)tab=3(&|$)
+RewriteRule ^knee$ https://drsaketmundhada.com/cartilage-injury-treatment-in-nagpur? [R=301,L]
+
+RewriteCond %{QUERY_STRING} (^|&)tab=4(&|$)
+RewriteRule ^knee$ https://drsaketmundhada.com/knee-arthroscopy-in-nagpur? [R=301,L]
+
+RewriteCond %{QUERY_STRING} (^|&)tab=5(&|$)
+RewriteRule ^knee$ https://drsaketmundhada.com/high-tibial-osteotomy-hto-in-nagpur? [R=301,L]
+
+RewriteCond %{QUERY_STRING} (^|&)tab=6(&|$)
+RewriteRule ^knee$ https://drsaketmundhada.com/knee-deformity-correction-in-nagpur? [R=301,L]
+
+RewriteCond %{QUERY_STRING} (^|&)tab=7(&|$)
+RewriteRule ^knee$ https://drsaketmundhada.com/knee-arthritis-treatment-in-nagpur? [R=301,L]
+
+RewriteRule ^knee$ https://drsaketmundhada.com/knee-replacement-in-nagpur? [R=301,L]
+
+# Hip category
+RewriteCond %{QUERY_STRING} (^|&)tab=0(&|$)
+RewriteRule ^hip$ https://drsaketmundhada.com/total-hip-replacement-in-nagpur? [R=301,L]
+
+RewriteCond %{QUERY_STRING} (^|&)tab=1(&|$)
+RewriteRule ^hip$ https://drsaketmundhada.com/hemi-hip-replacement-in-nagpur? [R=301,L]
+
+RewriteCond %{QUERY_STRING} (^|&)tab=2(&|$)
+RewriteRule ^hip$ https://drsaketmundhada.com/avn-hip-treatment-in-nagpur? [R=301,L]
+
+RewriteCond %{QUERY_STRING} (^|&)tab=3(&|$)
+RewriteRule ^hip$ https://drsaketmundhada.com/pelvi-acetabular-fracture-treatment-in-nagpur? [R=301,L]
+
+RewriteCond %{QUERY_STRING} (^|&)tab=4(&|$)
+RewriteRule ^hip$ https://drsaketmundhada.com/core-decompression-hip-in-nagpur? [R=301,L]
+
+RewriteRule ^hip$ https://drsaketmundhada.com/total-hip-replacement-in-nagpur? [R=301,L]
+
+# Shoulder category
+RewriteCond %{QUERY_STRING} (^|&)tab=0(&|$)
+RewriteRule ^shoulder$ https://drsaketmundhada.com/shoulder-replacement-in-nagpur? [R=301,L]
+
+RewriteCond %{QUERY_STRING} (^|&)tab=1(&|$)
+RewriteRule ^shoulder$ https://drsaketmundhada.com/shoulder-dislocation-treatment-in-nagpur? [R=301,L]
+
+RewriteCond %{QUERY_STRING} (^|&)tab=2(&|$)
+RewriteRule ^shoulder$ https://drsaketmundhada.com/shoulder-arthroscopy-in-nagpur? [R=301,L]
+
+RewriteCond %{QUERY_STRING} (^|&)tab=3(&|$)
+RewriteRule ^shoulder$ https://drsaketmundhada.com/rotator-cuff-tear-treatment-in-nagpur? [R=301,L]
+
+RewriteCond %{QUERY_STRING} (^|&)tab=4(&|$)
+RewriteRule ^shoulder$ https://drsaketmundhada.com/frozen-shoulder-treatment-in-nagpur? [R=301,L]
+
+RewriteCond %{QUERY_STRING} (^|&)tab=5(&|$)
+RewriteRule ^shoulder$ https://drsaketmundhada.com/slap-tear-treatment-in-nagpur? [R=301,L]
+
+RewriteCond %{QUERY_STRING} (^|&)tab=6(&|$)
+RewriteRule ^shoulder$ https://drsaketmundhada.com/shoulder-arthritis-treatment-in-nagpur? [R=301,L]
+
+RewriteRule ^shoulder$ https://drsaketmundhada.com/shoulder-replacement-in-nagpur? [R=301,L]
+
+# Other legacy category URLs
+RewriteRule ^home$ https://drsaketmundhada.com/ [R=301,L]
+RewriteRule ^regenerative$ https://drsaketmundhada.com/prp-therapy-in-nagpur? [R=301,L]
+RewriteRule ^other-services$ https://drsaketmundhada.com/fracture-and-trauma-treatment-in-nagpur? [R=301,L]
+
+# ---------------------------------------------------------------
+# 3b. Prerendered pages (made by ng build + scripts/postbuild.cjs)
+# ---------------------------------------------------------------
+
+# /location is both a page (location.html) and a folder (location/<area page>.html).
+# Serve the page internally so Apache's mod_dir never adds a slash back
+# (which would loop with the trailing-slash rule above).
+RewriteRule ^location/$ https://drsaketmundhada.com/location [R=301,L]
+
+# Serve the page's own .html file if it exists
+# (e.g. /about -> about.html, /fracture-treatment-guide -> fracture-treatment-guide.html)
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+)$ $1.html [L]
+
+# ---------------------------------------------------------------
+# 4. Homepage, and real 404s for everything else
+#    Every page (treatment, location, blog guide, terms, privacy) has its own
+#    prerendered .html file, so there is no catch-all to index.html.
+#    An address that matches no file returns 404 and shows /404.html.
+# ---------------------------------------------------------------
+RewriteRule ^$ index.html [L]
+
+</IfModule>
+
+# ---------------------------------------------------------------
+# 5. Compression
+# ---------------------------------------------------------------
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/xml application/javascript application/json image/svg+xml
+</IfModule>
+
+# ---------------------------------------------------------------
+# 6. Browser caching
+# ---------------------------------------------------------------
+<IfModule mod_expires.c>
+    ExpiresActive On
+
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType image/avif "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+
+    ExpiresByType text/css "access plus 1 year"
+    ExpiresByType application/javascript "access plus 1 year"
+    ExpiresByType text/javascript "access plus 1 year"
+    ExpiresByType font/woff2 "access plus 1 year"
+    ExpiresByType font/woff "access plus 1 year"
+
+    ExpiresByType text/html "access plus 0 seconds"
+    ExpiresByType text/xml "access plus 1 day"
+    ExpiresByType application/xml "access plus 1 day"
+</IfModule>
+
+# ===============================================================
+# END OF FILE
+# ===============================================================

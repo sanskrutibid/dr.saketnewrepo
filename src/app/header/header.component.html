@@ -1,0 +1,148 @@
+<header class="header-wrapper position-relative">
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+
+    <div class="container-fluid header-value">
+
+      <!-- Logo -->
+      <a class="navbar-brand d-flex align-items-center" routerLink="/" (click)="closeDropdown()">
+        <img
+          src="assets/images/ORTHO.png"
+          title="Dr. Saket Mundhada - Orthopaedic Surgeon Nagpur"
+          alt="SMC Orthopaedic Centre logo"
+          width="1600"
+          height="1549"
+          style="height: 70px; width: auto; padding: 10px;">
+      </a>
+
+      <!-- Toggler Button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav Items -->
+      <div class="collapse navbar-collapse justify-content-end mt-2 mt-lg-0" id="navbarNav">
+        <ul class="navbar-nav align-items-lg-center">
+
+          <!-- HOME: active only on exactly "/" -->
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/" routerLinkActive="active"
+              [routerLinkActiveOptions]="{ exact: true }" (click)="closeDropdown()">Home</a>
+          </li>
+
+          <!-- ABOUT: active only on "/about" -->
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/about" routerLinkActive="active"
+              [routerLinkActiveOptions]="{ exact: true }" (click)="closeDropdown()">About</a>
+          </li>
+
+          <!-- SERVICES: active on /services, /shoulder, /hip, /regenerative, /other-services and all -in-nagpur service pages -->
+          <li class="nav-item dropdown services-item"
+              (mouseenter)="onServicesEnter()"
+              (mouseleave)="onServicesLeave()">
+
+            <a class="nav-link" id="servicesDropdown" routerLink="/services"
+              [class.active]="isServicesActive"
+              (click)="closeDropdown()">Services</a>
+
+            <button type="button" class="dropdown-caret" aria-label="Toggle services menu"
+              [attr.aria-expanded]="servicesOpen" (click)="toggleServices($event)"></button>
+
+            <div class="dropdown-menu dropdown-large p-3" [class.show]="servicesOpen"
+              aria-labelledby="servicesDropdown">
+              <div class="row dropdown-row">
+
+                <!-- Knee Pain Section -->
+                <div class="col-md-4">
+                  <strong class="dropdown-header">Knee Pain</strong>
+                  <ul class="list-unstyled">
+                    <li><a class="dropdown-item" routerLink="/knee-replacement-in-nagpur" (click)="closeDropdown()">Knee Replacement</a></li>
+                    <li><a class="dropdown-item" routerLink="/acl-pcl-tear-treatment-in-nagpur" (click)="closeDropdown()">ACL / PCL Tear</a></li>
+                    <li><a class="dropdown-item" routerLink="/meniscus-tear-treatment-in-nagpur" (click)="closeDropdown()">Meniscus Tear</a></li>
+                    <li><a class="dropdown-item" routerLink="/cartilage-injury-treatment-in-nagpur" (click)="closeDropdown()">Cartilage Injury</a></li>
+                    <li><a class="dropdown-item" routerLink="/knee-arthroscopy-in-nagpur" (click)="closeDropdown()">Knee Arthroscopy</a></li>
+                    <li><a class="dropdown-item" routerLink="/high-tibial-osteotomy-hto-in-nagpur" (click)="closeDropdown()">HTO</a></li>
+                    <li><a class="dropdown-item" routerLink="/knee-deformity-correction-in-nagpur" (click)="closeDropdown()">Knee Deformity</a></li>
+                    <li><a class="dropdown-item" routerLink="/knee-arthritis-treatment-in-nagpur" (click)="closeDropdown()">Knee Arthritis</a></li>
+                  </ul>
+                </div>
+
+                <!-- Shoulder Pain Section -->
+                <div class="col-md-4">
+                  <strong class="dropdown-header">Shoulder Pain</strong>
+                  <ul class="list-unstyled">
+                    <li><a class="dropdown-item" routerLink="/shoulder-replacement-in-nagpur" (click)="closeDropdown()">Shoulder Replacement</a></li>
+                    <li><a class="dropdown-item" routerLink="/shoulder-dislocation-treatment-in-nagpur" (click)="closeDropdown()">Shoulder Dislocation</a></li>
+                    <li><a class="dropdown-item" routerLink="/shoulder-arthroscopy-in-nagpur" (click)="closeDropdown()">Shoulder Arthroscopy</a></li>
+                    <li><a class="dropdown-item" routerLink="/rotator-cuff-tear-treatment-in-nagpur" (click)="closeDropdown()">Rotator Cuff Tear</a></li>
+                    <li><a class="dropdown-item" routerLink="/frozen-shoulder-treatment-in-nagpur" (click)="closeDropdown()">Frozen Shoulder</a></li>
+                    <li><a class="dropdown-item" routerLink="/slap-tear-treatment-in-nagpur" (click)="closeDropdown()">SLAP Tear</a></li>
+                    <li><a class="dropdown-item" routerLink="/shoulder-arthritis-treatment-in-nagpur" (click)="closeDropdown()">Arthritis</a></li>
+                  </ul>
+                </div>
+
+                <!-- Hip Pain Section -->
+                <div class="col-md-4">
+                  <strong class="dropdown-header">Hip Pain</strong>
+                  <ul class="list-unstyled">
+                    <li><a class="dropdown-item" routerLink="/total-hip-replacement-in-nagpur" (click)="closeDropdown()">Total Hip Replacement</a></li>
+                    <li><a class="dropdown-item" routerLink="/hemi-hip-replacement-in-nagpur" (click)="closeDropdown()">Hemi Replacement</a></li>
+                    <li><a class="dropdown-item" routerLink="/avn-hip-treatment-in-nagpur" (click)="closeDropdown()">AVN Hip</a></li>
+                    <li><a class="dropdown-item" routerLink="/pelvi-acetabular-fracture-treatment-in-nagpur" (click)="closeDropdown()">Pelvi Acetabular Fracture</a></li>
+                    <li><a class="dropdown-item" routerLink="/core-decompression-hip-in-nagpur" (click)="closeDropdown()">Core Decompression Hip</a></li>
+                  </ul>
+                </div>
+
+                <!-- Regenerative Medicine Section -->
+                <div class="col-md-4">
+                  <strong class="dropdown-header">Regenerative Medicine</strong>
+                  <ul class="list-unstyled">
+                    <li><a class="dropdown-item" routerLink="/prp-therapy-in-nagpur" (click)="closeDropdown()">PRP</a></li>
+                    <li><a class="dropdown-item" routerLink="/gfc-therapy-in-nagpur" (click)="closeDropdown()">GFC</a></li>
+                    <li><a class="dropdown-item" routerLink="/goldic-therapy-in-nagpur" (click)="closeDropdown()">GOLDIC</a></li>
+                    <li><a class="dropdown-item" routerLink="/adipose-stem-cell-therapy-in-nagpur" (click)="closeDropdown()">Adipose Stem Cell Therapy</a></li>
+                  </ul>
+                </div>
+
+                <!-- Other Services Section -->
+                <div class="col-md-4">
+                  <strong class="dropdown-header">Other Services</strong>
+                  <ul class="list-unstyled">
+                    <li><a class="dropdown-item" routerLink="/fracture-and-trauma-treatment-in-nagpur" (click)="closeDropdown()">Fracture And Trauma</a></li>
+                    <li><a class="dropdown-item" routerLink="/foot-and-ankle-treatment-in-nagpur" (click)="closeDropdown()">Foot And Ankle</a></li>
+                    <li><a class="dropdown-item" routerLink="/paediatric-orthopaedics-in-nagpur" (click)="closeDropdown()">Paediatric Orthopedics</a></li>
+                    <li><a class="dropdown-item" routerLink="/non-operative-spine-treatment-in-nagpur" (click)="closeDropdown()">Non Operative Spine Treatment</a></li>
+                    <li><a class="dropdown-item" routerLink="/hand-and-microsurgery-in-nagpur" (click)="closeDropdown()">Hand And Microsurgery</a></li>
+                  </ul>
+                </div>
+
+              </div>
+            </div>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/appointment" routerLinkActive="active"
+              [routerLinkActiveOptions]="{ exact: true }" (click)="closeDropdown()">Book An Appointment</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/gallery" routerLinkActive="active"
+              [routerLinkActiveOptions]="{ exact: true }" (click)="closeDropdown()">Gallery</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/blog" routerLinkActive="active"
+              (click)="closeDropdown()">Blog</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/contact" routerLinkActive="active"
+              [routerLinkActiveOptions]="{ exact: true }" (click)="closeDropdown()">Contact</a>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>

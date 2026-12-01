@@ -1,0 +1,66 @@
+<div class="container-fluid py-5" style="margin-top: 50px;">
+
+    <!-- Tab Content (service menu removed - each service opens on its own URL) -->
+    <div *ngIf="hipTabs[selectedHipTab] as currentTab" class="tab-content p-4 border rounded bg-white shadow-sm">
+      <div class="row mb-4 align-items-center">
+        <!-- Left: Video -->
+        <div class="col-md-6">
+          <div class="ratio ratio-16x9">
+            <iframe [src]="currentTab.videoUrl | safeUrl" frameborder="0" allowfullscreen></iframe>
+          </div>
+        </div>
+  
+        <!-- Right: Title + Description -->
+        <div class="col-md-6">
+          <h1 class="text-primary fw-bold text-uppercase h3">{{ currentTab.h1 }}</h1>
+          <p>{{ currentTab.description }}</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <p class="mb-4 p-5 fs-5"> {{currentTab.paragraph}} </p>
+      </div>
+  
+      <div class="row">
+        <!-- Types / Options -->
+        <div class="col-md-4 mb-3" *ngIf="currentTab?.details?.types?.length">
+          <h2 class="fw-semibold text-secondary h5">Treatment Options</h2>
+          <ul class="list-unstyled">
+            <li *ngFor="let type of currentTab.details.types">🦴 {{ type.content }}</li>
+          </ul>
+        </div>
+      
+        <!-- Benefits -->
+        <div class="col-md-4 mb-3" *ngIf="currentTab?.details?.benefits?.length">
+          <h2 class="fw-semibold text-secondary h5">Benefits</h2>
+          <ul>
+            <li *ngFor="let benefit of currentTab.details.benefits">✅ {{ benefit }}</li>
+          </ul>
+        </div>
+      
+        <!-- When to Seek Treatment -->
+        <div class="col-md-4 mb-3" *ngIf="currentTab?.details?.whenToUse?.length">
+          <h2 class="fw-semibold text-secondary h5">When to Seek Treatment</h2>
+          <ul>
+            <li *ngFor="let condition of currentTab.details.whenToUse">📌 {{ condition }}</li>
+          </ul>
+        </div>
+      </div>
+      
+  
+      <!-- Before/After -->
+      <div class="row text-center" *ngIf="currentTab.beforeImage && currentTab.afterImage">
+        <div class="col-md-6 mb-3">
+          <h2 class="text-danger h5">Before</h2>
+          <img [src]="currentTab.beforeImage" class="img-fluid rounded shadow" alt="Before" />
+        </div>
+        <div class="col-md-6 mb-3">
+          <h2 class="text-success h5">After</h2>
+          <img [src]="currentTab.afterImage" class="img-fluid rounded shadow" alt="After" />
+        </div>
+      </div>
+    </div>
+
+    <!-- ADDED: visible FAQ section (same data as the FAQPage schema) -->
+    <app-service-faq></app-service-faq>
+  </div>

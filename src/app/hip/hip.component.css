@@ -1,0 +1,17 @@
+.hip-tabs .nav-link {
+    transform: skew(-15deg);
+    margin: 10px;
+    border-radius: 0;
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    color: #495057;
+    transition: all 0.3s ease;
+  }
+  .hip-tabs .nav-link.active {
+    background-color: #007bff;
+    color: white;
+  }
+  .hip-tabs .nav-link i {
+    transform: skew(15deg); /* unskew icons/text */
+  }
+  

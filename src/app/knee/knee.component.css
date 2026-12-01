@@ -1,0 +1,164 @@
+/* Tabs */
+.nav-tabs .nav-link {
+    font-weight: 500;
+    border-radius: 0.5rem 0.5rem 0 0;
+    color: #495057;
+    /* padding: 0.75rem 1.25rem; */
+    transition: background-color 0.3s ease, color 0.3s ease;
+    /* margin-top: 100px; */
+  }
+  
+  .nav-tabs .nav-link:hover {
+    background-color: #f1f1f1;
+    color: #0d6efd;
+  }
+  
+  .nav-tabs .nav-link.active {
+    background-color: #0d6efd;
+    color: #fff;
+    border-color: transparent transparent #fff;
+  }
+  
+  /* Section Titles */
+  .section-title {
+    font-size: 1.75rem;
+    font-weight: 600;
+    color: #0d6efd;
+    margin-bottom: 1rem;
+  }
+  
+  /* Paragraphs */
+  p {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #333;
+  }
+  
+  /* Highlight Boxes */
+  .highlight {
+    background-color: #e9f5ff;
+    border-left: 5px solid #0d6efd;
+    padding: 1.5rem;
+    margin-top: 2rem;
+    border-radius: 0.5rem;
+  }
+  
+  .highlight h4,
+  .highlight h5 {
+    color: #0a58ca;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+  }
+  
+  /* Cards for Before/After Images */
+  .card {
+    border: none;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease-in-out;
+  }
+  
+  .card:hover {
+    transform: translateY(-4px);
+  }
+  
+  .card-img-top {
+    border-top-left-radius: 0.75rem;
+    border-top-right-radius: 0.75rem;
+    object-fit: cover;
+    height: 300px;
+    width: 100%;
+  }
+  
+  .card-body {
+    background-color: #f9f9f9;
+    padding: 1.25rem;
+    font-size: 1rem;
+    color: #333;
+  }
+  
+  /* Responsive Image Wrapper */
+  .ratio iframe,
+  .ratio img {
+    border-radius: 0.5rem;
+  }
+  
+  /* Fade-in Animation for Tab Content */
+  .fade-in {
+    animation: fadeIn 0.7s ease-in-out;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Responsive Adjustments */
+  @media (max-width: 767.98px) {
+    .section-title {
+      font-size: 1.5rem;
+    }
+  
+    .card-img-top {
+      height: 200px;
+    }
+  
+    .card-body {
+      font-size: 0.95rem;
+    }
+  }
+  
+
+  .loop-section {
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+  }
+  
+  .loop-slide {
+    display: flex;
+    align-items: center;
+  }
+  
+  .loop-track {
+    display: flex;
+    animation: scroll-left 15s linear infinite;
+    /* You can adjust 30s to speed up/slow down */
+  }
+  
+  .loop-track img {
+    max-height: 150px;
+    object-fit: contain;
+  }
+  
+  /* Animation */
+  @keyframes scroll-left {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  .justify-text
+{
+  text-align: justify;
+}
+
+
+  
+  
+/* /services page: group headings (KNEE PAIN, SHOULDER PAIN ...) a bit larger */
+.service-group-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #dc3545;
+  margin-bottom: 0.6rem;
+}

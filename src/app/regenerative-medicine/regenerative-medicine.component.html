@@ -1,0 +1,36 @@
+<!-- Selected treatment content (treatment menu removed - each treatment opens on its own URL) -->
+<div class="mx-3 mb-3" style="margin-top: 100px;" *ngIf="treatments[selectedIndex] as item">
+
+  <h1 class="h4">{{ item.h1 }}</h1>
+
+  <h2 class="h5">What is {{ item.title }}?</h2>
+  <p>{{ item.what }}</p>
+
+  <h2 class="h5">How does it work?</h2>
+  <p>{{ item.how }}</p>
+
+  <h2 class="h5">Benefits</h2>
+  <ul>
+    <li *ngFor="let benefit of item.benefits">{{ benefit }}</li>
+  </ul>
+
+  <div class="ratio ratio-16x9 mb-3">
+    <iframe [src]="item.video | safeUrl" title="{{item.title}} video" allowfullscreen></iframe>
+  </div>
+
+  <div class="row">
+    <div class="col-md-6 mb-2">
+      <h2 class="h5">BEFORE</h2>
+      <p>{{ item.before }}</p>
+      <img [src]="item.beforeImage" class="img-fluid rounded shadow-sm" alt="Before {{ item.title }}">
+    </div>
+    <div class="col-md-6 mb-2">
+      <h2 class="h5">AFTER</h2>
+      <p>{{ item.after }}</p>
+      <img [src]="item.afterImage" class="img-fluid rounded shadow-sm" alt="After {{ item.title }}">
+    </div>
+  </div>
+</div>
+
+<!-- ADDED: visible FAQ section (same data as the FAQPage schema) -->
+<app-service-faq></app-service-faq>

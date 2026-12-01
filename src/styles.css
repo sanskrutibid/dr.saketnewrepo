@@ -1,0 +1,36 @@
+/* You can add global styles to this file, and also import other style files */
+
+html, body { height: 100%; }
+body { margin: 0; font-family: 'Alevia', 'Montserrat', sans-serif; }
+
+/* Hero Breadcrumb Navigation Styling */
+.hero-banner .breadcrumb {
+  position: relative;
+  z-index: 10;
+}
+
+.hero-banner .breadcrumb-item + .breadcrumb-item::before {
+  color: rgba(255, 255, 255, 0.7) !important;
+  content: "/" !important;
+  padding: 0 0.4rem;
+}
+
+.hero-banner .breadcrumb a {
+  color: rgba(255, 255, 255, 0.85) !important;
+  text-decoration: none !important;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer !important;
+  position: relative;
+  z-index: 10;
+}
+
+.hero-banner .breadcrumb a:hover {
+  color: #ffffff !important;
+  text-decoration: underline !important;
+  opacity: 1 !important;
+}
+
+.hero-banner .breadcrumb-item.active {
+  color: #ffffff !important;
+}

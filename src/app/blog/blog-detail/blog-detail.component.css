@@ -1,0 +1,264 @@
+/* =========================================
+   BLOG DETAIL PAGE
+   ========================================= */
+
+.breadcrumb-bar {
+  margin-top: 70px;
+}
+
+
+/* =========================================
+   BLOG HEADER
+   ========================================= */
+
+.blog-header-section {
+  background: linear-gradient(
+    135deg,
+    #0d3b66 0%,
+    #0056b3 100%
+  );
+}
+
+
+/* =========================================
+   AVATAR
+   ========================================= */
+
+.avatar-bg {
+  font-size: 0.9rem;
+}
+
+
+/* =========================================
+   FEATURED IMAGE
+   ========================================= */
+
+.blog-featured-image img {
+  border-radius: 1rem;
+}
+
+
+/* =========================================
+   INTRODUCTION BOX
+   ========================================= */
+
+.intro-box {
+  background-color: #f8fafc;
+}
+
+
+/* =========================================
+   FAQ ACCORDION
+   ========================================= */
+
+.accordion-button:not(.collapsed) {
+  background-color: #eef2ff !important;
+  color: #0056b3 !important;
+}
+
+.accordion-button:focus {
+  box-shadow: none;
+}
+
+
+/* =========================================
+   HOVER EFFECT
+   ========================================= */
+
+.hover-primary:hover {
+  color: #0056b3 !important;
+}
+
+
+/* =========================================
+   SUMMARY & TAKEAWAY
+   ========================================= */
+
+/*
+   Replaces the previous green Bootstrap
+   bg-primary background.
+
+   Light professional background with
+   dark readable text.
+*/
+
+.summary-takeaway {
+  background-color: #f3f7f9;
+  border: 1px solid #dbe5ea;
+  color: #263238;
+}
+
+
+/* Summary heading */
+
+.summary-takeaway h3 {
+  color: #0d3b66;
+}
+
+
+/* Summary icon */
+
+.summary-takeaway h3 i {
+  color: #0056b3;
+}
+
+
+/* Summary paragraph */
+
+.summary-takeaway p {
+  color: #4b5563;
+  line-height: 1.8;
+}
+
+
+/* =========================================
+   BLOG BODY
+   ========================================= */
+
+.blog-body {
+  color: #263238;
+}
+
+
+/* =========================================
+   BLOG BODY HEADINGS
+   ========================================= */
+
+.blog-body h2,
+.blog-body h3,
+.blog-body h4 {
+  line-height: 1.4;
+}
+
+
+/* =========================================
+   BLOG BODY PARAGRAPHS
+   ========================================= */
+
+.blog-body p {
+  line-height: 1.8;
+}
+
+
+/* =========================================
+   BLOG LIST
+   ========================================= */
+
+.blog-body ul li {
+  line-height: 1.7;
+}
+
+
+/* =========================================
+   RELATED BLOG CARDS
+   ========================================= */
+
+.related-blog-card {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.related-blog-card:hover {
+  transform: translateY(-2px);
+}
+
+
+/* =========================================
+   SIDEBAR
+   ========================================= */
+
+.blog-detail-wrapper .card {
+  border-radius: 1rem;
+}
+
+
+/* =========================================
+   BUTTONS
+   ========================================= */
+
+.blog-detail-wrapper .btn {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.blog-detail-wrapper .btn:hover {
+  transform: translateY(-1px);
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+   ========================================= */
+
+@media (max-width: 991.98px) {
+
+  .breadcrumb-bar {
+    margin-top: 60px;
+  }
+
+  .blog-header-section {
+    padding-top: 2.5rem !important;
+    padding-bottom: 2.5rem !important;
+  }
+
+  .blog-header-section h1 {
+    font-size: 2rem;
+  }
+
+  .blog-detail-wrapper .sticky-top {
+    position: static !important;
+  }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE DEVICES
+   ========================================= */
+
+@media (max-width: 575.98px) {
+
+  .breadcrumb-bar {
+    margin-top: 55px;
+  }
+
+  .blog-header-section h1 {
+    font-size: 1.7rem;
+    line-height: 1.3;
+  }
+
+  .blog-header-section .badge {
+    margin-bottom: 8px;
+  }
+
+  .summary-takeaway {
+    padding: 1.25rem !important;
+  }
+
+  .summary-takeaway h3 {
+    font-size: 1.25rem;
+  }
+
+  .summary-takeaway p {
+    font-size: 1rem !important;
+    line-height: 1.7;
+  }
+  .summary-takeaway {
+  background-color: #f1f5f9;
+  color: #1e293b;
+}
+
+.summary-takeaway h3 {
+  font-size: 1.25rem;
+  color: #1e293b;
+}
+
+.summary-takeaway p {
+  font-size: 1rem !important;
+  line-height: 1.7;
+  color: #334155;
+}
+
+}

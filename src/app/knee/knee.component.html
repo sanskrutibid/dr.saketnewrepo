@@ -1,0 +1,848 @@
+<!-- /services page: one H1, a line on each group, and a link to every service -->
+<section *ngIf="isServicesPage" class="container" style="margin-top: 90px; min-height: 60vh;">
+  <h1 class="h2 text-danger mb-3">Orthopaedic services in Nagpur</h1>
+  <p class="mb-4">
+    Dr. Saket Mundhada treats knee, hip and shoulder problems, from keyhole ligament repair to
+    joint replacement, along with regenerative treatments, fractures and other orthopaedic care.
+  </p>
+  <div class="row g-4">
+    <div class="col-md-6 col-lg-4" *ngFor="let group of serviceGroups">
+      <h2 class="service-group-title">{{ group.title }}</h2>
+      <ul class="list-unstyled mb-0">
+        <li *ngFor="let item of group.items">
+          <a [routerLink]="'/' + item.slug">{{ item.label }}</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<ng-container *ngIf="!isServicesPage"> <!-- treatment content, hidden on /services -->
+<div class="container-fluid knee-container-link py-5" style="margin-top: 50px;">
+
+    <!-- Tab Content (service menu removed - each service opens on its own URL) -->
+    <div *ngIf="kneeTabs[selectedTab]" class="tab-pane fade show active">
+      <h1 *ngIf="selectedTab === 0" class="mb-3 text-danger h3">Advanced Knee Replacement Surgery for Better Mobility</h1>
+      <p>{{ kneeTabs[selectedTab].description }}</p>
+  
+      <!-- Video Section -->
+      <div class="mb-4">
+        <div class="ratio ratio-16x9">
+          <iframe [src]="kneeTabs[selectedTab].videoUrl | safeUrl" frameborder="0" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+
+    <!-- Knee Replacement -->
+    <ng-container *ngIf="selectedTab === 0">
+        <section class="content-section bg-white pb-5">
+                <div class="container">
+               
+                  <h2 class="section-title mt-5">What is Knee Replacement?</h2>
+                  <p class="justify-text">
+                    Knee replacement involves removing damaged or worn-out parts of the knee joint and replacing them with artificial components made of metal, ceramic, or high-grade plastic. This helps reduce pain, improve joint function, and restore mobility in patients suffering from conditions like osteoarthritis, rheumatoid arthritis, or traumatic injury.
+                  </p>
+            
+                  <h2 class="section-title mt-5">Types of Knee Replacement</h2>
+                  <ul>
+                    <li><strong>Total Knee Replacement (TKR):</strong> Replaces all three compartments of the knee — the femur, tibia, and patella.</li>
+                    <li><strong>Partial Knee Replacement (PKR):</strong> Replaces only the damaged part of the knee.</li>
+                    <li><strong>Revision Knee Replacement:</strong> A second surgery if the original implant fails or wears out.</li>
+                  </ul>
+            
+                  <h2 class="section-title mt-5">How the Surgery Works</h2>
+                  <p class="justify-text">
+                    The procedure is typically performed under general or spinal anesthesia. The surgeon makes an incision over the knee, removes the damaged cartilage and bone, and inserts the prosthetic components. These are fixed using bone cement or other techniques. The new joint is then tested for range of motion and alignment before closing the incision.
+                  </p>
+                  <p>
+                    Most patients stay in the hospital for 1–3 days and begin physical therapy soon after surgery. Recovery time varies, but many individuals return to regular daily activities within 6–12 weeks.
+                  </p>
+            
+                  <div class="highlight">
+                    <h3 class="h4">Benefits of Knee Replacement</h3>
+                    <ul>
+                      <li>Significant pain relief</li>
+                      <li>Improved mobility and quality of life</li>
+                      <li>Long-lasting results (implants can last 15–20 years)</li>
+                      <li>Return to low-impact activities like walking, cycling, and swimming</li>
+                    </ul>
+                  </div>
+                </div>
+              </section>
+
+              <!-- Before/After Images -->
+      <div class="row row-cols-1 row-cols-md-2 g-4">
+        <div class="col-md-6">
+          <div class="card shadow-sm">
+            <img [src]="kneeTabs[selectedTab].beforeImage" class="card-img-top border border-2 border-danger" alt="Before Image">
+            <div class="card-body text-center">
+                <div>
+                    <h2 class="section-title">Before Knee Replacement</h2>
+                    <p class="justify-text">
+                      Living with chronic knee pain can be physically and emotionally exhausting. Patients often experience stiffness,
+                      swelling, and difficulty walking or climbing stairs. Daily tasks such as getting out of bed, driving, or even
+                      standing for a few minutes can become painful. In many cases, the pain may persist despite medication,
+                      physical therapy, or lifestyle changes.
+                    </p>
+                    <p class="justify-text">
+                      Knee conditions like osteoarthritis can also impact mental well-being. The inability to engage in favorite hobbies
+                      or social activities often leads to frustration, isolation, and even depression. Many patients report a declining
+                      quality of life as their condition worsens.
+                    </p>
+                  </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card shadow-sm">
+            <img [src]="kneeTabs[selectedTab].afterImage" class="card-img-top border border-2 border-primary" alt="After Image">
+            <div class="card-body text-center">
+                <div class="">
+                    <h2 class="section-title">After Knee Replacement</h2>
+                    <p class="justify-text">
+                      After a successful knee replacement, most patients experience dramatic pain relief and regain their mobility.
+                      The stiffness and joint discomfort are significantly reduced, allowing for smoother and more confident movement.
+                      Within a few weeks of surgery, many patients are walking with the aid of a walker or cane, and by 6 to 12 weeks,
+                      most return to daily routines with much greater ease.
+                      <br>
+                      Activities that were once difficult such as walking, cycling, or light household chores become manageable again.
+                      Many patients report not only physical improvement but also a boost in mental and emotional well-being. With
+                      continued physiotherapy and care, patients often enjoy an active life for many years after the surgery.  
+                    </p>
+                   
+                  </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="highlight mt-3">
+        <h2 class="h5">Did You Know?</h2>
+        <p class="justify-text">
+          Over 90% of knee replacement surgeries result in significantly improved joint function and pain relief.
+          Modern implants can last 15 to 20 years or more.
+        </p>
+      </div>
+      </ng-container>
+
+
+<!-- ACL/PCL Replacement -->
+      <ng-container *ngIf="selectedTab === 1">
+        <section class="container py-5">
+            <h1 class="mb-4 text-primary h2">ACL and PCL Injuries: Treatment for Better Knee Stability</h1>
+            <p>
+              The <strong>ACL (Anterior Cruciate Ligament)</strong> and <strong>PCL (Posterior Cruciate Ligament)</strong> are essential ligaments inside the knee joint that provide stability and guide the movement of the knee. They cross each other forming an "X" and are critical for forward and backward knee motion.
+            </p>
+          
+            <div class="row mt-5">
+              <div class="col-md-6">
+                <h2 class="text-primary h4">ACL Tear</h2>
+                <p>
+                  An <strong>ACL tear</strong> is a common sports injury, especially in activities that involve jumping, pivoting, or sudden stops such as basketball, soccer, or skiing. It usually occurs when the knee is twisted forcefully.
+                </p>
+                <ul>
+                  <li>Loud "pop" sound at time of injury</li>
+                  <li>Rapid swelling and severe pain</li>
+                  <li>Instability or buckling of the knee</li>
+                </ul>
+                <p>
+                  Treatment may include rest, bracing, and physiotherapy. Complete tears usually require surgical reconstruction.
+                </p>
+              </div>
+          
+              <div class="col-md-6">
+                <h2 class="text-primary h4">PCL Tear</h2>
+                <p>
+                  The <strong>PCL</strong> is stronger than the ACL and less prone to injury. A <strong>PCL tear</strong> usually results from a blow to the front of a bent knee, such as in a car accident or sports collision.
+                </p>
+                <ul>
+                  <li>Mild to moderate pain with swelling</li>
+                  <li>Instability when walking, especially downhill</li>
+                  <li>Difficulty bearing weight</li>
+                </ul>
+                <p>
+                  PCL injuries often heal without surgery, but severe or combined ligament damage may require surgical repair.
+                </p>
+              </div>
+            </div>
+          
+            <div class="mt-5">
+              <h2 class="text-primary h4">Rehabilitation and Recovery</h2>
+              <p>
+                Both ACL and PCL injuries require structured rehabilitation to restore strength, flexibility, and stability. A typical recovery includes:
+              </p>
+              <ul>
+                <li>Physical therapy and strength training</li>
+                <li>Gradual return to weight-bearing and mobility</li>
+                <li>Full recovery within 6–9 months for ACL surgery</li>
+              </ul>
+              <p>
+                With proper care and support, most individuals regain full function and return to daily activities or sports.
+              </p>
+            </div>
+          </section>
+          
+
+              <!-- Before/After Images -->
+              <div class="row row-cols-1 row-cols-md-2 g-4">
+                <!-- Before ACL/PCL Treatment -->
+                <div class="col-md-6">
+                  <div class="card shadow-sm">
+                    <img src="assets/images/knee/acl-before.jpg" class="card-img-top border border-2 border-danger" alt="Before Treatment">
+                    <div class="card-body text-center">
+                      <div>
+                        <h2 class="section-title">Before ACL / PCL Treatment</h2>
+                        <p>
+                          Injuries to the ACL or PCL can severely impact knee stability and function. Patients often experience pain, swelling, and difficulty walking, especially on uneven surfaces or while descending stairs. 
+                          <br>
+                          Without treatment, these injuries can lead to further joint damage, cartilage wear, and long-term instability.
+                        </p>
+                        <p>
+                          Everyday activities like sports, climbing stairs, or even simple walking can become uncomfortable or unsafe. Left untreated, ligament tears may result in chronic knee issues and a reduced quality of life.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              
+                <!-- After ACL/PCL Treatment -->
+                <div class="col-md-6">
+                  <div class="card shadow-sm">
+                    <img src="assets/images/knee/ACL.jpg" class="card-img-top border border-2 border-primary" alt="After Treatment">
+                    <div class="card-body text-center">
+                      <div>
+                        <h2 class="section-title">After ACL / PCL Treatment</h2>
+                        <p class="justify-text">
+                          With proper surgical or non-surgical treatment followed by physical therapy, most patients regain full mobility and strength. Pain and instability significantly decrease, allowing for a return to normal activities and sports.
+                          <br>
+                          Recovery is gradual, but within a few months, patients often walk confidently, resume low-impact exercises, and live pain-free.
+                        </p>
+                        <p>
+                          Rehabilitation plays a vital role in restoring knee function. Patients who follow prescribed exercises and therapy enjoy long-term recovery and reduced risk of reinjury.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Highlight Note -->
+              <div class="highlight mt-4 p-4 bg-light border-start border-4 border-primary rounded">
+                <h2 class="text-info h5">Did You Know?</h2>
+                <p class="justify-text">
+                  ACL injuries are 2 to 8 times more common in athletes, especially females. Early diagnosis and structured treatment can prevent long-term knee damage. Surgical reconstruction often leads to 90–95% success in restoring knee function.
+                </p>
+              </div>
+              
+      </ng-container>
+
+ <!-- Meniscus Tear Replacement -->
+ <ng-container *ngIf="selectedTab === 2">
+    <section class="container py-5">
+      <h1 class="mb-4 text-primary h2">Meniscus Tear Treatment for Better Knee Mobility</h1>
+      <p class="justify-text">
+        The <strong>meniscus</strong> is a crescent-shaped cartilage in the knee that acts as a cushion between the thigh bone (femur) and shin bone (tibia). Each knee has two menisci — medial and lateral. These structures help absorb shock and stabilize the joint.
+      </p>
+  
+      <div class="row mt-5">
+        <div class="col-md-6">
+          <h2 class="text-primary h4">What Causes a Meniscus Tear?</h2>
+          <p class="justify-text">
+            A <strong>meniscus tear</strong> can result from sudden twisting or turning movements, often during sports or heavy lifting. Degenerative tears are also common in older adults due to cartilage wear over time.
+          </p>
+          <ul>
+            <li>Sharp pain during twisting or squatting</li>
+            <li>Swelling and stiffness</li>
+            <li>Locking or catching sensation in the knee</li>
+            <li>Difficulty straightening the leg</li>
+          </ul>
+          <p class="justify-text">
+            Treatment depends on the tear's location and severity. Minor tears may heal with rest and therapy, while severe or persistent cases may require arthroscopic surgery.
+          </p>
+        </div>
+  
+        <div class="col-md-6">
+          <h2 class="text-primary h4">Diagnosis & Treatment</h2>
+          <p class="justify-text">
+            Doctors typically diagnose meniscus tears through physical examination and MRI. Non-surgical treatments include:
+          </p>
+          <ul>
+            <li>RICE: Rest, Ice, Compression, Elevation</li>
+            <li>Anti-inflammatory medication</li>
+            <li>Physiotherapy</li>
+          </ul>
+          <p class="justify-text">
+            In more complex cases, minimally invasive surgery (meniscectomy or repair) may be performed to remove or stitch the torn cartilage.
+          </p>
+        </div>
+      </div>
+  
+      <div class="mt-5">
+        <h2 class="text-primary h4">Recovery and Rehabilitation</h2>
+        <p>
+          Most patients recover fully with appropriate care. A typical recovery plan may involve:
+        </p>
+        <ul>
+          <li>Physical therapy to strengthen muscles and regain motion</li>
+          <li>Gradual return to sports after 4–8 weeks (for minor tears)</li>
+          <li>3–6 months for full recovery after surgical repair</li>
+        </ul>
+        <p>
+          With consistent follow-up and exercise, patients can regain normal function and prevent further joint issues.
+        </p>
+      </div>
+    </section>
+  
+    <!-- Before/After Images -->
+    <div class="row row-cols-1 row-cols-md-2 g-4">
+      <!-- Before Meniscus Treatment -->
+      <div class="col-md-6">
+        <div class="card shadow-sm">
+          <img src="assets/images/knee/meniscus__tear-before.jpg" class="card-img-top border border-2 border-danger" alt="Before Treatment">
+          <div class="card-body text-center">
+            <div>
+              <h2 class="section-title">Before Meniscus Tear Treatment</h2>
+              <p class="justify-text">
+                A torn meniscus can cause sharp knee pain, locking, and difficulty in movement. Everyday tasks like walking, bending, or standing may trigger discomfort and instability.
+              </p>
+              <p class="justify-text">
+                Left untreated, a torn meniscus can lead to long-term joint damage and increase the risk of arthritis. Early intervention is key to preserving knee health.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+  
+      <!-- After Meniscus Treatment -->
+      <div class="col-md-6">
+        <div class="card shadow-sm">
+          <img src="assets/images/knee/meniscus__tear.jpg" class="card-img-top border border-2 border-primary" alt="After Treatment">
+          <div class="card-body text-center">
+            <div>
+              <h2 class="section-title">After Meniscus Tear Treatment</h2>
+              <p class="justify-text">
+                After successful treatment, patients typically regain knee mobility and strength. Pain subsides, and activities like walking, climbing stairs, or playing sports become easier.
+              </p>
+              <p class="justify-text"> 
+                With a proper rehab plan, patients can return to active lifestyles while protecting the knee from future injury.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- Highlight Note -->
+    <div class="highlight mt-4 p-4 bg-light border-start border-4 border-primary rounded">
+      <h2 class="text-info h5">Did You Know?</h2>
+      <p class="justify-text">
+        Meniscus tears are among the most common knee injuries. Timely diagnosis and treatment can prevent long-term complications and restore full knee function.
+      </p>
+    </div>
+  </ng-container>
+
+<!-- Cartilage Injury Replacement -->
+  <ng-container *ngIf="selectedTab === 3">
+    <section class="container py-5">
+      <h1 class="mb-4 text-primary h2">Expert Treatment for Knee Cartilage Damage</h1>
+      <p class="justify-text">
+        Cartilage is a smooth, flexible tissue that covers the ends of bones in joints, helping reduce friction and absorb shock. A <strong>cartilage injury</strong> in the knee can result from trauma, overuse, or degenerative conditions like osteoarthritis.
+      </p>
+  
+      <div class="row mt-5">
+        <div class="col-md-6">
+          <h2 class="text-primary h4">Causes of Cartilage Injury</h2>
+          <p>
+            Cartilage injuries can occur due to:
+          </p>
+          <ul>
+            <li>Direct trauma (falls or sports injuries)</li>
+            <li>Repetitive strain or overuse</li>
+            <li>Degenerative joint disease</li>
+            <li>Congenital abnormalities in joint structure</li>
+          </ul>
+          <p class="justify-text">
+            Damaged cartilage has limited healing ability because it lacks blood supply. Left untreated, it may lead to joint pain, stiffness, and reduced mobility.
+          </p>
+        </div>
+  
+        <div class="col-md-6">
+          <h2 class="text-primary h4">Diagnosis & Treatment</h2>
+          <p class="justify-text">
+            Diagnosis is usually done using physical exams, MRI, or arthroscopy. Treatments include:
+          </p>
+          <ul>
+            <li>Rest and anti-inflammatory medication</li>
+            <li>Viscosupplementation (hyaluronic acid injections)</li>
+            <li>Physiotherapy to restore strength and range of motion</li>
+            <li>Minimally invasive surgery (microfracture, cartilage grafts)</li>
+          </ul>
+        </div>
+      </div>
+  
+      <div class="mt-5">
+        <h2 class="text-primary h4">Recovery and Long-Term Care</h2>
+        <p>
+          Post-treatment rehabilitation is essential for joint recovery. Recovery plans include:
+        </p>
+        <ul>
+          <li>Guided physical therapy for strengthening and alignment</li>
+          <li>Low-impact activities like swimming or cycling</li>
+          <li>Weight management to reduce joint stress</li>
+        </ul>
+        <p class="justify-text">
+          With timely care, most individuals return to active lifestyles with improved joint function.
+        </p>
+      </div>
+    </section>
+  
+    <!-- Before/After Images -->
+    <div class="row row-cols-1 row-cols-md-2 g-4">
+      <!-- Before Cartilage Treatment -->
+      <div class="col-md-6">
+        <div class="card shadow-sm">
+          <img src="assets/images/knee/cartiage.jpg" class="card-img-top border border-2 border-danger" alt="Before Treatment">
+          <div class="card-body text-center">
+            <div>
+              <h2 class="section-title">Before Cartilage Injury Treatment</h2>
+              <p class="justify-text">
+                Damaged cartilage can cause chronic knee pain, grinding sensations, and reduced joint movement. Patients often struggle with squatting, walking long distances, or using stairs.
+              </p>
+              <p class="justify-text">
+                Untreated cartilage injuries can worsen over time, contributing to joint instability and arthritis.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+  
+      <!-- After Cartilage Treatment -->
+      <div class="col-md-6">
+        <div class="card shadow-sm">
+          <img src="assets/images/knee/cartilage-after.webp" class="card-img-top border border-2 border-success" alt="After Treatment">
+          <div class="card-body text-center">
+            <div>
+              <h2 class="section-title">After Cartilage Injury Treatment</h2>
+              <p class="justify-text">
+                After proper treatment, patients report improved flexibility, less pain, and better joint mechanics. Recovery allows for a return to normal activities and even sports, depending on severity.
+              </p>
+              <p class="justify-text">
+                A structured rehab plan helps rebuild joint strength and prevent recurrence of injury.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- Highlight Note -->
+    <div class="highlight mt-4 p-4 bg-light border-start border-4 border-primary rounded">
+      <h2 class="text-info h5">Did You Know?</h2>
+      <p class="justify-text">
+        Cartilage damage is often overlooked in early stages. Early detection and non-invasive treatment can prevent future arthritis and joint replacement.
+      </p>
+    </div>
+  </ng-container>
+
+  <!-- Knee Arthroscopy Replacement -->
+  <ng-container *ngIf="selectedTab === 4">
+    <section class="container py-5">
+      <h1 class="mb-4 text-primary h2">Knee Arthroscopy for Diagnosis and Treatment of Joint Problems</h1>
+      <p class="justify-text">
+        <strong>Knee arthroscopy</strong> is a minimally invasive surgical procedure that allows orthopedic surgeons to view and treat problems inside the knee joint using a small camera called an arthroscope. It’s commonly used for diagnosing and treating issues like torn ligaments, damaged cartilage, and inflamed joint linings.
+      </p>
+  
+      <div class="row mt-5">
+        <div class="col-md-6">
+          <h2 class="text-primary h4">Why It's Done</h2>
+          <p>
+            Arthroscopy may be recommended for:
+          </p>
+          <ul>
+            <li>Torn meniscus or ACL injuries</li>
+            <li>Loose bone fragments or cartilage damage</li>
+            <li>Inflamed synovial tissue or plica syndrome</li>
+            <li>Knee pain without a clear diagnosis on MRI</li>
+          </ul>
+          <p>
+            It allows precise treatment with minimal trauma to surrounding tissues.
+          </p>
+        </div>
+  
+        <div class="col-md-6">
+          <h2 class="text-primary h4">Benefits of Arthroscopy</h2>
+          <ul>
+            <li>Smaller incisions and less scarring</li>
+            <li>Reduced pain and faster recovery</li>
+            <li>Lower risk of complications compared to open surgery</li>
+            <li>Same-day discharge in most cases</li>
+          </ul>
+          <p class="justify-text">
+            It’s often performed as a day-care procedure and can treat multiple conditions simultaneously.
+          </p>
+        </div>
+      </div>
+  
+      <div class="mt-5">
+        <h2 class="text-primary h4">Recovery Timeline</h2>
+        <p class="justify-text">
+          Most patients resume walking within a few days and return to work or light activities in 1–2 weeks. Full recovery for athletes may take 4–6 weeks. Physical therapy enhances joint strength and flexibility.
+        </p>
+      </div>
+    </section>
+  
+    <!-- Before/After Images -->
+    <div class="row row-cols-1 row-cols-md-2 g-4">
+      <!-- Before Arthroscopy -->
+      <div class="col-md-6">
+        <div class="card shadow-sm">
+          <img src="assets/images/knee/knee-5-before.jpg" class="card-img-top border border-2 border-danger" alt="Before Treatment">
+          <div class="card-body text-center">
+            <h2 class="section-title">Before Knee Arthroscopy</h2>
+            <p class="justify-text">
+              Patients often experience persistent knee pain, swelling, stiffness, or mechanical symptoms like locking or catching. These symptoms may interfere with daily life, exercise, and work.
+            </p>
+            <p class="justify-text">
+              Without proper diagnosis and treatment, chronic conditions may worsen, leading to cartilage degeneration and reduced joint mobility.
+            </p>
+          </div>
+        </div>
+      </div>
+  
+      <!-- After Arthroscopy -->
+      <div class="col-md-6">
+        <div class="card shadow-sm">
+          <img src="assets/images/knee/knee-6.jpg" class="card-img-top border border-2 border-primary" alt="After Treatment">
+          <div class="card-body text-center">
+            <h2 class="section-title">After Knee Arthroscopy</h2>
+            <p class="justify-text">
+              Following arthroscopy, patients typically notice reduced pain, improved range of motion, and better joint stability. Recovery is quick and most return to normal activities in a few weeks.
+            </p>
+            <p class="justify-text">
+              With physical therapy, long-term outcomes are excellent, especially when combined with lifestyle modifications.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- Highlight Note -->
+    <div class="highlight mt-4 p-4 bg-light border-start border-4 border-primary rounded">
+      <h2 class="text-info h5">Did You Know?</h2>
+      <p class="justify-text">
+        Knee arthroscopy is one of the most common orthopedic procedures worldwide, with over 4 million surgeries performed annually. It's highly effective in treating internal knee damage with minimal risk.
+      </p>
+    </div>
+  </ng-container>
+
+  <!-- HTO -->
+  <ng-container *ngIf="selectedTab === 5">
+    <section class="container py-5">
+      <h1 class="mb-4 text-primary h2">High Tibial Osteotomy for Improved Knee Alignment</h1>
+      <p>
+        <strong>High Tibial Osteotomy (HTO)</strong> is a joint-preserving surgical procedure used to treat early-stage osteoarthritis or deformities in the knee, especially when the wear is localized to one side (typically the inner/medial side). It works by realigning the knee joint to shift the body’s weight to the healthier part of the knee.
+      </p>
+  
+      <div class="row mt-5">
+        <div class="col-md-6">
+          <h2 class="text-primary h4">When Is HTO Recommended?</h2>
+          <ul>
+            <li>Early-stage knee arthritis limited to one compartment</li>
+            <li>Patients under 60 who are active and want to delay knee replacement</li>
+            <li>Varus (bow-legged) deformity causing uneven load on the knee</li>
+            <li>Persistent pain and functional limitation with conservative treatments</li>
+          </ul>
+          <p class="justify-text">
+            HTO helps preserve the natural knee joint and may delay or prevent the need for a total knee replacement.
+          </p>
+        </div>
+  
+        <div class="col-md-6">
+          <h2 class="text-primary h4">How the Procedure Works</h2>
+          <p class="justify-text">
+            The surgeon makes a small incision near the top of the shinbone (tibia), cuts the bone, and realigns it to redistribute weight. A metal plate or bone graft is used to hold the bone in the new position while it heals.
+          </p>
+          <ul>
+            <li>Corrects knee alignment</li>
+            <li>Reduces pressure on the damaged side</li>
+            <li>Promotes joint longevity</li>
+          </ul>
+        </div>
+      </div>
+  
+      <div class="mt-5">
+        <h2 class="text-primary h4">Recovery After HTO</h2>
+        <p class="justify-text">
+          Recovery involves protected weight-bearing with crutches for 6–8 weeks, followed by physiotherapy to regain strength and mobility. Most patients return to daily activities and light sports within 3–6 months.
+        </p>
+      </div>
+    </section>
+  
+    <!-- Before/After Images -->
+    <div class="row row-cols-1 row-cols-md-2 g-4">
+      <!-- Before HTO -->
+      <div class="col-md-6">
+        <div class="card shadow-sm">
+          <img src="assets/images/knee/hto-surgery.jpg" class="card-img-top border border-2 border-danger" alt="Before Treatment">
+          <div class="card-body text-center">
+            <h2 class="section-title">Before High Tibial Osteotomy</h2>
+            <p class="justify-text">
+              Patients often experience pain on the inner side of the knee due to misalignment. This can lead to difficulty walking, standing, or climbing stairs, especially in younger, active individuals.
+            </p>
+            <p>
+              Without correction, the deformity can worsen and accelerate joint degeneration.
+            </p>
+          </div>
+        </div>
+      </div>
+  
+      <!-- After HTO -->
+      <div class="col-md-6">
+        <div class="card shadow-sm">
+          <img src="assets/images/knee/after-hto-surgery.png" class="card-img-top border border-2 border-success" alt="After Treatment">
+          <div class="card-body text-center">
+            <h2 class="section-title">After High Tibial Osteotomy</h2>
+            <p class="justify-text">
+              After realignment and healing, patients often experience improved knee function, pain relief, and better mobility. Activities like walking, light jogging, or recreational sports become possible again.
+            </p>
+            <p class="justify-text">
+              HTO effectively delays or prevents the need for total knee replacement in many patients.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- Highlight Note -->
+    <div class="highlight mt-4 p-4 bg-light border-start border-4 border-primary rounded">
+      <h2 class="text-info h5">Did You Know?</h2>
+      <p class="justify-text">
+        High Tibial Osteotomy can add 5–10 years of healthy joint life by offloading the affected side. It's a powerful alternative to early knee replacement for younger, active patients.
+      </p>
+    </div>
+  </ng-container>
+  
+  <!-- Knee Deformities -->
+  <ng-container *ngIf="selectedTab === 6">
+    <section class="container py-5">
+      <h1 class="mb-4 text-primary h2">Knee Deformity Correction for Better Alignment and Stability</h1>
+      <p class="justify-text">
+        <strong>Knee deformities</strong> refer to abnormal alignment or angulation of the knee joint. These may be present at birth or develop over time due to injury, arthritis, or bone diseases. Common types include <strong>Genu Varum (bow legs)</strong> and <strong>Genu Valgum (knock knees)</strong>.
+      </p>
+  
+      <div class="row mt-5">
+        <div class="col-md-6">
+          <h2 class="text-primary h4">Causes of Knee Deformities</h2>
+          <ul>
+            <li>Congenital or developmental abnormalities</li>
+            <li>Osteoarthritis and cartilage degeneration</li>
+            <li>Vitamin D deficiency (rickets)</li>
+            <li>Injuries or improper bone healing</li>
+          </ul>
+          <p class="justify-text">
+            These deformities can lead to uneven wear of the joint, pain, instability, and impaired mobility over time.
+          </p>
+        </div>
+  
+        <div class="col-md-6">
+          <h2 class="text-primary h4">Symptoms and Effects</h2>
+          <ul>
+            <li>Visible bowing or angulation of the legs</li>
+            <li>Knee pain, especially on one side</li>
+            <li>Unsteady gait or limping</li>
+            <li>Early-onset arthritis</li>
+          </ul>
+          <p class="justify-text">
+            Early diagnosis and treatment are essential to prevent long-term joint damage and improve quality of life.
+          </p>
+        </div>
+      </div>
+  
+      <div class="mt-5">
+        <h2 class="text-primary h4">Treatment Options</h2>
+        <p class="justify-text">
+          Treatment depends on the severity and cause of the deformity. In mild cases, physiotherapy and braces may help. Severe deformities often require surgical correction, such as:
+        </p>
+        <ul>
+          <li>Guided growth in children</li>
+          <li>Osteotomy for realignment</li>
+          <li>Total knee replacement in advanced arthritis</li>
+        </ul>
+      </div>
+    </section>
+  
+    <!-- Before/After Images -->
+    <div class="row row-cols-1 row-cols-md-2 g-4">
+      <!-- Before Knee Deformity Treatment -->
+      <div class="col-md-6">
+        <div class="card shadow-sm">
+          <img src="assets/images/knee/defrmcy-1.jpg" class="card-img-top border border-2 border-danger" alt="Before Treatment">
+          <div class="card-body text-center">
+            <h2 class="section-title">Before Knee Deformity Correction</h2>
+            <p class="justify-text">
+              Untreated deformities cause uneven load distribution in the knee joint, leading to joint pain, mechanical strain, and early degeneration. The condition worsens with time, affecting walking and posture.
+            </p>
+            <p class="justify-text">
+              Many patients experience frequent falls, imbalance, and decreased confidence in mobility.
+            </p>
+          </div>
+        </div>
+      </div>
+  
+      <!-- After Knee Deformity Treatment -->
+      <div class="col-md-6">
+        <div class="card shadow-sm">
+          <img src="assets/images/knee/defrmcy.jpg" class="card-img-top border border-2 border-success" alt="After Treatment">
+          <div class="card-body text-center">
+            <h2 class="section-title">After Knee Deformity Correction</h2>
+            <p class="justify-text">
+              Post-surgical realignment dramatically improves posture, joint function, and pain levels. Patients often report restored confidence, enhanced mobility, and better overall limb alignment.
+            </p>
+            <p class="justify-text">
+              Correcting the deformity also prevents or delays the need for joint replacement in the future.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- Highlight Note -->
+    <div class="highlight mt-4 p-4 bg-light border-start border-4 border-primary rounded">
+      <h2 class="text-info h5">Did You Know?</h2>
+      <p class="justify-text">
+        Children with deformities like knock knees or bow legs often self-correct with growth. However, persistent or worsening deformities after age 10 should be evaluated by an orthopedic specialist.
+      </p>
+    </div>
+  </ng-container>    
+  
+  <!-- Knee Arthritis -->
+  <ng-container *ngIf="selectedTab === 7">
+    <section class="container py-5">
+      <h1 class="mb-4 text-primary h2">Knee Arthritis Treatment for Better Movement</h1>
+      <p class="justify-text">
+        <strong>Knee Arthritis</strong> is a degenerative joint disease characterized by the breakdown of cartilage in the knee joint, leading to pain, stiffness, and swelling. The most common type is <strong>Osteoarthritis</strong>, which develops with age or overuse.
+      </p>
+  
+      <div class="row mt-5">
+        <div class="col-md-6">
+          <h2 class="text-primary h4">Symptoms of Knee Arthritis</h2>
+          <ul>
+            <li>Persistent knee pain and tenderness</li>
+            <li>Stiffness, especially after rest or in the morning</li>
+            <li>Swelling and warmth in the joint</li>
+            <li>Cracking or grinding sensation during movement</li>
+            <li>Decreased range of motion and difficulty walking</li>
+          </ul>
+          <p class="justify-text">
+            Symptoms may worsen with time, especially if left untreated. Advanced stages of arthritis may severely limit daily activities.
+          </p>
+        </div>
+  
+        <div class="col-md-6">
+          <h2 class="text-primary h4">Causes and Risk Factors</h2>
+          <ul>
+            <li>Aging and wear-and-tear</li>
+            <li>Previous knee injuries</li>
+            <li>Obesity increasing joint stress</li>
+            <li>Genetic predisposition</li>
+            <li>Repetitive strain from work or sports</li>
+          </ul>
+          <p class="justify-text"> 
+            Understanding risk factors allows early intervention and can slow the progression of the disease.
+          </p>
+        </div>
+      </div>
+  
+      <div class="mt-5">
+        <h2 class="text-primary h4">Treatment Options</h2>
+        <p class="justify-text">
+          Treatment depends on the stage and severity. Conservative methods are tried first, followed by surgical intervention in advanced cases.
+        </p>
+        <ul>
+          <li>Physical therapy and weight management</li>
+          <li>Medications for pain and inflammation</li>
+          <li>Injections (steroids or hyaluronic acid)</li>
+          <li>Assistive devices like braces</li>
+          <li>Total or partial knee replacement surgery</li>
+        </ul>
+      </div>
+    </section>
+  
+    <!-- Before/After Cards -->
+    <div class="row row-cols-1 row-cols-md-2 g-4 mt-3">
+      <div class="col-md-6">
+        <div class="card shadow-sm">
+          <img src="assets/images/knee/knee-arthritis-before.jpg" class="card-img-top border border-2 border-danger" alt="Before Treatment">
+          <div class="card-body text-center">
+            <h2 class="section-title">Before Treatment</h2>
+            <p class="justify-text">
+              Patients with knee arthritis often struggle with constant pain, reduced mobility, and joint stiffness. Walking, climbing stairs, or standing for extended periods becomes increasingly difficult.
+            </p>
+            <p class="justify-text">
+              Without appropriate care, the joint may become deformed, and quality of life drastically declines.
+            </p>
+          </div>
+        </div>
+      </div>
+  
+      <div class="col-md-6">
+        <div class="card shadow-sm">
+          <img src="assets/images/knee/knee-arthritis.png" class="card-img-top border border-2 border-primary" alt="After Treatment">
+          <div class="card-body text-center">
+            <h2 class="section-title">After Treatment</h2>
+            <p class="justify-text">
+              After proper intervention—whether conservative or surgical—pain reduces significantly, and patients regain confidence in walking and moving freely. Swelling and stiffness are controlled.
+            </p>
+            <p class="justify-text">
+              With consistent rehab and follow-up, individuals can resume an active and independent lifestyle.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- Highlight Note -->
+    <div class="highlight mt-4 p-4 bg-light border-start border-4 border-primary rounded">
+      <h2 class="text-info h5">Did You Know?</h2>
+      <p class="justify-text">
+        Knee arthritis affects over 250 million people worldwide. Early diagnosis, lifestyle changes, and physiotherapy can delay the need for surgery and significantly improve joint health.
+      </p>
+    </div>
+  </ng-container>
+  </div>
+
+  <!-- ADDED: visible FAQ section (same data as the FAQPage schema) -->
+  <app-service-faq></app-service-faq>
+</ng-container> <!-- closes the ng-container opened at the top -->
+
+  <!-- Image loop: hidden on /services -->
+  <section class="loop-section" *ngIf="!isServicesPage">
+    <div class="loop-slide m-3">
+    <div class="loop-track">
+      <!-- Original set -->
+      <img src="assets/images/knee/image-1.JPG" class="m-2 w-100">
+      <img src="assets/images/knee/image-2.JPG" class="m-2">
+      <img src="assets/images/knee/image-3.JPG" class="m-2">
+      <img src="assets/images/knee/image-4.JPG" class="m-2">
+      <img src="assets/images/knee/image-5.JPG" class="m-2">
+      <img src="assets/images/knee/image-6.JPG" class="m-2">
+      <img src="assets/images/knee/image-7.JPG" class="m-2">
+      <img src="assets/images/knee/image-8.JPG" class="m-2">
+      <img src="assets/images/knee/image-9.JPG" class="m-2">
+      <img src="assets/images/knee/image-1.JPG" class="m-2">
+      <img src="assets/images/knee/image-2.JPG" class="m-2">
+      <img src="assets/images/knee/image-3.JPG" class="m-2">
+      <img src="assets/images/knee/image-4.JPG" class="m-2">
+      <img src="assets/images/knee/image-5.JPG" class="m-2">
+      <img src="assets/images/knee/image-6.JPG" class="m-2">
+      <img src="assets/images/knee/image-7.JPG" class="m-2">
+      <img src="assets/images/knee/image-8.JPG" class="m-2">
+      <img src="assets/images/knee/image-9.JPG" class="m-2">
+      <img src="assets/images/knee/image-2.JPG" class="m-2">
+      <img src="assets/images/knee/image-3.JPG" class="m-2">
+      <img src="assets/images/knee/image-4.JPG" class="m-2">
+      <img src="assets/images/knee/image-5.JPG" class="m-2">
+      <img src="assets/images/knee/image-6.JPG" class="m-2">
+    </div>
+    </div>
+  </section>

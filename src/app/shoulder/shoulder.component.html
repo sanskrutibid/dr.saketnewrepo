@@ -1,0 +1,73 @@
+<div class="container-fluid py-5">
+    <div class="row py-5">
+
+        <!-- Content (full width - service menu removed, each service opens on its own URL) -->
+        <div class="col-12 col-lg-10 mx-auto">
+            <ng-container *ngIf="shoulderTabs[selectedTab] as currentTab">
+                <div class="tab-content p-4 border rounded bg-white shadow-sm">
+                    <!-- Title & Description with Video -->
+                    <div class="row mb-4 align-items-center">
+                        <!-- Left: Video -->
+                        <div class="col-md-6">
+                            <div class="ratio ratio-16x9">
+                                <iframe [src]="currentTab.videoUrl | safeUrl" frameborder="0" allowfullscreen></iframe>
+                            </div>
+                        </div>
+
+                        <!-- Right: Title + Description -->
+                        <div class="col-md-6">
+                            <h1 class="text-primary fw-bold text-uppercase h3">{{ currentTab.h1 }}</h1>
+                            <p>{{ currentTab?.description }}</p>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6">
+                            <!-- Types -->
+                            <div class="mb-3" *ngIf="currentTab?.details?.types?.length">
+                                <h2 class="fw-semibold text-secondary h5">Types / Treatment Options</h2>
+                                <ul class="list-unstyled">
+                                    <li *ngFor="let type of currentTab.details.types">
+                                      <span class="icon">➡️</span> {{ type.content }}
+                                    </li>
+                                  </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <!-- Benefits -->
+                            <div class="mb-3" *ngIf="currentTab?.details?.benefits?.length">
+                                <h2 class="fw-semibold text-secondary h5">Benefits</h2>
+                                <ul>
+                                    <li *ngFor="let benefit of currentTab.details.benefits">✅ {{ benefit }}</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- When to Consider / Use -->
+                    <div class="mb-3 text" *ngIf="currentTab?.details?.whenToUse?.length">
+                        <h2 class="fw-semibold text-secondary h5">When to Seek Treatment</h2>
+                        <ul>
+                            <li *ngFor="let condition of currentTab.details.whenToUse">📌 {{ condition }}</li>
+                        </ul>
+                    </div>
+
+                    <!-- Before/After Images -->
+                    <div class="row text-center" *ngIf="currentTab.beforeImage && currentTab.afterImage">
+                        <div class="col-md-6 mb-3">
+                            <h2 class="text-danger h5">Before</h2>
+                            <img [src]="currentTab.beforeImage" class="img-fluid rounded shadow" alt="Before" />
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <h2 class="text-success h5">After</h2>
+                            <img [src]="currentTab.afterImage" class="img-fluid rounded shadow" alt="After" />
+                        </div>
+                    </div>
+                </div>
+            </ng-container>
+
+            <!-- ADDED: visible FAQ section (same data as the FAQPage schema) -->
+            <app-service-faq></app-service-faq>
+        </div>
+    </div>
+</div>

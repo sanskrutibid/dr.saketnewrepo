@@ -1,0 +1,60 @@
+<!-- Selected service content (each service opens on its own URL) -->
+<div class="service-page container" *ngIf="services[selectedIndex] as service">
+
+  <!-- Title -->
+  <header class="service-hero text-center">
+    <span class="service-badge">{{ service.title }}</span>
+    <h1 class="service-title">{{ service.h1 }}</h1>
+    <div class="title-line"></div>
+  </header>
+
+  <!-- Video shows only when a link exists (hidden for Paediatric - expired link removed) -->
+  <div class="video-wrap ratio ratio-16x9" *ngIf="service.video">
+    <iframe [src]="service.video | safeUrl" allowfullscreen></iframe>
+  </div>
+
+  <!-- What / Why / How -->
+  <section class="info-card">
+    <h2 class="section-heading"><span class="icon">ℹ️</span> What Is It?</h2>
+    <p>{{ service.what }}</p>
+  </section>
+
+  <section class="info-card">
+    <h2 class="section-heading"><span class="icon">🩺</span> Why Should You Consult?</h2>
+    <p>{{ service.why }}</p>
+  </section>
+
+  <section class="info-card">
+    <h2 class="section-heading"><span class="icon">⚙️</span> How Does It Work?</h2>
+    <p>{{ service.how }}</p>
+  </section>
+
+  <!-- Benefits -->
+  <section class="info-card benefits-card">
+    <h2 class="section-heading"><span class="icon">✅</span> Benefits</h2>
+    <ul class="benefit-list">
+      <li *ngFor="let b of service.benefits">{{ b }}</li>
+    </ul>
+  </section>
+
+  <!-- Before / After -->
+  <div class="row g-4 mb-4">
+    <div class="col-md-6">
+      <div class="ba-card before">
+        <h2 class="section-heading"><span class="tag tag-before">Before</span></h2>
+        <img [src]="service.before" class="ba-img" alt="Before {{ service.title }}">
+        <p>{{ service.beforecontent }}</p>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="ba-card after">
+        <h2 class="section-heading"><span class="tag tag-after">After</span></h2>
+        <img [src]="service.after" class="ba-img" alt="After {{ service.title }}">
+        <p>{{ service.aftercontent }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ADDED: visible FAQ section (same data as the FAQPage schema) -->
+<app-service-faq></app-service-faq>
