@@ -19,9 +19,25 @@ interface ServiceGroup {
   items: ServiceItem[];
 }
 
+// ---------------------------------------------------------------
+// HIDE LINKS HERE
+// Add the exact link title to hide it from the list, e.g. ['HTO', 'GOLDIC'].
+// Leave empty to show everything.
+// ---------------------------------------------------------------
+const HIDDEN_TITLES: string[] = [
+  // 'HTO',
+];
+
+// Add a group heading here to hide the whole group, e.g. ['Regenerative Medicine'].
+const HIDDEN_GROUPS: string[] = [
+  // 'Regenerative Medicine',
+];
+
 // Builds the list of links for a group (titles must follow the same order as the slugs)
 const build = (titles: string[], slugs: string[]): ServiceItem[] =>
-  titles.map((title, i) => ({ title, slug: slugs[i] }));
+  titles
+    .map((title, i) => ({ title, slug: slugs[i] }))
+    .filter(item => !HIDDEN_TITLES.includes(item.title));
 
 @Component({
   selector: 'app-services',
@@ -71,5 +87,5 @@ export class ServicesComponent {
         OTHER_SERVICE_SLUGS
       )
     }
-  ];
+  ].filter(g => !HIDDEN_GROUPS.includes(g.heading) && g.items.length > 0);
 }
