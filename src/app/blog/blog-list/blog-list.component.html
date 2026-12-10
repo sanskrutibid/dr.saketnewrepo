@@ -35,7 +35,7 @@
  
             <!-- Blog Title --> 
             <h2 class="card-title fw-bold text-dark mb-3 line-clamp-2 title-hover h5 blog-title"> 
-              <a [routerLink]="['/', blogService.getBlogSlug(blog)]" class="text-decoration-none text-dark"> 
+              <a [routerLink]="['/blog', blogService.getBlogSlug(blog)]" class="text-decoration-none text-dark"> 
                 {{ blog.title }} 
               </a> 
             </h2> 
@@ -48,7 +48,7 @@
             <!-- Read More Link / Button --> 
             <div class="mt-auto pt-3 border-top d-flex align-items-center justify-content-between"> 
               <span class="small text-muted fw-medium"><i class="fas fa-circle-user me-1"></i> {{ blog.author }}</span> 
-              <a [routerLink]="['/', blogService.getBlogSlug(blog)]" class="btn btn-outline-primary rounded-pill px-3 py-1 btn-sm fw-semibold read-more-btn"> 
+              <a [routerLink]="['/blog', blogService.getBlogSlug(blog)]" class="btn btn-outline-primary rounded-pill px-3 py-1 btn-sm fw-semibold read-more-btn"> 
                 Read More <i class="fas fa-arrow-right ms-1"></i> 
               </a> 
             </div> 

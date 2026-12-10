@@ -94,7 +94,7 @@ const PAGE_SEO: { [path: string]: PageSeo } = {
   '/location': {
     title: 'Clinic Locations in Nagpur | Dr. Saket Mundhada',
     description:
-      'Consulting at SMC Orthopaedic SuperSpeciality Centre, Ganeshpeth, and NSH Hospital, Nagpur. Timings and directions.'
+      'Consulting at SMC Orthopaedic SuperSpeciality Centre, Ganeshpeth, Nagpur. Timings and directions.'
   },
   '/gallery': {
     title: 'Clinic & Surgery Gallery | Dr. Saket Mundhada, Nagpur',
@@ -109,12 +109,12 @@ const PAGE_SEO: { [path: string]: PageSeo } = {
   '/contact': {
     title: 'Contact Dr. Saket Mundhada | Orthopaedic Surgeon, Nagpur',
     description:
-      'Call +91 85188 81929 or visit SMC Orthopaedic SuperSpeciality Centre, Model Mill Square, Ganeshpeth, Nagpur. Mon to Sat: clinic 5 to 8:30 PM, NSH Hospital 11 AM to 4 PM.'
+      'Call +91 85188 81929 or visit SMC Orthopaedic SuperSpeciality Centre, Model Mill Square, Ganeshpeth, Nagpur. Mon to Sat: clinic 5 to 8:30 PM.'
   },
   '/appointment': {
     title: 'Book an Appointment | Dr. Saket Mundhada, Nagpur',
     description:
-      'Book a consultation with Dr. Saket Mundhada, orthopaedic and joint replacement surgeon, Nagpur. Monday to Saturday: clinic 5 to 8:30 PM, NSH Hospital 11 AM to 4 PM.'
+      'Book a consultation with Dr. Saket Mundhada, orthopaedic and joint replacement surgeon, Nagpur. Monday to Saturday: clinic 5 to 8:30 PM.'
   },
   '/terms': {
     title: 'Terms and Conditions | Dr. Saket Mundhada',

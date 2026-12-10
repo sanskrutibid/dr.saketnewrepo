@@ -87,7 +87,7 @@ export class DigitalCardComponent implements OnInit {
 
   // live clinic status (Mon-Sat)
   private updateStatus(): void {
-    const S = [{ n: 'NSH Hospital', s: 11, e: 16 }, { n: 'SMC Centre, Ganeshpeth', s: 17, e: 20.5 }];
+    const S = [{ n: 'SMC Centre, Ganeshpeth', s: 17, e: 20.5 }];
     const A = 9, B = 21;
     const fmt = (h: number) => {
       const m = Math.round((h % 1) * 60);

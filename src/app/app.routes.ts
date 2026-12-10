@@ -14,8 +14,9 @@ const shoulderLoader = () => import('./shoulder/shoulder.component').then(m => m
 const hipLoader = () => import('./hip/hip.component').then(m => m.HipComponent);
 const regenerativeLoader = () => import('./regenerative-medicine/regenerative-medicine.component').then(m => m.RegenerativeMedicineComponent);
 const otherServicesLoader = () => import('./other-services/other-services.component').then(m => m.OtherServicesComponent);
+const blogDetailLoader = () => import('./blog/blog-detail/blog-detail.component').then(m => m.BlogDetailComponent);
 
-// A blog guide is only matched when its slug really exists in blog.data.ts.
+// Old blog URLs (/your-blog-slug) are only redirected when the slug really exists in blog.data.ts.
 // Any other single-segment address falls through to the not-found page below.
 const blogExists: CanMatchFn = (_route, segments) => {
   const slug = segments.length === 1 ? segments[0].path : '';
@@ -33,14 +34,14 @@ export const routes: Routes = [
     { path: 'gallery', loadComponent: () => import('./gellery/gellery.component').then(m => m.GelleryComponent) },
     { path: 'blog', loadComponent: () => import('./blog/blog-list/blog-list.component').then(m => m.BlogListComponent) },
 
-    // Old blog URLs (/blog/some-slug) -> 301-style redirect to the new URL (/some-slug)
-    { path: 'blog/:slug', redirectTo: ':slug' },
+    // ===== Blog detail page: URL is /blog/your-blog-slug =====
+    { path: 'blog/:slug', loadComponent: blogDetailLoader },
 
     { path: 'about', loadComponent: () => import('./about-us/about-us.component').then(m => m.AboutUsComponent) },
     { path: 'contact', loadComponent: () => import('./contacts/contacts.component').then(m => m.ContactsComponent) },
 
     // ===== Digital Card page: /digital-card =====
-    // Must stay ABOVE the ':slug' blog route and the '**' not-found route.
+    // Must stay ABOVE the ':slug' redirect route and the '**' not-found route.
     { path: 'digital-card', loadComponent: () => import('./digital-card/digital-card.component').then(m => m.DigitalCardComponent) },
 
     // ===== FAQ page (footer link) =====
@@ -116,9 +117,9 @@ export const routes: Routes = [
     { path: 'location/knee-replacement-specialist-near-sitabuldi-nagpur', loadComponent: () => import('./location/knee-replacement-specialist-near-sitabuldi-nagpur/knee-replacement-specialist-near-sitabuldi-nagpur.component').then(m => m.KneeReplacementSpecialistNearSitabuldiNagpurComponent) },
     { path: 'knee-replacement-specialist-near-sitabuldi-nagpur', loadComponent: () => import('./location/knee-replacement-specialist-near-sitabuldi-nagpur/knee-replacement-specialist-near-sitabuldi-nagpur.component').then(m => m.KneeReplacementSpecialistNearSitabuldiNagpurComponent) },
 
-    // ===== Blog detail page: URL is /your-blog-slug (no /blog prefix) =====
+    // ===== Old blog URL: /your-blog-slug -> redirect to /blog/your-blog-slug =====
     // Only matches slugs that exist (see blogExists above).
-    { path: ':slug', canMatch: [blogExists], loadComponent: () => import('./blog/blog-detail/blog-detail.component').then(m => m.BlogDetailComponent) },
+    { path: ':slug', canMatch: [blogExists], redirectTo: 'blog/:slug' },
 
     // ===== Not found: MUST stay LAST =====
     { path: '404', loadComponent: () => import('./not-found.component').then(m => m.NotFoundComponent) },

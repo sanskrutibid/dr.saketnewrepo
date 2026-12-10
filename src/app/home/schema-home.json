@@ -39,10 +39,6 @@
         "Fracture and trauma surgery",
         "Regenerative medicine"
       ],
-      "hospitalAffiliation": {
-        "@type": "Hospital",
-        "name": "NSH Hospital, Nagpur"
-      },
       "worksFor": { "@id": "https://drsaketmundhada.com/#clinic" },
       "areaServed": { "@type": "City", "name": "Nagpur" },
       "sameAs": [

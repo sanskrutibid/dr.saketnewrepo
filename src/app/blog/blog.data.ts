@@ -1304,7 +1304,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
         heading: "Where to Consult: SMC Clinic, Nagpur",
 
         paragraphs: [
-          "If knee pain, swelling, clicking or locking is troubling you, you can consult Dr. Saket Mundhada at SMC Clinic, Nagpur for a detailed knee evaluation and a treatment plan suited to your condition. He also consults at NSH Hospital, Nagpur."
+          "If knee pain, swelling, clicking or locking is troubling you, you can consult Dr. Saket Mundhada at SMC Clinic, Nagpur for a detailed knee evaluation and a treatment plan suited to your condition."
         ],
 
         bulletPoints: [

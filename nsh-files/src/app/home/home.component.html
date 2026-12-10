@@ -1,0 +1,1556 @@
+<!-- =========================================================
+     MAIN H1 (first heading on the home page, hidden visually
+     so the design stays exactly the same)
+========================================================= -->
+
+<h1 class="visually-hidden">Orthopaedic and Joint Replacement Surgeon in Nagpur</h1>
+
+
+<!-- =========================================================
+     INTRO (new: says who the doctor is, directly under the H1)
+========================================================= -->
+
+<section class="hero-intro">
+
+  <div class="hero-intro-inner">
+
+    <p class="hero-lead">
+      Dr. Saket Mundhada (MBBS, MS Orthopaedics from KEM Mumbai, FARS) is an
+      orthopaedic and joint replacement surgeon in Nagpur with over 13 years
+      of practice. He operates on knees, hips and shoulders, from keyhole
+      ligament repair to full joint replacement. He consults at NSH Hospital
+      from 11 am to 4 pm and at SMC Orthopaedic SuperSpeciality Centre,
+      Ganeshpeth, from 5 to 8:30 pm, Monday to Saturday.
+    </p>
+
+    <div class="hero-actions">
+
+      <a class="hero-btn hero-btn-primary" routerLink="/appointment">
+        Book an appointment
+      </a>
+
+      <a class="hero-btn hero-btn-outline" href="tel:+918518881929">
+        Call +91 85188 81929
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     CREW CAROUSEL
+========================================================= -->
+
+<section class="bg-light p-5">
+
+  <div class="crew-carousel">
+
+    <button
+      class="crew-arrow crew-left"
+      type="button"
+      aria-label="Previous slide"
+      (click)="prev()">
+      ‹
+    </button>
+
+    <div class="crew-track">
+
+      <div
+        class="crew-card"
+        *ngFor="let member of crewMembers; let i = index"
+        [ngClass]="getCardClass(i)"
+        (click)="updateCrewCarousel(i)">
+
+        <img
+          [src]="member.img"
+          [alt]="member.alt"
+          [attr.width]="member.width"
+          [attr.height]="member.height"
+          [attr.loading]="i === 0 ? 'eager' : 'lazy'"
+          [attr.fetchpriority]="i === 0 ? 'high' : null"
+          title="Dr. Saket Mundhada">
+
+        <div class="crew-overlay">
+
+          <!-- was <h2>: repeated six times; the one H2 is in the doctor section -->
+          <p class="slide-name text-white h3">
+            {{ member.name }}
+          </p>
+
+          <p class="text-white">
+            {{ member.role }}
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <button
+      class="crew-arrow crew-right"
+      type="button"
+      aria-label="Next slide"
+      (click)="next()">
+      ›
+    </button>
+
+  </div>
+
+  <div class="crew-dots">
+
+    <div
+      class="crew-dot"
+      *ngFor="let member of crewMembers; let i = index"
+      [class.active]="i === crewIndex"
+      (click)="updateCrewCarousel(i)">
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     APPOINTMENT SECTION
+========================================================= -->
+
+<section class="appointment-section d-flex flex-wrap my-4">
+
+  <div
+    class="left-section w-100"
+    data-aos="fade-right">
+
+    <h2>
+      Make an <strong>Appointment</strong>
+    </h2>
+
+    <p>
+      SMC Orthopaedic SuperSpeciality Centre for Joint Replacement,
+      Arthroscopy and Sports Injury is Dr. Saket Mundhada's own clinic in
+      Ganeshpeth for joint replacement, arthroscopy and sports injuries.
+      He also consults at NSH Hospital.
+    </p>
+
+    <a
+      routerLink="/appointment"
+      class="btn btn-schedule">
+
+      <fa-icon [icon]="faCalendar"></fa-icon>
+
+      Schedule Appointment
+
+    </a>
+
+  </div>
+
+  <div
+    class="right-section"
+    data-aos="fade-left">
+
+    <h2>
+      Opening <strong>Hours</strong>
+    </h2>
+
+    <div class="timing">
+
+      <strong>
+        NSH Hospital :
+      </strong>
+
+      <div>
+        Monday to Saturday, 11:00 AM to 4:00 PM
+      </div>
+
+    </div>
+
+    <div class="timing">
+
+      <strong>
+        SMC Orthopaedic Centre, Ganeshpeth :
+      </strong>
+
+      <div>
+        Monday to Saturday, 5:00 PM to 8:30 PM
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     ABOUT SECTION
+========================================================= -->
+
+<section
+  id="about"
+  class="doctor-wrapper py-5 px-3 mb-5 bg-white">
+
+  <div class="container-fluid">
+
+    <div class="row align-items-center">
+
+      <!-- Doctor Image -->
+
+      <div
+        class="col-lg-5 mb-4 mb-lg-0 text-center"
+        data-aos="fade-right">
+
+        <img
+          src="assets/images/dr-image.webp"
+          alt="Dr. Saket Mundhada, orthopaedic surgeon"
+          title="Dr. Saket Mundhada"
+          width="600"
+          height="600"
+          loading="lazy"
+          class="img-fluid rounded-circle shadow">
+
+      </div>
+
+      <!-- Doctor Bio -->
+
+      <div
+        class="col-lg-7 text-lg-start text-center ps-lg-5"
+        data-aos="fade-left">
+
+        <h2 class="mb-3 text-danger">
+          Dr. Saket Mundhada
+        </h2>
+
+        <h3 class="text-muted mb-3 h5">
+          MBBS, M.S. (Ortho) KEM Mumbai, FARS
+        </h3>
+
+        <p class="mb-4">
+
+          With years of advanced surgical expertise,
+          <strong class="text-danger fw-bold">
+            Dr. Saket Mundhada
+          </strong>
+          is a renowned orthopedic surgeon specializing in:
+
+        </p>
+
+        <ul class="list-unstyled mb-4 text-justify">
+
+          <li>
+            <fa-icon [icon]="faStar" class="text-danger me-2"></fa-icon>
+            Joint Replacement (Knee, Hip & Shoulder)
+          </li>
+
+          <li>
+            <fa-icon [icon]="faStar" class="text-danger me-2"></fa-icon>
+            Arthroscopy & Sports Injury Management
+          </li>
+
+          <li>
+            <fa-icon [icon]="faStar" class="text-danger me-2"></fa-icon>
+            Complex Trauma & Fracture Treatment
+          </li>
+
+          <li>
+            <fa-icon [icon]="faStar" class="text-danger me-2"></fa-icon>
+            ACL, PCL, Meniscus & Cartilage Repairs
+          </li>
+
+          <li>
+            <fa-icon [icon]="faStar" class="text-danger me-2"></fa-icon>
+            AVN (Avascular Necrosis) of Hip
+          </li>
+
+          <li>
+            <fa-icon [icon]="faStar" class="text-danger me-2"></fa-icon>
+            Rotator Cuff Tear Surgeries
+          </li>
+
+          <li>
+            <fa-icon [icon]="faStar" class="text-danger me-2"></fa-icon>
+            Shoulder Dislocation
+          </li>
+
+        </ul>
+
+        <div class="pt-3">
+
+          <a
+            routerLink="/appointment"
+            class="btn btn-dark btn-lg rounded-pill px-4">
+
+            Book an Appointment
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     SPECIALIZED TREATMENTS
+========================================================= -->
+
+<section class="p-5">
+
+  <div class="container">
+
+    <div class="row justify-content-center pt-30">
+
+      <div class="col-lg-8 my-3">
+
+        <div class="section-title text-center">
+
+          <h2
+            class="text-center mb-5 fw-bold text-danger text-uppercase py-2">
+
+            Specialized Treatments
+
+          </h2>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="row text-center gy-5 justify-content-center">
+
+      <!-- =====================================================
+           KNEE
+      ====================================================== -->
+
+      <div
+        class="col-md-3 col-sm-6 d-flex flex-column justify-content-start">
+
+        <div class="surgery-card p-2 shadow-sm mb-4">
+
+          <h3 class="fs-4">
+
+            <strong class="fs-3 text-danger">
+              KNEE
+            </strong>
+
+            <br>
+
+            Surgery
+
+          </h3>
+
+          <img
+            src="assets/images/1.png"
+            alt="Knee joint illustration"
+            title="Dr. Saket Mundhada"
+            width="610"
+            height="715"
+            loading="lazy"
+            class="img-fluid mb-3 surgery-img">
+
+          <div class="dropdown">
+
+            <button
+              class="btn btn-custom dropdown-toggle w-100"
+              type="button"
+              id="kneeDropdown"
+              data-bs-toggle="dropdown"
+              aria-expanded="false">
+
+              Explore Surgeries
+
+            </button>
+
+            <ul
+              class="dropdown-menu w-100"
+              aria-labelledby="kneeDropdown">
+
+              <li>
+                <a class="dropdown-item with-arrow" routerLink="/knee-replacement-in-nagpur">
+                  Knee Replacement
+                </a>
+              </li>
+
+              <li>
+                <a class="dropdown-item with-arrow" routerLink="/acl-pcl-tear-treatment-in-nagpur">
+                  ACL / PCL Tear
+                </a>
+              </li>
+
+              <li>
+                <a class="dropdown-item with-arrow" routerLink="/meniscus-tear-treatment-in-nagpur">
+                  Meniscus Tear
+                </a>
+              </li>
+
+              <li>
+                <a class="dropdown-item with-arrow" routerLink="/cartilage-injury-treatment-in-nagpur">
+                  Cartilage Injury
+                </a>
+              </li>
+
+              <li>
+                <a class="dropdown-item with-arrow" routerLink="/knee-arthroscopy-in-nagpur">
+                  Knee Arthroscopy
+                </a>
+              </li>
+
+              <li>
+                <a class="dropdown-item with-arrow" routerLink="/high-tibial-osteotomy-hto-in-nagpur">
+                  HTO
+                </a>
+              </li>
+
+              <li>
+                <a class="dropdown-item with-arrow" routerLink="/knee-deformity-correction-in-nagpur">
+                  Knee Deformity
+                </a>
+              </li>
+
+              <li>
+                <a class="dropdown-item with-arrow" routerLink="/knee-arthritis-treatment-in-nagpur">
+                  Knee Arthritis
+                </a>
+              </li>
+
+            </ul>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- =====================================================
+           SHOULDER
+      ====================================================== -->
+
+      <div
+        class="col-md-3 col-sm-6 d-flex flex-column justify-content-end">
+
+        <div class="surgery-card p-2 shadow-sm mt-5">
+
+          <h3 class="fs-4">
+
+            <strong class="fs-3 text-danger">
+              SHOULDER
+            </strong>
+
+            <br>
+
+            Surgery
+
+          </h3>
+
+          <img
+            src="assets/images/3.png"
+            alt="Shoulder joint illustration"
+            title="Dr. Saket Mundhada"
+            width="658"
+            height="652"
+            loading="lazy"
+            class="img-fluid mb-3 surgery-img">
+
+          <div class="dropdown">
+
+            <button
+              class="btn btn-custom dropdown-toggle w-100"
+              type="button"
+              id="shoulderDropdown"
+              data-bs-toggle="dropdown"
+              aria-expanded="false">
+
+              Explore Surgeries
+
+            </button>
+
+            <ul
+              class="dropdown-menu w-100"
+              aria-labelledby="shoulderDropdown">
+
+              <li>
+                <a class="dropdown-item with-arrow" routerLink="/shoulder-replacement-in-nagpur">
+                  Shoulder Replacement
+                </a>
+              </li>
+
+              <li>
+                <a class="dropdown-item with-arrow" routerLink="/shoulder-dislocation-treatment-in-nagpur">
+                  Shoulder Dislocation
+                </a>
+              </li>
+
+              <li>
+                <a class="dropdown-item with-arrow" routerLink="/shoulder-arthroscopy-in-nagpur">
+                  Shoulder Arthroscopy
+                </a>
+              </li>
+
+              <li>
+                <a class="dropdown-item with-arrow" routerLink="/rotator-cuff-tear-treatment-in-nagpur">
+                  Rotator Cuff Tear
+                </a>
+              </li>
+
+              <li>
+                <a class="dropdown-item with-arrow" routerLink="/frozen-shoulder-treatment-in-nagpur">
+                  Frozen Shoulder
+                </a>
+              </li>
+
+              <li>
+                <a class="dropdown-item with-arrow" routerLink="/slap-tear-treatment-in-nagpur">
+                  SLAP Tear
+                </a>
+              </li>
+
+              <li>
+                <a class="dropdown-item with-arrow" routerLink="/shoulder-arthritis-treatment-in-nagpur">
+                  Arthritis
+                </a>
+              </li>
+
+            </ul>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- =====================================================
+           HIP
+      ====================================================== -->
+
+      <div
+        class="col-md-3 col-sm-6 d-flex flex-column justify-content-start">
+
+        <div class="surgery-card p-2 shadow-sm mb-4">
+
+          <h3 class="fs-4">
+
+            <strong class="fs-3 text-danger">
+              HIP
+            </strong>
+
+            <br>
+
+            Surgery
+
+          </h3>
+
+          <img
+            src="assets/images/2.png"
+            alt="Hip joint illustration"
+            title="Dr. Saket Mundhada"
+            width="642"
+            height="638"
+            loading="lazy"
+            class="img-fluid mb-3 surgery-img">
+
+          <div class="dropdown">
+
+            <button
+              class="btn btn-custom dropdown-toggle w-100"
+              type="button"
+              id="hipDropdown"
+              data-bs-toggle="dropdown"
+              aria-expanded="false">
+
+              Explore Surgeries
+
+            </button>
+
+            <ul
+              class="dropdown-menu w-100"
+              aria-labelledby="hipDropdown">
+
+              <li>
+                <a class="dropdown-item with-arrow" routerLink="/total-hip-replacement-in-nagpur">
+                  Total Hip Replacement
+                </a>
+              </li>
+
+              <li>
+                <a class="dropdown-item with-arrow" routerLink="/hemi-hip-replacement-in-nagpur">
+                  Hemi Replacement
+                </a>
+              </li>
+
+              <li>
+                <a class="dropdown-item with-arrow" routerLink="/avn-hip-treatment-in-nagpur">
+                  AVN Hip
+                </a>
+              </li>
+
+              <li>
+                <a class="dropdown-item with-arrow" routerLink="/pelvi-acetabular-fracture-treatment-in-nagpur">
+                  Pelvi Acetabular Fracture
+                </a>
+              </li>
+
+              <li>
+                <a class="dropdown-item with-arrow" routerLink="/core-decompression-hip-in-nagpur">
+                  Core Decompression Hip
+                </a>
+              </li>
+
+            </ul>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- =====================================================
+           ROBOTIC
+           (Dr. Saket confirmed he performs robotic-assisted joint
+           replacement. Link points to the knee replacement page
+           until a dedicated robotic page exists.)
+      ====================================================== -->
+
+      <div
+        class="col-md-3 col-sm-6 d-flex flex-column justify-content-end">
+
+        <div class="surgery-card p-2 shadow-sm mt-5">
+
+          <h3 class="fs-4">
+
+            <strong class="fs-3 text-danger">
+              ROBOTIC
+            </strong>
+
+            <br>
+
+            Surgery
+
+          </h3>
+
+          <img
+            src="assets/images/4.png"
+            alt="Robotic-assisted joint replacement illustration"
+            title="Dr. Saket Mundhada"
+            width="658"
+            height="677"
+            loading="lazy"
+            class="img-fluid mb-3 surgery-img">
+
+          <a
+            class="btn btn-custom w-100"
+            routerLink="/knee-replacement-in-nagpur">
+
+            Explore Surgeries
+
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- =====================================================
+           REGENERATIVE MEDICINE
+           (icon changed: same blue line style as Knee / Shoulder / Hip)
+      ====================================================== -->
+
+      <div
+        class="col-md-3 col-sm-6 d-flex flex-column justify-content-start">
+
+        <div class="surgery-card p-2 shadow-sm mb-4">
+
+          <h3 class="fs-4">
+
+            <strong class="fs-3 text-danger">
+              REGENERATIVE
+            </strong>
+
+            <br>
+
+            Medicine
+
+          </h3>
+
+          <img
+            src="assets/images/icon/regenerative-icon.svg"
+            alt="Regenerative medicine illustration"
+            title="Dr. Saket Mundhada"
+            width="200"
+            height="200"
+            loading="lazy"
+            class="img-fluid mb-3 surgery-img">
+
+          <a
+            class="btn btn-custom w-100"
+            routerLink="/regenerative">
+
+            Explore Treatments
+
+          </a>
+
+          <p class="small text-muted mt-2 mb-0">
+            PRP, GFC, GOLDIC and adipose stem cell therapy
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <!-- =====================================================
+           OTHER (fracture and trauma, foot and ankle,
+           paediatric, spine, hand)
+           (icon changed: same blue line style as Knee / Shoulder / Hip)
+      ====================================================== -->
+
+      <div
+        class="col-md-3 col-sm-6 d-flex flex-column justify-content-start">
+
+        <div class="surgery-card p-2 shadow-sm mb-4">
+
+          <h3 class="fs-4">
+
+            <strong class="fs-3 text-danger">
+              OTHER
+            </strong>
+
+            <br>
+
+            Services
+
+          </h3>
+
+          <img
+            src="assets/images/icon/other-services-icon.svg"
+            alt="Fracture and trauma care illustration"
+            title="Dr. Saket Mundhada"
+            width="200"
+            height="200"
+            loading="lazy"
+            class="img-fluid mb-3 surgery-img">
+
+          <a
+            class="btn btn-custom w-100"
+            routerLink="/other-services">
+
+            Explore Services
+
+          </a>
+
+          <p class="small text-muted mt-2 mb-0">
+            Fracture and trauma, foot and ankle, paediatric, spine, hand
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     IN NUMBERS
+     (was "Our Achievements": counters now show only figures the
+     site uses elsewhere. Final value is in the HTML; the count-up
+     runs in the browser and is clamped between 0 and the target.
+     Numbers are <p>, not headings.)
+========================================================= -->
+
+<section
+  class="p-5"
+  #achievementsSection>
+
+  <div class="container">
+
+    <div class="row justify-content-center pt-30">
+
+      <div class="col-lg-8 my-3">
+
+        <div class="section-title text-center">
+
+          <h2
+            class="text-center mb-5 fw-bold text-danger text-uppercase py-2">
+
+            In Numbers
+
+          </h2>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="row text-center gy-4 justify-content-center">
+
+      <div
+        class="col-md-4 col-sm-6"
+        *ngFor="let item of circles">
+
+        <div class="circle-box mx-auto">
+
+          <img
+            [src]="item.image"
+            [alt]="item.title"
+            width="512"
+            height="512"
+            loading="lazy"
+            class="circle-icon">
+
+          <p
+            class="circle-number h2"
+            [attr.data-count]="item.target">
+            {{ item.current | number:'1.0-0' }}+
+          </p>
+
+        </div>
+
+        <p class="circle-title">
+          {{ item.title }}
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     HOW DR. SAKET WORKS
+     (replaces the generic Vision / Mission / Goal section.
+     Needs three sentences from the doctor (owner-inputs item 11).
+     Until he supplies them the section stays out; do not ship
+     bracketed text. Template for later:
+
+<section class="how-he-works container py-5">
+  <h2 class="text-center text-uppercase text-danger mb-4">How Dr. Saket works</h2>
+  <ul>
+    <li>How he decides between surgery and non-surgical treatment.</li>
+    <li>Who does the operation and the follow-up.</li>
+    <li>What a patient is told before agreeing to surgery, e.g. cost and recovery.</li>
+  </ul>
+</section>
+========================================================= -->
+
+
+<!-- =========================================================
+     GALLERY SECTION
+========================================================= -->
+
+<section
+  id="gallary"
+  class="py-5 bg-light"
+  data-aos="fade-left">
+
+  <div class="container-fluid">
+
+    <div class="text-center mb-5">
+
+      <h2 class="fw-bold text-danger text-uppercase py-4">
+        Clinic Gallery
+      </h2>
+
+      <p class="text-muted mb-0 h4">
+        Explore our advanced facilities and patient-friendly environment
+        through these glimpses from our clinic.
+      </p>
+
+      <a
+        routerLink="/gallery"
+        class="gallery-link-box my-5">
+
+        View More Photos
+
+        <i class="fas fa-circle-arrow-right ms-1"></i>
+
+      </a>
+
+    </div>
+
+    <div
+      class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+
+      <!-- Operation Theater -->
+
+      <div class="col mb-4">
+
+        <div class="card border-0 shadow-sm h-100">
+
+          <img
+            src="assets/images/Image-6.jpeg"
+            class="card-img-top rounded-top"
+            alt="Operation theatre"
+            width="1280"
+            height="960"
+            loading="lazy"
+            title="Dr. Saket Mundhada">
+
+          <div class="card-body text-center">
+
+            <h3 class="card-title text-primary mb-0 h6">
+              Operation Theater
+            </h3>
+
+            <p class="small text-muted">
+              Advanced surgical facilities with sterile equipment and modern tools.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Consultation Room -->
+
+      <div class="col mb-4">
+
+        <div class="card border-0 shadow-sm h-100">
+
+          <img
+            src="assets/images/knee/m-2.jpeg"
+            class="card-img-top rounded-top"
+            alt="Consultation room"
+            width="1280"
+            height="960"
+            loading="lazy"
+            title="Dr. Saket Mundhada">
+
+          <div class="card-body text-center">
+
+            <h3 class="card-title text-primary mb-0 h6">
+              Consultation Room
+            </h3>
+
+            <p class="small text-muted">
+              Private, comfortable space for patient-doctor interaction.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Rehabilitation Area -->
+
+      <div class="col mb-4">
+
+        <div class="card border-0 shadow-sm h-100">
+
+          <img
+            src="assets/images/knee/m-11.jpeg"
+            class="card-img-top rounded-top"
+            alt="Rehabilitation area"
+            width="1280"
+            height="960"
+            loading="lazy"
+            title="Dr. Saket Mundhada">
+
+          <div class="card-body text-center">
+
+            <h3 class="card-title text-primary mb-0 h6">
+              Rehabilitation Area
+            </h3>
+
+            <p class="small text-muted">
+              Equipped for physiotherapy and post-surgery exercises.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Waiting Lounge -->
+
+      <div class="col mb-4">
+
+        <div class="card border-0 shadow-sm h-100">
+
+          <img
+            src="assets/images/consult/specialist/m-1.jpg"
+            class="card-img-top rounded-top"
+            alt="Waiting lounge"
+            width="960"
+            height="1280"
+            loading="lazy"
+            title="Dr. Saket Mundhada">
+
+          <div class="card-body text-center">
+
+            <h3 class="card-title text-primary mb-0 h6">
+              Waiting Lounge
+            </h3>
+
+            <p class="small text-muted">
+              Spacious and clean waiting area for patients and attendants.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- X-Ray & Imaging -->
+
+      <div class="col mb-4">
+
+        <div class="card border-0 shadow-sm h-100">
+
+          <img
+            src="assets/images/consult/m-1111.jpg"
+            class="card-img-top rounded-top"
+            alt="X-ray and imaging room"
+            width="1600"
+            height="914"
+            loading="lazy"
+            title="Dr. Saket Mundhada">
+
+          <div class="card-body text-center">
+
+            <h3 class="card-title text-primary mb-0 h6">
+              X-Ray & Imaging
+            </h3>
+
+            <p class="small text-muted">
+              High-resolution diagnostic imaging tools and setup.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- In-house Pharmacy -->
+
+      <div class="col mb-4">
+
+        <div class="card border-0 shadow-sm h-100">
+
+          <img
+            src="assets/images/consult/pharmacy.jpg"
+            class="card-img-top rounded-top"
+            alt="In-house pharmacy"
+            width="996"
+            height="664"
+            loading="lazy"
+            title="Dr. Saket Mundhada">
+
+          <div class="card-body text-center">
+
+            <h3 class="card-title text-primary mb-0 h6">
+              In-house Pharmacy
+            </h3>
+
+            <p class="small text-muted">
+              Well-stocked pharmacy for immediate medicine access.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     TESTIMONIALS + FAQ (now outside the gallery section so the
+     gallery's fade animation / container no longer shifts them)
+========================================================= -->
+
+    <!-- =====================================================
+         TESTIMONIALS SECTION
+    ====================================================== -->
+
+    <section
+      class="testimonials-section py-5 bg-gradient-light position-relative"
+      id="testimonials">
+
+      <div class="container">
+
+        <!-- Header -->
+
+        <div class="text-center mb-5">
+
+          <!-- Badge links to the Google Business Profile. The review count
+               ("100+") is replaced once the doctor supplies it (owner-inputs item 5). -->
+          <a
+            href="https://share.google/sYzM2EYU3IbWPWU1R"
+            target="_blank"
+            rel="noopener"
+            class="d-inline-flex align-items-center gap-2 bg-white shadow-sm px-3 py-2 rounded-pill mb-3 border text-decoration-none">
+
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="18"
+              height="18"
+              viewBox="0 0 48 48"
+              aria-hidden="true"
+              class="me-1">
+
+              <path
+                fill="#FFC107"
+                d="M43.611,20.083H42V20H24v8h11.303c-1.649,4.657-6.08,8-11.303,8c-6.627,0-12-5.373-12-12c0-6.627,5.373-12,12-12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4,24,4C12.955,4,4,12.955,4,24c0,11.045,8.955,20,20,20c11.045,0,20-8.955,20-20C44,22.659,43.862,21.35,43.611,20.083z"/>
+
+              <path
+                fill="#FF3D00"
+                d="M6.306,14.691l6.571,4.819C14.655,15.108,18.961,12,24,12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4,24,4C16.318,4,9.656,8.337,6.306,14.691z"/>
+
+              <path
+                fill="#4CAF50"
+                d="M24,44c5.166,0,9.86-1.977,13.409-5.192l-6.19-5.238C29.211,35.091,26.715,36,24,36c-5.202,0-9.619-3.317-11.283-7.946l-6.522,5.025C9.505,39.556,16.227,44,24,44z"/>
+
+              <path
+                fill="#1976D2"
+                d="M43.611,20.083H42V20H24v8h11.303c-0.792,2.237-2.231,4.166-4.087,5.571c0.001-0.001,0.002-0.001,0.003-0.002l6.19,5.238C36.971,39.205,44,34,44,24C44,22.659,43.862,21.35,43.611,20.083z"/>
+
+            </svg>
+
+            <span class="fw-bold text-dark font-sm">
+              Google Reviews
+            </span>
+
+            <span class="text-warning fw-bold font-sm">
+              ★ 5.0
+            </span>
+
+            <span class="text-muted font-sm">
+              (100+ Verified Patients)
+            </span>
+
+          </a>
+
+          <h2
+            class="text-center text-uppercase fw-bold text-danger mb-2">
+
+            Patient Testimonials
+
+          </h2>
+
+          <p
+            class="text-secondary mx-auto fs-6"
+            style="max-width: 650px;">
+
+            Real experiences and stories of recovery shared by patients
+            treated by Dr. Saket Mundhada at NSH Hospital & SMC Centre,
+            Nagpur.
+
+          </p>
+
+        </div>
+
+        <!-- Testimonials -->
+        <!--
+          NOTE (auto-slide pause):
+          (mouseenter)/(mouseleave) below pause and resume the automatic
+          testimonial rotation whenever the visitor's cursor is over the
+          row of testimonial cards, so they aren't rotated out mid-read.
+          (touchstart)/(touchend) do the same for touch/mobile devices,
+          where there is no hover state.
+        -->
+
+        <div class="position-relative px-md-4">
+
+          <div
+            class="row g-4 justify-content-center align-items-stretch"
+            (mouseenter)="onTestimonialHoverStart()"
+            (mouseleave)="onTestimonialHoverEnd()">
+
+            <div
+              *ngFor="let item of visibleTestimonials; let i = index"
+              class="col-lg-4 col-md-6"
+              [ngClass]="i === 0 ? 'd-flex' : (i === 1 ? 'd-none d-sm-flex' : 'd-none d-lg-flex')"
+              (touchstart)="onTestimonialHoverStart()"
+              (touchend)="onTestimonialHoverEnd()">
+
+              <div
+                class="card border-0 shadow-md rounded-4 p-4 text-center position-relative bg-white testimonial-card animate-fade-in w-100 d-flex flex-column justify-content-between h-100">
+
+                <!-- Quote -->
+
+                <div
+                  class="quote-bg position-absolute top-0 end-0 me-3 mt-1 opacity-10">
+
+                  <svg class="text-danger" width="56" height="56" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.6 5C6.5 6.3 4 9.5 4 13.5V19h6.5v-6.5H7.2c.2-2.2 1.3-3.8 3-4.7L9.6 5zm9 0c-3.1 1.3-5.6 4.5-5.6 8.5V19h6.5v-6.5h-3.3c.2-2.2 1.3-3.8 3-4.7L18.6 5z"/></svg>
+
+                </div>
+
+                <!-- Rating -->
+
+                <div>
+
+                  <div
+                    class="d-flex align-items-center justify-content-center gap-1 text-warning mb-3"
+                    role="img"
+                    aria-label="5 out of 5 stars">
+
+                    <svg class="font-sm" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" *ngFor="let star of [1,2,3,4,5]"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg>
+
+                  </div>
+
+                  <!-- Feedback -->
+
+                  <p
+                    class="text-dark fw-normal lh-base mb-3 font-review-text px-1"
+                    [title]="item.text"
+                    style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 6; line-clamp: 6; overflow: hidden; min-height: 9.9em;">
+
+                    "{{ item.text }}"
+
+                  </p>
+
+                </div>
+
+                <!-- Patient -->
+
+                <div
+                  class="d-flex align-items-center gap-3 border-top pt-3 mt-auto patient-info-footer"
+                  style="min-height: 6rem;">
+
+                  <div
+                    class="rounded-circle text-white fw-bold d-flex align-items-center justify-content-center shadow-xs flex-shrink-0"
+                    [style.backgroundColor]="item.avatarBg"
+                    style="width: 38px; height: 38px; font-size: 0.95rem;">
+
+                    {{ item.initial }}
+
+                  </div>
+
+                  <div class="text-start patient-info-text">
+
+                    <!-- was <h3>: the heading outline has one H3 per FAQ/photo only -->
+                    <p class="fw-bold text-dark mb-0 font-sm h6">
+                      {{ item.name }}
+                    </p>
+
+                    <span
+                      class="badge bg-danger-subtle text-danger px-2 py-1 rounded-pill font-xs fw-semibold">
+
+                      {{ item.treatment }}
+
+                    </span>
+
+                    <small
+                      class="text-muted font-xs d-block mt-1">
+
+                      <svg class="text-success me-1" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align:-2px"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm-1.5 14.5L6 12l1.4-1.4 3.1 3.1 6.1-6.1L18 9l-7.5 7.5z"/></svg>
+
+                      Google Review • {{ item.date }}
+
+                    </small>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         FAQ SECTION
+         (Five original questions kept. Cost, insurance, hospital
+         stay, robotic, spine and Hindi answers are added only when
+         the doctor supplies his own wording; see homepage-copy.md
+         block 11 and owner-inputs items 8, 9, 10, 17.)
+    ====================================================== -->
+
+    <section class="faq-section py-5">
+
+      <div class="container-fluid">
+
+        <h2 class="text-center text-uppercase mb-5 text-danger">
+          Frequently Asked Questions
+        </h2>
+
+        <div
+          class="accordion"
+          id="orthoFAQ">
+
+          <!-- FAQ 1 -->
+
+          <div class="accordion-item custom-accordion mb-3">
+
+            <h3 class="accordion-header" id="q1">
+
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#a1"
+                aria-expanded="false"
+                aria-controls="a1">
+
+                <i class="fas fa-circle-question me-2 text-danger"></i>
+
+                What conditions do we treat?
+
+              </button>
+
+            </h3>
+
+            <div
+              id="a1"
+              class="accordion-collapse collapse"
+              aria-labelledby="q1"
+              data-bs-parent="#orthoFAQ">
+
+              <div class="accordion-body">
+
+                We specialize in Joint Replacements
+                (Knee, Hip, Shoulder), Arthroscopy for Sports Injuries,
+                ACL/PCL Repairs, AVN Hip treatment, Complex Trauma,
+                and Shoulder Surgeries like Rotator Cuff Repair
+                and SLAP Tear.
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- FAQ 2 -->
+
+          <div class="accordion-item custom-accordion mb-3">
+
+            <h3 class="accordion-header" id="q2">
+
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#a2"
+                aria-expanded="false"
+                aria-controls="a2">
+
+                <i class="fas fa-circle-question me-2 text-danger"></i>
+
+                What is the recovery time after joint replacement surgery?
+
+              </button>
+
+            </h3>
+
+            <div
+              id="a2"
+              class="accordion-collapse collapse"
+              aria-labelledby="q2"
+              data-bs-parent="#orthoFAQ">
+
+              <div class="accordion-body">
+
+                Recovery varies per individual, but most patients start
+                walking with support within a day or two. Full recovery
+                typically takes 6–8 weeks with physiotherapy.
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- FAQ 3 -->
+
+          <div class="accordion-item custom-accordion mb-3">
+
+            <h3 class="accordion-header" id="q3">
+
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#a3"
+                aria-expanded="false"
+                aria-controls="a3">
+
+                <i class="fas fa-circle-question me-2 text-danger"></i>
+
+                Is arthroscopy a painful procedure?
+
+              </button>
+
+            </h3>
+
+            <div
+              id="a3"
+              class="accordion-collapse collapse"
+              aria-labelledby="q3"
+              data-bs-parent="#orthoFAQ">
+
+              <div class="accordion-body">
+
+                Arthroscopy is a minimally invasive procedure under
+                anesthesia. Patients may experience mild discomfort
+                afterward, but pain is significantly less than open surgery.
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- FAQ 4 -->
+
+          <div class="accordion-item custom-accordion mb-3">
+
+            <h3 class="accordion-header" id="q4">
+
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#a4"
+                aria-expanded="false"
+                aria-controls="a4">
+
+                <i class="fas fa-circle-question me-2 text-danger"></i>
+
+                How do I know if I need a knee replacement?
+
+              </button>
+
+            </h3>
+
+            <div
+              id="a4"
+              class="accordion-collapse collapse"
+              aria-labelledby="q4"
+              data-bs-parent="#orthoFAQ">
+
+              <div class="accordion-body">
+
+                If you have chronic knee pain, stiffness, or trouble
+                walking despite medication and physiotherapy, you may
+                be a candidate for knee replacement. Dr. Mundhada offers
+                a detailed evaluation.
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- FAQ 5 -->
+
+          <div class="accordion-item custom-accordion mb-3">
+
+            <h3 class="accordion-header" id="q5">
+
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#a5"
+                aria-expanded="false"
+                aria-controls="a5">
+
+                <i class="fas fa-circle-question me-2 text-danger"></i>
+
+                Do we treat sports injuries in young athletes?
+
+              </button>
+
+            </h3>
+
+            <div
+              id="a5"
+              class="accordion-collapse collapse"
+              aria-labelledby="q5"
+              data-bs-parent="#orthoFAQ">
+
+              <div class="accordion-body">
+
+                Yes, we treat ligament injuries, meniscus tears,
+                shoulder dislocations, and more, helping athletes of
+                all ages safely return to sports.
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- FAQ 6 (new) -->
+
+          <div class="accordion-item custom-accordion mb-3">
+
+            <h3 class="accordion-header" id="q6">
+
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#a6"
+                aria-expanded="false"
+                aria-controls="a6">
+
+                <i class="fas fa-circle-question me-2 text-danger"></i>
+
+                Where does Dr. Saket consult?
+
+              </button>
+
+            </h3>
+
+            <div
+              id="a6"
+              class="accordion-collapse collapse"
+              aria-labelledby="q6"
+              data-bs-parent="#orthoFAQ">
+
+              <div class="accordion-body">
+
+                Consultations are at NSH Hospital, Nagpur, Monday to
+                Saturday from 11:00 AM to 4:00 PM, and at SMC Orthopaedic
+                Centre, Ganeshpeth, Monday to Saturday from 5:00 PM to
+                8:30 PM.
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>

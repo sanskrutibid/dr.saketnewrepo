@@ -37,7 +37,6 @@ const DOCTOR = {
     { category: 'degree', name: 'MS (Orthopaedics)' },
     { category: 'fellowship', name: 'FARS' }
   ],
-  hospital: 'NSH Hospital, Nagpur',
   knowsAbout: [
     'Knee replacement', 'Hip replacement', 'Shoulder replacement', 'Arthroscopy',
     'ACL reconstruction', 'Sports injuries', 'Fracture and trauma surgery', 'Regenerative medicine'
@@ -56,7 +55,7 @@ const CLINIC = {
   map: 'https://share.google/sYzM2EYU3IbWPWU1R',
   image: `${SITE}/assets/images/Image-6.jpeg`,
   days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-  // Clinic (Ganeshpeth) evening hours. NSH Hospital hours (11:00-16:00) are NOT the clinic's.
+  // Clinic (Ganeshpeth) evening hours.
   opens: '17:00',
   closes: '20:30'
 };
@@ -139,7 +138,8 @@ export class SchemaService {
     faqs?: { question: string; answer: string }[];
     [key: string]: any;
   }): void {
-    const path = p.path || (p.slug ? `/${p.slug}` : cleanPath(this.router.url));
+    // CHANGED: blog posts now live at /blog/<slug>
+    const path = p.path || (p.slug ? `/blog/${p.slug}` : cleanPath(this.router.url));
     const pageUrl = `${SITE}${path}`;
     const published = p.datePublished || p.date;
     const title = p.headline || p.title || this.document.title || '';
@@ -234,7 +234,8 @@ export class SchemaService {
         blogPost: BLOG_POSTS.map(b => ({
           '@type': 'BlogPosting',
           headline: b.metaTitle || b.title,
-          url: `${SITE}/${b.slug}`,
+          // CHANGED: blog posts now live at /blog/<slug>
+          url: `${SITE}/blog/${b.slug}`,
           datePublished: this.iso(b.date)
         }))
       });
@@ -349,7 +350,6 @@ export class SchemaService {
         name: c.name
       })),
       knowsAbout: DOCTOR.knowsAbout,
-      hospitalAffiliation: { '@type': 'Hospital', name: DOCTOR.hospital },
       areaServed: { '@type': 'City', name: CLINIC.city },
       worksFor: { '@id': ID_CLINIC }
     };

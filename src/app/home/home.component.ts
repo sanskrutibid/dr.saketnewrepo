@@ -178,14 +178,24 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
 
   testimonials = [
     {
-      id: 1,
-      name: 'Jyoti Meshram',
+      id: 5,
+      name: 'Aman',
       rating: 5,
-      date: 'a month ago',
-      treatment: 'NSH Hospital Patient',
-      text: 'Consultant dr. Saket mundhada sir best orthologist and their treatment is excellent 👍 good performance NSH team and Nursing staff my happy experience with all doctors and caring unit',
-      initial: 'J',
+      date: '4 months ago',
+      treatment: 'Knee Replacement',
+      text: "Hello, my name is Aman. My father was having a lot of knee pain, so we decided to meet Dr. Saket Mundhada. From the first visit, he made us feel comfortable and explained everything in a very simple way. We never felt confused or rushed. My father's knee replacement surgery went well, and now he is walking much better than before. Seeing him walk without so much pain makes us really happy. Thank you, doctor, for taking such good care of him. We are grateful and would definitely recommend Dr. Saket Mundhada as the Best Joint Replacement Surgeon Nagpur",
+      initial: 'A',
       avatarBg: '#673ab7'
+    },
+    {
+      id: 6,
+      name: 'Sulochana Tabutwale',
+      rating: 5,
+      date: 'Recent Review',
+      treatment: 'Patient Feedback',
+      text: "The whole treatment process was smooth because Dr.Saket Mundhada explained everything clearly.He made sure I understood what to expect and supported me during my recovery. I am happy with my experience and thankful for his care .Thank u so much Doctor ❤️",
+      initial: 'S',
+      avatarBg: '#009688'
     },
     {
       id: 2,
@@ -197,26 +207,6 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
       text: 'My patient\'s name is Dinesh Katre. He is being treated by Dr. Saket Munda Sir. He is feeling good and comfortable. Thank you all, Dr. and thank you all the staff. Aunty, everything is fine.',
       initial: 'A',
       avatarBg: '#e91e63'
-    },
-    {
-      id: 3,
-      name: 'Patient Review',
-      rating: 5,
-      date: 'a month ago',
-      treatment: 'Leg Fracture Treatment',
-      text: 'I visited NSH hospital for Leg fracture consultant dr saket mundhada sir immediately treatment started dr saket sir very knowledgeable and made sure that very good treatment options. the hospital atmosphere was good and nurses,wardboy and suvidha service good. Wishing fast and good quality progress of this hospital.',
-      initial: 'N',
-      avatarBg: '#009688'
-    },
-    {
-      id: 4,
-      name: 'Pramod Sahu',
-      rating: 5,
-      date: 'Recent Review',
-      treatment: 'Right Tibia Femur Implant Removal Surgery',
-      text: 'Namste, Hmra naam pramod sahu hai hm pichale 4 din se NSH Hospital me admit hai yahaper Hmra ilaaz Dr saket mundhada Saheb kar rhe hai, Hmra opretion hua hai Right Tibia Femur implant Removal surgery hui hai saket sir ne hme bola tha opretion ke baad apko aaram ho jayega aur aj hme bahut aaram hai sir apka bahut bahut dhanyawad sir bahut ache hai hme hmari bhasha me samjaye hai ,aur ye hospital ke karmchari b bahut jada ache hai hmlog bahut khush hokar ja rahe hai aur subko bolenge doctor Sahab saket sir ko kuch problem rahi to जरूर bataye ga dhanyawad',
-      initial: 'P',
-      avatarBg: '#4caf50'
     }
   ];
 

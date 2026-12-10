@@ -54,7 +54,6 @@
     <div class="track"><div class="seg" *ngFor="let g of segs" [style.left.%]="g.left" [style.width.%]="g.width">{{ g.label }}</div><div class="now" *ngIf="nowPos !== null" [style.left.%]="nowPos"></div></div>
     <div class="ticks"><span>9 AM</span><span>12 PM</span><span>3 PM</span><span>6 PM</span><span>9 PM</span></div>
     <div class="slots">
-      <div class="slot"><b>NSH Hospital</b><span>11:00 AM to 4:00 PM</span></div>
       <div class="slot"><b>SMC Centre, Ganeshpeth</b><span>5:00 PM to 8:30 PM</span></div>
     </div>
   </div>
@@ -111,7 +110,7 @@
     <input #fName placeholder="Your name" autocomplete="name" aria-label="Name">
     <input #fPhone type="tel" inputmode="numeric" placeholder="Mobile number" autocomplete="tel" aria-label="Phone">
     <input #fDate type="date" aria-label="Preferred date">
-    <select #fTime aria-label="Clinic"><option value="">Choose clinic</option><option>NSH Hospital, 11 AM to 4 PM</option><option>SMC Centre, Ganeshpeth, 5 PM to 8:30 PM</option></select>
+    <select #fTime aria-label="Clinic"><option value="">Choose clinic</option><option>SMC Centre, Ganeshpeth, 5 PM to 8:30 PM</option></select>
     <button class="btn am" type="submit" style="height:52px"><svg class="i"><use href="#dc-wa"/></svg>Send on WhatsApp</button>
     <p id="err" role="alert">{{ err }}</p>
   </form>
