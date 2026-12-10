@@ -140,6 +140,11 @@
             <a class="nav-link" routerLink="/contact" routerLinkActive="active"
               [routerLinkActiveOptions]="{ exact: true }" (click)="closeDropdown()">Contact</a>
           </li>
+          <!-- DIGITAL CARD: opens in a new browser tab (shows only the card, no header/footer) -->
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/digital-card" target="_blank" rel="noopener"
+              (click)="closeDropdown()">Digital Card</a>
+          </li>
 
         </ul>
       </div>

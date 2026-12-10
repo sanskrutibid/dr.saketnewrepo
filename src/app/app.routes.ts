@@ -39,6 +39,13 @@ export const routes: Routes = [
     { path: 'about', loadComponent: () => import('./about-us/about-us.component').then(m => m.AboutUsComponent) },
     { path: 'contact', loadComponent: () => import('./contacts/contacts.component').then(m => m.ContactsComponent) },
 
+    // ===== Digital Card page: /digital-card =====
+    // Must stay ABOVE the ':slug' blog route and the '**' not-found route.
+    { path: 'digital-card', loadComponent: () => import('./digital-card/digital-card.component').then(m => m.DigitalCardComponent) },
+
+    // ===== FAQ page (footer link) =====
+    { path: 'faq', loadComponent: () => import('./faq/faq.component').then(m => m.FaqComponent) },
+
     // ===== Legal pages (footer links) =====
     { path: 'terms', loadComponent: () => import('./terms/terms.component').then(m => m.TermsComponent) },
     { path: 'privacy', loadComponent: () => import('./privacy/privacy.component').then(m => m.PrivacyComponent) },

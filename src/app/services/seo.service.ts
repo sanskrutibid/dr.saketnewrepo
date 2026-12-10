@@ -1,4 +1,4 @@
-// seo.service.ts  -  EK HI FILE. Data (titles/descriptions) upar hai, logic neeche.
+﻿// seo.service.ts  -  EK HI FILE. Data (titles/descriptions) upar hai, logic neeche.
 // Update karna ho to sirf upar ke PAGE_SEO / SERVICE_SEO / DEFAULT_SEO badlo.
 
 import { Inject, Injectable } from '@angular/core';
@@ -76,7 +76,7 @@ const UNIQUE_SERVICE_TITLES = true;
 const DEFAULT_SEO: PageSeo = {
   title: 'Best Orthopedic Doctor in Nagpur | Dr. Saket Mundhada',
   description:
-    'Dr. Saket Mundhada, orthopedic surgeon in Nagpur, with 13+ years of experience, 2,000+ joint replacements and 800+ arthroscopies. Book now!'
+    'Best orthopedic surgeon in Nagpur for knee, shoulder & joint replacement: Dr. Saket Mundhada, 13+ years, 2,000+ joint replacements. Book now!'
 };
 
 // ---------- EXACT-URL PAGES ----------
@@ -476,7 +476,7 @@ export class SeoService {
 
     // 1. Remove ALL old description / social tags (including duplicates from index.html)
     [
-      'meta[name="description"]',
+      'meta[name="description"]', 'meta[name="keywords"]',
       'meta[property="og:title"]',
       'meta[property="og:description"]',
       'meta[property="og:type"]',
@@ -498,6 +498,7 @@ export class SeoService {
 
     // 3. New tags
     this.metaService.addTag({ name: 'description', content: seo.description });
+    if (path === '/' || path === '/home') { this.metaService.addTag({ name: 'keywords', content: 'best orthopedic doctor in Nagpur, best orthopedic surgeon in Nagpur, best shoulder surgeon in Nagpur, best knee surgeon in Nagpur, best joint replacement surgeon in Nagpur' }); }
     this.metaService.addTag({ property: 'og:title', content: seo.title });
     this.metaService.addTag({ property: 'og:description', content: seo.description });
     this.metaService.addTag({ property: 'og:type', content: ogType });

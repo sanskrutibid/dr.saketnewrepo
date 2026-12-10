@@ -133,6 +133,23 @@ html {
     width: 0;
 }
 
+/* ============================================================
+   EXTRA MENU ITEM (Digital Card): the menu now has 8 items.
+   On laptop-size screens (993px - 1399px) the links are made a
+   little smaller and kept on one line so the navbar does not
+   break into two rows. Phones and big desktops are unchanged.
+   ============================================================ */
+@media (min-width: 993px) and (max-width: 1399px) {
+    .header-wrapper .nav-item {
+        margin: 0 5px;
+    }
+
+    .header-wrapper .nav-item .nav-link {
+        font-size: 17px;
+        white-space: nowrap;
+    }
+}
+
 /* For larger screens */
 /* Desktop: the mega menu is centred on the screen, not on the "Services" link.
    The Services item stops being the positioning parent, so the menu is placed

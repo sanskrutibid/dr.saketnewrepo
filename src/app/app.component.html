@@ -1,11 +1,16 @@
-<app-head-details></app-head-details>
+<app-head-details [style.display]="isCardPage ? 'none' : null"></app-head-details>
 
-<app-header></app-header>
+<app-header *ngIf="!isCardPage"></app-header>
 
-<main class="main-content">
+<main class="main-content"
+  [style.padding-top]="isCardPage ? '0' : null"
+  [style.margin-top]="isCardPage ? '0' : null">
   <router-outlet></router-outlet>
 </main>
 
-<app-messager></app-messager>
+<app-messager *ngIf="!isCardPage"></app-messager>
 
-<app-footer *ngIf="showFooter"></app-footer>
+<app-footer *ngIf="showFooter && !isCardPage"></app-footer>
+
+<!-- Book an Appointment popup (and its floating button): opens on every page EXCEPT /digital-card -->
+<app-consult-popup *ngIf="showPopup && !isCardPage"></app-consult-popup>
