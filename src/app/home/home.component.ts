@@ -690,7 +690,7 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
       img: 'assets/images/dr-3.JPG',
       width: 1600,
       height: 1069,
-      alt: 'Dr. Saket Mundhada, orthopaedic and joint replacement surgeon in Nagpur',
+      alt: 'Dr. Saket Mundhada, orthopedic and joint replacement surgeon in Nagpur',
       title: 'Dr. Saket Mundhada'
     },
 
@@ -700,7 +700,7 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
       img: 'assets/images/saket.png',
       width: 1449,
       height: 1068,
-      alt: 'Dr. Saket Mundhada, orthopaedic and joint replacement surgeon in Nagpur',
+      alt: 'Dr. Saket Mundhada, orthopedic and joint replacement surgeon in Nagpur',
       title: 'Dr. Saket Mundhada'
     },
 
@@ -710,7 +710,7 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
       img: 'assets/images/saket1.png',
       width: 1600,
       height: 1068,
-      alt: 'Dr. Saket Mundhada, orthopaedic and joint replacement surgeon in Nagpur',
+      alt: 'Dr. Saket Mundhada, orthopedic and joint replacement surgeon in Nagpur',
       title: 'Dr. Saket Mundhada'
     },
 
@@ -720,7 +720,7 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
       img: 'assets/images/dr-2.jpeg',
       width: 722,
       height: 591,
-      alt: 'Dr. Saket Mundhada, orthopaedic and joint replacement surgeon in Nagpur',
+      alt: 'Dr. Saket Mundhada, orthopedic and joint replacement surgeon in Nagpur',
       title: 'Dr. Saket Mundhada'
     },
 
@@ -730,7 +730,7 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
       img: 'assets/images/dr-4.png',
       width: 1195,
       height: 1006,
-      alt: 'Dr. Saket Mundhada, orthopaedic and joint replacement surgeon in Nagpur',
+      alt: 'Dr. Saket Mundhada, orthopedic and joint replacement surgeon in Nagpur',
       title: 'Dr. Saket Mundhada'
     }
 

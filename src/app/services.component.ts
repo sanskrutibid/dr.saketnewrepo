@@ -82,7 +82,7 @@ export class ServicesComponent {
     {
       heading: 'Other Services',
       items: build(
-        ['Fracture And Trauma', 'Foot And Ankle', 'Paediatric Orthopaedics',
+        ['Fracture And Trauma', 'Foot And Ankle', 'Paediatric Orthopedics',
          'Non-Operative Spine Treatment', 'Hand And Microsurgery'],
         OTHER_SERVICE_SLUGS
       )

@@ -26,7 +26,7 @@ export class FooterComponent {
   faYoutube = faYoutube;
   faGoogle = faGoogle;
 
-  // Google Business Profile (GMB) of SMC Orthopaedic SuperSpeciality Centre
+  // Google Business Profile (GMB) of SMC Orthopedic SuperSpeciality Centre
   gmbUrl = 'https://share.google/sYzM2EYU3IbWPWU1R';
 
   // Used in footer.component.html: &copy; {{ currentYear }} Dr.Saket. All rights reserved

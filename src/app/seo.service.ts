@@ -82,49 +82,49 @@ const DEFAULT_SEO: PageSeo = {
 // ---------- EXACT-URL PAGES ----------
 const PAGE_SEO: { [path: string]: PageSeo } = {
   '/services': {
-    title: 'Orthopaedic Services in Nagpur | Dr. Saket Mundhada',
+    title: 'Orthopedic Services in Nagpur | Dr. Saket Mundhada',
     description:
       'Knee, hip and shoulder replacement, arthroscopy, PRP and regenerative treatment, trauma, foot, ankle and hand surgery in Nagpur by Dr. Saket Mundhada.'
   },
   '/about': {
-    title: 'About Dr. Saket Mundhada | Orthopaedic Surgeon, Nagpur',
+    title: 'About Dr. Saket Mundhada | Orthopedic Surgeon, Nagpur',
     description:
-      'MBBS, MS Orthopaedics (KEM Mumbai), FARS. 13+ years of experience in joint replacement, arthroscopy and sports medicine in Nagpur.'
+      'MBBS, MS Orthopedics (KEM Mumbai), FARS. 13+ years of experience in joint replacement, arthroscopy and sports medicine in Nagpur.'
   },
   '/location': {
     title: 'Clinic Locations in Nagpur | Dr. Saket Mundhada',
     description:
-      'Consulting at SMC Orthopaedic SuperSpeciality Centre, Ganeshpeth, Nagpur. Timings and directions.'
+      'Consulting at SMC Orthopedic SuperSpeciality Centre, Ganeshpeth, Nagpur. Timings and directions.'
   },
   '/gallery': {
     title: 'Clinic & Surgery Gallery | Dr. Saket Mundhada, Nagpur',
     description:
-      'Explore photos of SMC Orthopaedic SuperSpeciality Centre, Nagpur, showcasing its modern facilities and patient care services.'
+      'Explore photos of SMC Orthopedic SuperSpeciality Centre, Nagpur, showcasing its modern facilities and patient care services.'
   },
   '/blog': {
-    title: 'Orthopaedic Health Articles | Dr. Saket Mundhada',
+    title: 'Orthopedic Health Articles | Dr. Saket Mundhada',
     description:
-      'Articles on knee pain, joint replacement recovery, sports injuries and when surgery is actually needed, written by an orthopaedic surgeon in Nagpur.'
+      'Articles on knee pain, joint replacement recovery, sports injuries and when surgery is actually needed, written by an orthopedic surgeon in Nagpur.'
   },
   '/contact': {
-    title: 'Contact Dr. Saket Mundhada | Orthopaedic Surgeon, Nagpur',
+    title: 'Contact Dr. Saket Mundhada | Orthopedic Surgeon, Nagpur',
     description:
-      'Call +91 85188 81929 or visit SMC Orthopaedic SuperSpeciality Centre, Model Mill Square, Ganeshpeth, Nagpur. Mon to Sat: clinic 5 to 8:30 PM.'
+      'Call +91 85188 81929 or visit SMC Orthopedic SuperSpeciality Centre, Model Mill Square, Ganeshpeth, Nagpur. Mon to Sat: clinic 5 to 8:30 PM.'
   },
   '/appointment': {
     title: 'Book an Appointment | Dr. Saket Mundhada, Nagpur',
     description:
-      'Book a consultation with Dr. Saket Mundhada, orthopaedic and joint replacement surgeon, Nagpur. Monday to Saturday: clinic 5 to 8:30 PM.'
+      'Book a consultation with Dr. Saket Mundhada, orthopedic and joint replacement surgeon, Nagpur. Monday to Saturday: clinic 5 to 8:30 PM.'
   },
   '/terms': {
     title: 'Terms and Conditions | Dr. Saket Mundhada',
     description:
-      'Terms of use for the website of Dr. Saket Mundhada, orthopaedic and joint replacement surgeon in Nagpur.'
+      'Terms of use for the website of Dr. Saket Mundhada, orthopedic and joint replacement surgeon in Nagpur.'
   },
   '/privacy': {
     title: 'Privacy Policy | Dr. Saket Mundhada',
     description:
-      'Privacy policy for the website of Dr. Saket Mundhada, orthopaedic and joint replacement surgeon in Nagpur.'
+      'Privacy policy for the website of Dr. Saket Mundhada, orthopedic and joint replacement surgeon in Nagpur.'
   }
 };
 
@@ -227,7 +227,7 @@ const SERVICE_SEO: { [slug: string]: PageSeo } = {
   'pelvi-acetabular-fracture-treatment-in-nagpur': {
     title: 'Pelvi-Acetabular Fracture Treatment in Nagpur | Dr. Saket Mundhada',
     description:
-      'Get pelvi-acetabular fracture treatment in Nagpur with Dr. Saket Mundhada. Explore specialized orthopaedic care for pelvic injuries and recovery support.'
+      'Get pelvi-acetabular fracture treatment in Nagpur with Dr. Saket Mundhada. Explore specialized orthopedic care for pelvic injuries and recovery support.'
   },
   'core-decompression-hip-in-nagpur': {
     title: 'Core Decompression Hip Surgery in Nagpur | Dr. Saket Mundhada',
@@ -254,24 +254,24 @@ const SERVICE_SEO: { [slug: string]: PageSeo } = {
   'adipose-stem-cell-therapy-in-nagpur': {
     title: 'Adipose Stem Cell Therapy in Nagpur | Dr. Saket Mundhada',
     description:
-      'Explore adipose stem cell therapy in Nagpur with Dr. Saket Mundhada. Learn about this treatment approach for joint conditions and personalized orthopaedic care.'
+      'Explore adipose stem cell therapy in Nagpur with Dr. Saket Mundhada. Learn about this treatment approach for joint conditions and personalized orthopedic care.'
   },
 
   // ---------- TRAUMA, FOOT, ANKLE, PAEDIATRIC, SPINE, HAND ----------
   'fracture-and-trauma-treatment-in-nagpur': {
     title: 'Fracture and Trauma Treatment in Nagpur | Dr. Saket Mundhada',
     description:
-      'Get fracture and trauma treatment in Nagpur with Dr. Saket Mundhada. Explore specialized orthopaedic care for bone injuries, fractures and recovery needs.'
+      'Get fracture and trauma treatment in Nagpur with Dr. Saket Mundhada. Explore specialized orthopedic care for bone injuries, fractures and recovery needs.'
   },
   'foot-and-ankle-treatment-in-nagpur': {
     title: 'Foot and Ankle Treatment in Nagpur | Dr. Saket Mundhada',
     description:
-      'Find foot and ankle treatment in Nagpur with Dr. Saket Mundhada. Explore specialized orthopaedic care for injuries, joint pain and improved mobility.'
+      'Find foot and ankle treatment in Nagpur with Dr. Saket Mundhada. Explore specialized orthopedic care for injuries, joint pain and improved mobility.'
   },
   'paediatric-orthopaedics-in-nagpur': {
-    title: 'Paediatric Orthopaedics in Nagpur | Dr. Saket Mundhada',
+    title: 'Paediatric Orthopedics in Nagpur | Dr. Saket Mundhada',
     description:
-      'Find paediatric orthopaedic care in Nagpur with Dr. Saket Mundhada. Explore specialized treatment for children\'s bone, joint and musculoskeletal conditions.'
+      'Find paediatric orthopedic care in Nagpur with Dr. Saket Mundhada. Explore specialized treatment for children\'s bone, joint and musculoskeletal conditions.'
   },
   'non-operative-spine-treatment-in-nagpur': {
     title: 'Non-Operative Spine Treatment in Nagpur | Dr. Saket Mundhada',
@@ -316,7 +316,7 @@ const CATEGORY_SEO: CategorySeo[] = [
   {
     slugs: REGENERATIVE_SLUGS,
     seo: {
-      title: 'PRP & Regenerative Orthopaedics in Nagpur | Dr. Saket Mundhada',
+      title: 'PRP & Regenerative Orthopedics in Nagpur | Dr. Saket Mundhada',
       description:
         'PRP, GFC, GOLDIC and adipose stem cell therapy for joint pain in Nagpur. Non surgical options explained honestly.'
     }
@@ -326,7 +326,7 @@ const CATEGORY_SEO: CategorySeo[] = [
     seo: {
       title: 'Trauma, Foot, Ankle & Hand Surgery in Nagpur',
       description:
-        'Fracture and trauma care, foot and ankle surgery, paediatric orthopaedics, non-operative spine treatment and hand microsurgery in Nagpur.'
+        'Fracture and trauma care, foot and ankle surgery, paediatric orthopedics, non-operative spine treatment and hand microsurgery in Nagpur.'
     }
   }
 ];

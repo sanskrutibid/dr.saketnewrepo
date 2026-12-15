@@ -41,7 +41,7 @@ export class RegenerativeMedicineComponent implements OnInit {
       },
       {
         title: 'GFC',
-        h1: 'GFC Therapy for Orthopaedic Pain Management', // ADDED: page H1
+        h1: 'GFC Therapy for Orthopedic Pain Management', // ADDED: page H1
         video: "https://www.youtube.com/embed/fYSM7HFahcQ",
         what: `GFC (Growth Factor Concentrate) therapy is an advanced form of PRP that isolates and concentrates only the most effective regenerative growth factors from your blood. These growth factors are instrumental in the repair and regeneration of injured tissues. This therapy is gaining popularity for treating chronic pain, joint conditions, and even skin and hair rejuvenation.`,
         how: `A sample of the patient's blood is collected and processed in a specialized kit that extracts only the purest and most potent growth factors. These are then injected directly into the affected area to stimulate healing and cellular regeneration. The technique is refined, safe, and requires no additives, making it highly biocompatible.`,
@@ -58,7 +58,7 @@ export class RegenerativeMedicineComponent implements OnInit {
       },
       {
         title: 'GOLDIC',
-        h1: 'GOLDIC Therapy for Orthopaedic Pain Management', // ADDED: page H1
+        h1: 'GOLDIC Therapy for Orthopedic Pain Management', // ADDED: page H1
         video: "https://www.youtube.com/embed/Xpl-iwuqWlc",
         what: `GOLDIC (Gold Induced Cytokine Therapy) is a highly innovative treatment that enhances the body’s ability to fight inflammation and regenerate damaged tissues. It uses specially treated gold particles to activate anti-inflammatory cytokines in your blood, significantly reducing chronic pain and improving joint function. It is a personalized cell therapy with impressive results for orthopedic and degenerative conditions.`,
         how: `The treatment involves drawing the patient’s blood and incubating it with gold particles in a special syringe. This triggers the production of anti-inflammatory and regenerative cytokines. The conditioned serum is then extracted and injected into the affected area. The gold does not enter the body — it simply enhances the healing potential of your blood. This process is typically repeated over multiple sessions for optimal results.`,

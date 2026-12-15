@@ -53,10 +53,10 @@ export class OtherServicesComponent implements OnInit {
         aftercontent:'After treatment or surgery, patients commonly report substantial relief from pain and improved gait. The ability to walk comfortably, wear normal shoes, and participate in physical activity leads to a boost in self-esteem and overall quality of life.'
       },
       {
-        title: 'Paediatric Orthopaedics',
-        h1: 'Specialized Orthopaedic Care For Growing Children', // ADDED: page H1
+        title: 'Paediatric Orthopedics',
+        h1: 'Specialized Orthopedic Care For Growing Children', // ADDED: page H1
         video: "", // REMOVED: old YouTube link expired
-        what: 'Paediatric orthopaedics involves the management of musculoskeletal issues in children, including congenital deformities (clubfoot), limb length discrepancies, scoliosis, and developmental hip dysplasia.',
+        what: 'Paediatric orthopedics involves the management of musculoskeletal issues in children, including congenital deformities (clubfoot), limb length discrepancies, scoliosis, and developmental hip dysplasia.',
         why: 'Children’s bones grow and adapt, so early intervention can correct or prevent deformities. Ignoring such issues may lead to lifelong functional problems.',
         how: 'Treatment may involve observation, casting, bracing, or surgical correction depending on severity and age. Growth monitoring is crucial, as many treatments are time-sensitive during bone development.',
         benefits: ['Corrects deformities early',

@@ -43,7 +43,7 @@ export class DigitalCardComponent implements OnInit {
   waHello = this.waLink('Hello Dr. Saket, I would like to book a consultation.');
 
   private vcf = ['BEGIN:VCARD', 'VERSION:3.0', 'N:Mundhada;Saket;;Dr.;', 'FN:Dr. Saket Mundhada',
-    'TITLE:Orthopaedic and Joint Replacement Surgeon', 'ORG:SMC Orthopaedic SuperSpeciality Centre',
+    'TITLE:Orthopedic and Joint Replacement Surgeon', 'ORG:SMC Orthopedic SuperSpeciality Centre',
     'TEL;TYPE=CELL,VOICE:' + DC_CONFIG.phone, 'EMAIL;TYPE=INTERNET:dr.saketmundhada38@gmail.com',
     'ADR;TYPE=WORK:;;Ganeshpeth;Nagpur;Maharashtra;;India', 'URL:https://drsaketmundhada.com', 'END:VCARD'].join('\r\n');
 
@@ -145,7 +145,7 @@ export class DigitalCardComponent implements OnInit {
   }
 
   shareCard(): void {
-    const d = { title: 'Dr. Saket Mundhada', text: 'Digital card of Dr. Saket Mundhada, orthopaedic surgeon in Nagpur', url: location.href };
+    const d = { title: 'Dr. Saket Mundhada', text: 'Digital card of Dr. Saket Mundhada, orthopedic surgeon in Nagpur', url: location.href };
     if (navigator.share) { navigator.share(d).catch(() => {}); }
     else if (navigator.clipboard) { navigator.clipboard.writeText(location.href); this.shareLabel = 'Copied'; }
   }

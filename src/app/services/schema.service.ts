@@ -26,15 +26,15 @@ const PERSON_IMAGE = `${SITE}/assets/images/dr.png`;
 const DOCTOR = {
   name: 'Dr. Saket Mundhada',
   alternateName: ['Dr. Saket G. Mundhada', 'Dr. Saket Ghanshyam Mundhada'],
-  jobTitle: 'Orthopaedic and Joint Replacement Surgeon',
+  jobTitle: 'Orthopedic and Joint Replacement Surgeon',
   phone: '+918518881929',
   specialty: 'https://schema.org/Orthopedic',
   description:
-    'Orthopaedic and joint replacement surgeon in Nagpur with over 13 years of practice. MBBS, MS Orthopaedics (KEM Mumbai), FARS. Knee, hip and shoulder replacement, arthroscopy, sports injuries and trauma.',
+    'Orthopedic and joint replacement surgeon in Nagpur with over 13 years of practice. MBBS, MS Orthopedics (KEM Mumbai), FARS. Knee, hip and shoulder replacement, arthroscopy, sports injuries and trauma.',
   alumniOf: 'Seth G.S. Medical College and KEM Hospital, Mumbai',
   credentials: [
     { category: 'degree', name: 'MBBS' },
-    { category: 'degree', name: 'MS (Orthopaedics)' },
+    { category: 'degree', name: 'MS (Orthopedics)' },
     { category: 'fellowship', name: 'FARS' }
   ],
   knowsAbout: [
@@ -44,9 +44,9 @@ const DOCTOR = {
 };
 
 const CLINIC = {
-  name: 'SMC Orthopaedic SuperSpeciality Centre',
+  name: 'SMC Orthopedic SuperSpeciality Centre',
   description:
-    'Orthopaedic clinic of Dr. Saket Mundhada for joint replacement, arthroscopy and sports injury, in Ganeshpeth, Nagpur.',
+    'Orthopedic clinic of Dr. Saket Mundhada for joint replacement, arthroscopy and sports injury, in Ganeshpeth, Nagpur.',
   street: 'Model Mill Square, opposite Gajanan Mandir, near Ganeshpeth Police Station, Ganeshpeth',
   city: 'Nagpur',
   state: 'Maharashtra',
@@ -96,7 +96,7 @@ const SERVICE_INFO: { [slug: string]: { name: string; body: string; type: ProcTy
   'adipose-stem-cell-therapy-in-nagpur':     { name: 'Adipose Stem Cell Therapy', body: 'Joints', type: 'PercutaneousProcedure' },
   'fracture-and-trauma-treatment-in-nagpur': { name: 'Fracture and Trauma Treatment', body: 'Bones', type: 'SurgicalProcedure' },
   'foot-and-ankle-treatment-in-nagpur':      { name: 'Foot and Ankle Treatment', body: 'Foot and ankle', type: '' },
-  'paediatric-orthopaedics-in-nagpur':       { name: 'Paediatric Orthopaedic Care', body: 'Bones and joints in children', type: '' },
+  'paediatric-orthopaedics-in-nagpur':       { name: 'Paediatric Orthopedic Care', body: 'Bones and joints in children', type: '' },
   'non-operative-spine-treatment-in-nagpur': { name: 'Non-Operative Spine Treatment', body: 'Spine', type: 'NoninvasiveProcedure' },
   'hand-and-microsurgery-in-nagpur':         { name: 'Hand and Microsurgery', body: 'Hand and nerves', type: 'SurgicalProcedure' }
 };
@@ -219,7 +219,7 @@ export class SchemaService {
             '@type': 'ReserveAction',
             name: 'Book an appointment with Dr. Saket Mundhada',
             target: { '@type': 'EntryPoint', urlTemplate: pageUrl, actionPlatform: ['http://schema.org/DesktopWebPlatform', 'http://schema.org/MobileWebPlatform'] },
-            result: { '@type': 'Reservation', name: 'Orthopaedic consultation' }
+            result: { '@type': 'Reservation', name: 'Orthopedic consultation' }
           }
         }
       );

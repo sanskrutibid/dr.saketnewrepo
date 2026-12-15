@@ -37,7 +37,7 @@ export class KneeReplacementSpecialistNearDharampethNagpurComponent {
     },
     {
       question: '2. How do I know if I need a knee replacement?',
-      answer: 'Persistent pain, significant stiffness, difficulty walking, and reduced ability to perform daily activities despite appropriate non-surgical treatment may indicate that knee replacement should be discussed with an orthopaedic specialist.',
+      answer: 'Persistent pain, significant stiffness, difficulty walking, and reduced ability to perform daily activities despite appropriate non-surgical treatment may indicate that knee replacement should be discussed with an orthopedic specialist.',
       isOpen: false
     },
     {

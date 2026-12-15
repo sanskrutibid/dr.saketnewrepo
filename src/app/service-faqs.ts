@@ -115,7 +115,7 @@ export const SERVICE_FAQS: Record<string, FaqItem[]> = {
     },
     {
       q: 'Will my child outgrow bow legs or knock knees?',
-      a: 'Many children self-correct as they grow. A deformity that persists or worsens after age 10 should be evaluated by an orthopaedic specialist.'
+      a: 'Many children self-correct as they grow. A deformity that persists or worsens after age 10 should be evaluated by an orthopedic specialist.'
     },
     {
       q: 'How are knee deformities treated?',
@@ -133,7 +133,7 @@ export const SERVICE_FAQS: Record<string, FaqItem[]> = {
       a: 'No. Weight management, physiotherapy, medication, injections and braces are tried first. Knee replacement is considered for advanced arthritis when these no longer control the pain.'
     },
     {
-      q: 'When should I see an orthopaedic surgeon for knee pain?',
+      q: 'When should I see an orthopedic surgeon for knee pain?',
       a: 'See a surgeon if knee pain or stiffness limits walking or climbing stairs despite medication and physiotherapy.'
     }
   ],
@@ -438,7 +438,7 @@ export const SERVICE_FAQS: Record<string, FaqItem[]> = {
 
   'paediatric-orthopaedics-in-nagpur': [
     {
-      q: 'What conditions does paediatric orthopaedics treat?',
+      q: 'What conditions does paediatric orthopedics treat?',
       a: 'It covers bone and joint problems in children, such as clubfoot, hip dysplasia, bow legs and knock knees, fractures, flat feet, and persistent limping.'
     },
     {

@@ -28,8 +28,8 @@ export class AppComponent {
   // (no header, top bar, footer, messager or consult popup).
   isCardPage = false;
 
-  // Book an Appointment popup: re-created on every page open / page change,
-  // so it opens by itself on every page except /digital-card.
+  // Book an Appointment popup: only on Home (/) and About (/about).
+  // It is re-created on each visit to these pages, so it opens by itself there.
   showPopup = false;
 
   constructor(
@@ -52,10 +52,11 @@ export class AppComponent {
       if (event instanceof NavigationEnd) {
         this.isCardPage = this.isCardUrl(event.urlAfterRedirects);
 
-        // destroy the popup and create it again -> it starts fresh on every page
+        // destroy the popup first, then create it again only on Home / About
         if (isPlatformBrowser(this.platformId)) {
           this.showPopup = false;
-          setTimeout(() => { this.showPopup = true; }, 0);
+          const allowPopup = this.isPopupUrl(event.urlAfterRedirects);
+          setTimeout(() => { this.showPopup = allowPopup; }, 0);
         }
       }
       if (event instanceof NavigationEnd && isPlatformBrowser(this.platformId)) {
@@ -78,7 +79,17 @@ export class AppComponent {
 
   // "/digital-card", "/digital-card/", "/digital-card?x=1" and "/digital-card#a" all count
   private isCardUrl(url: string): boolean {
-    const path = (url || '').split(/[?#]/)[0].replace(/\/+$/, '');
-    return path === '/digital-card';
+    return this.cleanPath(url) === '/digital-card';
+  }
+
+  // Home ("/" becomes "" after cleaning) and About only
+  private isPopupUrl(url: string): boolean {
+    const path = this.cleanPath(url);
+    return path === '' || path === '/about';
+  }
+
+  // removes ?query, #fragment and trailing slash
+  private cleanPath(url: string): string {
+    return (url || '').split(/[?#]/)[0].replace(/\/+$/, '');
   }
 }

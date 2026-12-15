@@ -18,7 +18,7 @@ export const BLOG_POSTS: BlogPost[] = [
       'Understand Knee Replacement, its benefits, procedure, recovery, risks. Learn when surgery may be needed and explore treatment options in Nagpur.',
 
     shortDescription:
-      'Knee Replacement is a commonly performed orthopaedic procedure for severe joint damage. Learn about symptoms, surgical options, recovery, benefits, and treatment in Nagpur.',
+      'Knee Replacement is a commonly performed orthopedic procedure for severe joint damage. Learn about symptoms, surgical options, recovery, benefits, and treatment in Nagpur.',
 
     // =========================================================
     // IMAGE SEO
@@ -33,7 +33,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
     author: 'Dr. Saket Mundhada',
 
-    authorTitle: 'Orthopaedic & Joint Replacement Specialist',
+    authorTitle: 'Orthopedic & Joint Replacement Specialist',
 
     date: 'September 1, 2026',
 
@@ -46,8 +46,8 @@ export const BLOG_POSTS: BlogPost[] = [
     // =========================================================
 
     tags: [
-      'Orthopaedic surgeon nagpur',
-      'best orthopaedic surgeon nagpur',
+      'Orthopedic surgeon nagpur',
+      'best orthopedic surgeon nagpur',
       'Best Joint Replacement surgeon Nagpur',
       'Arthroscopy Specialist Nagpur',
       'Shoulder Specialist Nagpur',
@@ -64,9 +64,9 @@ export const BLOG_POSTS: BlogPost[] = [
 
     introduction: `Knee pain can affect much more than your ability to walk. When pain becomes persistent, everyday activities such as climbing stairs, sitting down, getting up from a chair, travelling, exercising, or even sleeping can become difficult. While mild knee problems can often be managed with medicines, physiotherapy, lifestyle changes, or other non-surgical treatments, advanced joint damage may require a more definitive solution.
 
-Knee Replacement is a commonly performed orthopaedic procedure for people whose knee joint has been significantly damaged and whose pain and restricted movement are affecting their quality of life. The procedure involves removing damaged portions of the knee joint and replacing the affected surfaces with specially designed artificial components.
+Knee Replacement is a commonly performed orthopedic procedure for people whose knee joint has been significantly damaged and whose pain and restricted movement are affecting their quality of life. The procedure involves removing damaged portions of the knee joint and replacing the affected surfaces with specially designed artificial components.
 
-The goal of surgery is not simply to replace a damaged joint. It is to help reduce pain, restore useful movement, improve stability, and enable patients to return to many of their regular daily activities. However, knee replacement is not automatically required for everyone with knee pain. A detailed evaluation by an orthopaedic specialist is important before deciding on surgery.`,
+The goal of surgery is not simply to replace a damaged joint. It is to help reduce pain, restore useful movement, improve stability, and enable patients to return to many of their regular daily activities. However, knee replacement is not automatically required for everyone with knee pain. A detailed evaluation by an orthopedic specialist is important before deciding on surgery.`,
 
     sections: [
 
@@ -108,7 +108,7 @@ The goal of surgery is not simply to replace a damaged joint. It is to help redu
         paragraphs: [
           'Knee replacement may be considered when knee pain becomes severe and starts interfering with normal life.',
           'Doctors usually consider surgery after appropriate non-surgical treatments have been tried and are no longer providing sufficient relief. These treatments may include physiotherapy, exercise programs, medicines, weight management where appropriate, walking aids, or injections.',
-          'A patient may need to discuss Knee Replacement with an orthopaedic specialist when:'
+          'A patient may need to discuss Knee Replacement with an orthopedic specialist when:'
         ],
 
         bulletPoints: [
@@ -191,7 +191,7 @@ The goal of surgery is not simply to replace a damaged joint. It is to help redu
         paragraphs: [
           'Knee replacement is a well-established surgical procedure, but like every major operation, it has potential risks.',
           'Possible complications can include infection, blood clots, stiffness, bleeding, nerve or blood-vessel injury, persistent pain, implant-related problems, or the need for additional treatment.',
-          'The risk varies depending on individual health and other factors. Patients should discuss their medical history, medications, allergies, expectations, and concerns with their orthopaedic surgeon before surgery.'
+          'The risk varies depending on individual health and other factors. Patients should discuss their medical history, medications, allergies, expectations, and concerns with their orthopedic surgeon before surgery.'
         ]
       },
 
@@ -211,7 +211,7 @@ The goal of surgery is not simply to replace a damaged joint. It is to help redu
         paragraphs: [
           'A successful knee replacement is only one part of the treatment journey. Rehabilitation and lifestyle habits also matter.',
           'Regular low-impact activities recommended by your doctor can help maintain strength and mobility. Patients should gradually increase their activity instead of putting excessive stress on the recovering joint.',
-          'For people looking for Knee Replacement treatment in Nagpur, consulting an experienced orthopaedic and joint replacement specialist can help them understand their diagnosis, treatment choices, expected recovery, and possible risks.'
+          'For people looking for Knee Replacement treatment in Nagpur, consulting an experienced orthopedic and joint replacement specialist can help them understand their diagnosis, treatment choices, expected recovery, and possible risks.'
         ]
       },
 
@@ -286,7 +286,7 @@ The goal of surgery is not simply to replace a damaged joint. It is to help redu
 
 The journey involves much more than surgery. Accurate diagnosis, choosing the appropriate procedure, preparing for surgery, rehabilitation, physiotherapy, and long-term care all contribute to recovery.
 
-If knee pain is affecting your mobility or quality of life, an evaluation by an experienced orthopaedic specialist like Dr. Saket Mundhada in Nagpur can help you understand the cause of your symptoms and determine the treatment options suitable for your condition.`
+If knee pain is affecting your mobility or quality of life, an evaluation by an experienced orthopedic specialist like Dr. Saket Mundhada in Nagpur can help you understand the cause of your symptoms and determine the treatment options suitable for your condition.`
   },
 
 
@@ -308,8 +308,8 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
     // =========================================================
 
     tags: [
-      'Orthopaedic surgeon nagpur',
-      'best orthopaedic surgeon nagpur',
+      'Orthopedic surgeon nagpur',
+      'best orthopedic surgeon nagpur',
       'Best Joint Replacement surgeon Nagpur',
       'Arthroscopy Specialist Nagpur',
       'Shoulder Specialist Nagpur',
@@ -326,7 +326,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
 
     author: 'Dr. Saket Mundhada',
 
-    authorTitle: 'Orthopaedic & Joint Replacement Specialist',
+    authorTitle: 'Orthopedic & Joint Replacement Specialist',
 
     date: 'September 10, 2026',
 
@@ -355,7 +355,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
 
     introduction:
       "When you have a sports injury, persistent tendon pain, or an aching knee that refuses to settle, the first thought is often, “What can I do to heal it?”\n\n" +
-      "Traditionally, orthopaedic treatment has included medicines, physiotherapy, exercises, activity modification, and, when necessary, surgery. Today, there is another area receiving attention: PRP regenerative treatment.\n\n" +
+      "Traditionally, orthopedic treatment has included medicines, physiotherapy, exercises, activity modification, and, when necessary, surgery. Today, there is another area receiving attention: PRP regenerative treatment.\n\n" +
       "PRP stands for Platelet-Rich Plasma. It is made from a small sample of your own blood. The blood is processed to concentrate platelets and plasma, which are then used in a targeted injection. Platelets contain proteins and growth factors that are involved in the body's natural healing processes.\n\n" +
       "The concept sounds simple: instead of introducing a completely foreign substance into the body, PRP uses a component obtained from the patient's own blood.\n\n" +
       "But there is an important point to understand—PRP is not a magic injection, and it does not guarantee that damaged tissue will simply grow back. Its usefulness depends greatly on the condition being treated, the patient's health, the preparation of the PRP, and other factors.",
@@ -380,7 +380,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
           "The word regenerative can sometimes be misunderstood.",
           "PRP does not mean that a completely worn-out joint will automatically grow new cartilage. Rather, the idea is to use concentrated biological components to influence the local healing environment.",
           "Researchers are studying how the growth factors and other substances in PRP interact with cells and tissues. The goal is to support the body's natural response to certain injuries or painful conditions.",
-          "This is why PRP is generally discussed within the broader field of orthopaedic regenerative medicine or orthobiologics."
+          "This is why PRP is generally discussed within the broader field of orthopedic regenerative medicine or orthobiologics."
         ]
       },
 
@@ -466,7 +466,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
           "No.",
           "One of the most important parts of PRP treatment is deciding who is actually a suitable candidate.",
           "Two people can have similar pain but completely different underlying problems. Their treatment plans may therefore be completely different.",
-          "Before recommending PRP, an orthopaedic specialist may consider:"
+          "Before recommending PRP, an orthopedic specialist may consider:"
         ],
 
         bulletPoints: [
@@ -489,7 +489,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
           "There is sometimes a misconception that regenerative treatments can eliminate the need for surgery in every situation.",
           "That is not the case.",
           "Some patients may benefit from physiotherapy or injections, while others may have structural damage that requires surgery. PRP may also be studied as an adjunct to certain surgical procedures, but its benefit varies depending on the procedure and condition.",
-          "The purpose of an orthopaedic consultation is therefore not simply to decide whether you want PRP. It is to understand what is actually wrong and which treatment has a reasonable chance of helping."
+          "The purpose of an orthopedic consultation is therefore not simply to decide whether you want PRP. It is to understand what is actually wrong and which treatment has a reasonable chance of helping."
         ]
       },
 
@@ -520,7 +520,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
 
         paragraphs: [
           "PRP is not a one-size-fits-all treatment.",
-          "The concentration and composition of PRP can vary, and research has not established one universally optimal preparation for every orthopaedic condition. Patient factors and the condition being treated also influence outcomes.",
+          "The concentration and composition of PRP can vary, and research has not established one universally optimal preparation for every orthopedic condition. Patient factors and the condition being treated also influence outcomes.",
           "This is why simply choosing “PRP” is not enough. The diagnosis, treatment goal, preparation, injection technique, and rehabilitation plan all matter."
         ]
       },
@@ -531,7 +531,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
         paragraphs: [
           "There is genuine interest in regenerative medicine because it explores ways of working with the body's own biological processes.",
           "But good medical care requires separating promise from proof.",
-          "PRP has shown potential in selected orthopaedic conditions, particularly certain tendon problems and some patients with knee osteoarthritis. At the same time, professional orthopaedic organizations emphasize that evidence is still developing for many applications.",
+          "PRP has shown potential in selected orthopedic conditions, particularly certain tendon problems and some patients with knee osteoarthritis. At the same time, professional orthopedic organizations emphasize that evidence is still developing for many applications.",
           "So instead of asking, “Is PRP the best treatment?”, a more useful question is:",
           "“Is PRP appropriate for my specific condition?”",
           "That answer should come from a proper diagnosis and an individual treatment plan."
@@ -621,16 +621,16 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
         question: "How do I know whether PRP is right for me?",
 
         answer:
-          "The best starting point is an orthopaedic evaluation. Your diagnosis, severity of the problem, previous treatment, health, and available evidence for PRP in your particular condition should all be considered."
+          "The best starting point is an orthopedic evaluation. Your diagnosis, severity of the problem, previous treatment, health, and available evidence for PRP in your particular condition should all be considered."
       }
 
     ],
 
     conclusion:
       "Pain does not always mean that surgery is the next step—and an injection is not always the answer either.\n\n" +
-      "PRP regenerative treatment is one of the developing options in modern orthopaedic care. It uses a patient's own blood-derived components and aims to support the body's natural healing response in selected conditions.\n\n" +
+      "PRP regenerative treatment is one of the developing options in modern orthopedic care. It uses a patient's own blood-derived components and aims to support the body's natural healing response in selected conditions.\n\n" +
       "The most important part is choosing the treatment based on the actual problem rather than following a trend.\n\n" +
-      "If you are dealing with persistent joint pain, a sports injury, or a chronic tendon problem, an orthopaedic consultation can help determine the cause and whether PRP is an appropriate option for you."
+      "If you are dealing with persistent joint pain, a sports injury, or a chronic tendon problem, an orthopedic consultation can help determine the cause and whether PRP is an appropriate option for you."
   },
 
 
@@ -652,8 +652,8 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
     // =========================================================
 
     tags: [
-      'Orthopaedic surgeon nagpur',
-      'best orthopaedic surgeon nagpur',
+      'Orthopedic surgeon nagpur',
+      'best orthopedic surgeon nagpur',
       'Best Joint Replacement surgeon Nagpur',
       'Arthroscopy Specialist Nagpur',
       'Shoulder Specialist Nagpur',
@@ -670,7 +670,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
 
     author: 'Dr. Saket Mundhada',
 
-    authorTitle: 'Orthopaedic & Joint Replacement Specialist',
+    authorTitle: 'Orthopedic & Joint Replacement Specialist',
 
     date: 'September 20, 2026',
 
@@ -700,7 +700,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
     introduction:
       "Shoulder pain can slowly become a part of everyday life.\n\n" +
       "At first, it may only hurt when you reach overhead, lift something, or sleep on one side. Later, simple movements such as combing your hair, putting on a shirt, reaching for a shelf, or even lifting your arm can become difficult.\n\n" +
-      "When medicines, physiotherapy, activity modification, or other non-surgical treatments are no longer providing enough relief, your orthopaedic specialist may discuss Shoulder Replacement as a treatment option.\n\n" +
+      "When medicines, physiotherapy, activity modification, or other non-surgical treatments are no longer providing enough relief, your orthopedic specialist may discuss Shoulder Replacement as a treatment option.\n\n" +
       "Shoulder replacement is a surgical procedure in which damaged parts of the shoulder joint are replaced with artificial components. It is generally considered when severe joint damage is causing persistent pain and significant loss of function.\n\n" +
       "The important point is that shoulder replacement is not simply about replacing a joint. The goal is to help the person get back to comfortable, useful movement and everyday activities.",
 
@@ -778,7 +778,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
           "A good shoulder replacement journey starts well before the operation.",
           "You may also be given specific instructions about medicines, smoking, eating and drinking before surgery, depending on your individual situation.",
           "This preparation helps the surgical team understand your condition and plan the procedure appropriately.",
-          "As part of this preparation, your orthopaedic specialist may evaluate:"
+          "As part of this preparation, your orthopedic specialist may evaluate:"
         ],
 
         bulletPoints: [
@@ -822,7 +822,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
         paragraphs: [
           "Like every major surgical procedure, Shoulder Replacement has potential risks.",
           "The individual risk depends on several factors, including the patient's health, diagnosis, surgical procedure and rehabilitation.",
-          "This is why discussing the expected benefits and possible risks with your orthopaedic surgeon is an important part of making an informed decision.",
+          "This is why discussing the expected benefits and possible risks with your orthopedic surgeon is an important part of making an informed decision.",
           "The possible risks can include:"
         ],
 
@@ -854,7 +854,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
         paragraphs: [
           "There is no single age or symptom that automatically means someone needs a shoulder replacement.",
           "The decision depends on the cause of the pain, the extent of joint damage, how much the symptoms affect daily life, previous treatments, imaging findings and the overall condition of the shoulder.",
-          "A proper orthopaedic evaluation can help determine whether continued non-surgical treatment or joint replacement is more appropriate."
+          "A proper orthopedic evaluation can help determine whether continued non-surgical treatment or joint replacement is more appropriate."
         ]
       },
 
@@ -941,7 +941,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
         question: "How do I know if I need Shoulder Replacement?",
 
         answer:
-          "Persistent pain, significant stiffness, difficulty using the arm and imaging-confirmed joint damage may lead your orthopaedic specialist to discuss replacement. A detailed evaluation is needed before making that decision."
+          "Persistent pain, significant stiffness, difficulty using the arm and imaging-confirmed joint damage may lead your orthopedic specialist to discuss replacement. A detailed evaluation is needed before making that decision."
       }
 
     ],
@@ -949,7 +949,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
     conclusion:
       "Living with severe shoulder pain can gradually change the way you work, sleep, exercise and manage simple daily tasks.\n\n" +
       "Shoulder Replacement in Nagpur can be an option for carefully selected patients when the shoulder joint has significant damage and other treatments have not provided sufficient relief.\n\n" +
-      "The right procedure is not the same for everyone. Understanding the cause of your shoulder problem, the available treatment options and the expected recovery can help you have a more informed discussion with your orthopaedic specialist.\n\n" +
+      "The right procedure is not the same for everyone. Understanding the cause of your shoulder problem, the available treatment options and the expected recovery can help you have a more informed discussion with your orthopedic specialist.\n\n" +
       "If persistent shoulder pain is affecting your everyday life, an expert evaluation can help determine what treatment approach may be appropriate for your condition."
   },
 
@@ -972,8 +972,8 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
     // =========================================================
 
     tags: [
-      'Orthopaedic surgeon nagpur',
-      'best orthopaedic surgeon nagpur',
+      'Orthopedic surgeon nagpur',
+      'best orthopedic surgeon nagpur',
       'Best Joint Replacement surgeon Nagpur',
       'Arthroscopy Specialist Nagpur',
       'Shoulder Specialist Nagpur',
@@ -990,7 +990,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
 
     author: 'Dr. Saket Mundhada',
 
-    authorTitle: 'Orthopaedic & Joint Replacement Specialist',
+    authorTitle: 'Orthopedic & Joint Replacement Specialist',
 
     date: 'September 30, 2026',
 
@@ -1018,7 +1018,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
       "A meniscus tear can cause knee pain, swelling, clicking or locking. Learn about its causes, symptoms, MRI diagnosis, non-surgical treatment, meniscus repair and recovery.",
 
     introduction:
-      "Best Orthopaedic Surgeon Nagpur care begins with understanding what is causing your knee pain rather than assuming that every knee problem needs surgery. A meniscus tear is one of the common injuries affecting the knee and can occur during sports, sudden twisting movements, or even gradually as the meniscus becomes weaker with age. Depending on the type of tear, a person may experience pain, swelling, stiffness, clicking, catching, or difficulty moving the knee.\n\n" +
+      "Best Orthopedic Surgeon Nagpur care begins with understanding what is causing your knee pain rather than assuming that every knee problem needs surgery. A meniscus tear is one of the common injuries affecting the knee and can occur during sports, sudden twisting movements, or even gradually as the meniscus becomes weaker with age. Depending on the type of tear, a person may experience pain, swelling, stiffness, clicking, catching, or difficulty moving the knee.\n\n" +
       "The meniscus is a tough, crescent-shaped cartilage structure located between the thigh bone (femur) and shin bone (tibia). Each knee has two menisci: the medial meniscus on the inner side and the lateral meniscus on the outer side. They help absorb shock, distribute load across the knee and contribute to joint stability.",
 
     sections: [
@@ -1126,7 +1126,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
         paragraphs: [
           "Diagnosis starts with a detailed discussion about the injury and symptoms.",
           "Specific clinical tests can also be used as part of the examination.",
-          "An orthopaedic specialist may check:"
+          "An orthopedic specialist may check:"
         ],
 
         bulletPoints: [
@@ -1281,11 +1281,11 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
       },
 
       {
-        heading: "When Should You See an Orthopaedic Specialist?",
+        heading: "When Should You See an Orthopedic Specialist?",
 
         paragraphs: [
           "Do not ignore knee symptoms that continue after an injury or keep returning. More urgent assessment is appropriate if you have severe pain after an injury, cannot put weight on the leg, or cannot bend or straighten the knee.",
-          "You should consider an orthopaedic evaluation if you have:"
+          "You should consider an orthopedic evaluation if you have:"
         ],
 
         bulletPoints: [
@@ -1385,8 +1385,8 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
     // =========================================================
 
     tags: [
-      'Orthopaedic surgeon nagpur',
-      'best orthopaedic surgeon nagpur',
+      'Orthopedic surgeon nagpur',
+      'best orthopedic surgeon nagpur',
       'Best Joint Replacement surgeon Nagpur',
       'Arthroscopy Specialist Nagpur',
       'Shoulder Specialist Nagpur',
@@ -1403,7 +1403,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
 
     author: 'Dr. Saket Mundhada',
 
-    authorTitle: 'Orthopaedic & Joint Replacement Specialist',
+    authorTitle: 'Orthopedic & Joint Replacement Specialist',
 
     date: 'October 23, 2026',
 
@@ -1431,7 +1431,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
       "Learn the early warning signs of hip joint damage, the conditions that may lead to hip replacement, treatment options before surgery, and what recovery looks like.",
 
     introduction:
-      "Persistent hip pain can gradually affect almost every part of daily life. Walking to the market, climbing stairs, getting out of bed, or sitting comfortably may become difficult when the hip joint is damaged. Just as consulting the Best shoulder surgeon in nagpur can help patients understand shoulder-related problems, people experiencing ongoing hip pain should seek an appropriate orthopaedic assessment to identify the cause and explore suitable treatment options.\n\n" +
+      "Persistent hip pain can gradually affect almost every part of daily life. Walking to the market, climbing stairs, getting out of bed, or sitting comfortably may become difficult when the hip joint is damaged. Just as consulting the Best shoulder surgeon in nagpur can help patients understand shoulder-related problems, people experiencing ongoing hip pain should seek an appropriate orthopedic assessment to identify the cause and explore suitable treatment options.\n\n" +
       "Hip replacement surgery may be recommended when the hip joint is severely damaged and other treatments no longer provide enough relief. However, not everyone with hip pain needs surgery. Recognising the early warning signs can help you seek timely medical advice and make an informed decision about your health.",
 
     sections: [
@@ -1467,7 +1467,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
             title: "1. Persistent Hip Pain",
 
             description:
-              "Pain around the groin, upper thigh, buttock, or outer hip may indicate a problem with the joint or surrounding tissues. If the pain repeatedly returns, becomes more severe, or interferes with daily activities, an orthopaedic evaluation can help determine the cause."
+              "Pain around the groin, upper thigh, buttock, or outer hip may indicate a problem with the joint or surrounding tissues. If the pain repeatedly returns, becomes more severe, or interferes with daily activities, an orthopedic evaluation can help determine the cause."
           },
 
           {
@@ -1488,7 +1488,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
             title: "4. Stiffness and Reduced Movement",
 
             description:
-              "Difficulty putting on socks, tying shoelaces, getting into a car, or bending down may indicate restricted hip movement. When stiffness starts affecting your independence, it is worth discussing these changes with an orthopaedic specialist."
+              "Difficulty putting on socks, tying shoelaces, getting into a car, or bending down may indicate restricted hip movement. When stiffness starts affecting your independence, it is worth discussing these changes with an orthopedic specialist."
           },
 
           {
@@ -1573,7 +1573,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
       {
         paragraphs: [
           "Patients searching for the Best Knee Surgeon in Nagpur may also be researching treatment for other joint conditions. However, hip and knee problems require separate assessments because their causes, investigations, and treatment plans can differ.",
-          "If the hip joint is severely damaged and other treatments are no longer effective, an orthopaedic specialist may discuss the potential benefits and risks of replacement surgery."
+          "If the hip joint is severely damaged and other treatments are no longer effective, an orthopedic specialist may discuss the potential benefits and risks of replacement surgery."
         ]
       },
 
@@ -1613,12 +1613,12 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
       },
 
       {
-        heading: "When Should You Consult an Orthopaedic Specialist in Nagpur?",
+        heading: "When Should You Consult an Orthopedic Specialist in Nagpur?",
 
         paragraphs: [
           "Consider booking an assessment if hip pain repeatedly affects your walking, sleep, or ability to complete everyday activities. Early evaluation can help identify the cause and determine whether conservative treatment or surgery may be appropriate.",
           "Seek urgent medical attention if severe hip pain develops after a fall or injury, especially if you cannot stand or put weight on the affected leg.",
-          "Dr. Saket Mundhada provides orthopaedic care, including total hip replacement services. A consultation can help you understand your diagnosis, discuss available treatment options, and learn whether surgery may be appropriate for your individual condition."
+          "Dr. Saket Mundhada provides orthopedic care, including total hip replacement services. A consultation can help you understand your diagnosis, discuss available treatment options, and learn whether surgery may be appropriate for your individual condition."
         ]
       },
 
@@ -1685,7 +1685,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
     conclusion:
       "Hip pain should not be ignored when it starts affecting your independence and quality of life. Persistent discomfort, restricted movement, sleep disturbance, and difficulty walking can indicate that your hip joint needs professional assessment.\n\n" +
       "Hip replacement surgery may offer meaningful pain relief and improved mobility for suitable patients when other treatments are no longer enough. The right treatment begins with an accurate diagnosis and an individualised care plan.\n\n" +
-      "If hip pain is making everyday activities difficult, consult an orthopaedic specialist in Nagpur to understand the cause and explore your options. Ready to take the next step towards better mobility? Book a consultation with Dr. Saket Mundhada."
+      "If hip pain is making everyday activities difficult, consult an orthopedic specialist in Nagpur to understand the cause and explore your options. Ready to take the next step towards better mobility? Book a consultation with Dr. Saket Mundhada."
   },
 
 
@@ -1707,8 +1707,8 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
     // =========================================================
 
     tags: [
-      'Orthopaedic surgeon nagpur',
-      'best orthopaedic surgeon nagpur',
+      'Orthopedic surgeon nagpur',
+      'best orthopedic surgeon nagpur',
       'Best Joint Replacement surgeon Nagpur',
       'Arthroscopy Specialist Nagpur',
       'Shoulder Specialist Nagpur',
@@ -1725,7 +1725,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
 
     author: 'Dr. Saket Mundhada',
 
-    authorTitle: 'Orthopaedic & Joint Replacement Specialist',
+    authorTitle: 'Orthopedic & Joint Replacement Specialist',
 
     date: 'October 31, 2026',
 
@@ -1753,7 +1753,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
       "Learn about the types of bone fractures, symptoms, how fractures are diagnosed, treatment options from casts to surgery, and what recovery looks like.",
 
     introduction:
-      "A bone fracture can occur unexpectedly due to a road accident, a fall, a sports injury, or a sudden impact. It may cause pain, swelling, and difficulty moving the affected area. Seeking timely medical attention from an orthopaedic specialist is important, and a Best shoulder surgeon in Nagpur may be relevant for patients with shoulder-related fractures and injuries. Early diagnosis and appropriate treatment help support bone healing and reduce the risk of complications.\n\n" +
+      "A bone fracture can occur unexpectedly due to a road accident, a fall, a sports injury, or a sudden impact. It may cause pain, swelling, and difficulty moving the affected area. Seeking timely medical attention from an orthopedic specialist is important, and a Best shoulder surgeon in Nagpur may be relevant for patients with shoulder-related fractures and injuries. Early diagnosis and appropriate treatment help support bone healing and reduce the risk of complications.\n\n" +
       "For patients looking for fracture treatment in Nagpur, understanding the types of fractures, available treatment options, and recovery process can help them make informed healthcare decisions.",
 
     sections: [
@@ -1763,7 +1763,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
 
         paragraphs: [
           "A bone fracture is a crack or break in a bone. It can affect the shoulder, wrist, arm, leg, ankle, hip, or other parts of the body. Some fractures are minor, while others involve multiple bone fragments or damage to nearby tissues.",
-          "The treatment depends on the location and severity of the fracture, bone alignment, and the patient's overall health. An orthopaedic evaluation helps determine the most suitable treatment approach."
+          "The treatment depends on the location and severity of the fracture, bone alignment, and the patient's overall health. An orthopedic evaluation helps determine the most suitable treatment approach."
         ]
       },
 
@@ -1840,7 +1840,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
         heading: "How Are Fractures Diagnosed?",
 
         paragraphs: [
-          "An orthopaedic doctor examines the injured area, reviews the circumstances of the injury, and checks movement and circulation where appropriate.",
+          "An orthopedic doctor examines the injured area, reviews the circumstances of the injury, and checks movement and circulation where appropriate.",
           "The doctor recommends investigations according to the patient's symptoms and clinical findings."
         ],
 
@@ -1948,8 +1948,8 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
         heading: "Fracture Treatment in Nagpur with Dr. Saket Mundhada",
 
         paragraphs: [
-          "Timely orthopaedic evaluation helps identify the fracture type and determine appropriate treatment. Patients experiencing injuries after road accidents, falls, or sports activities should seek medical attention rather than attempting to manage serious fractures at home.",
-          "Dr. Saket Mundhada provides orthopaedic care in Nagpur. Treatment recommendations depend on the patient's condition, examination findings, and medical requirements.",
+          "Timely orthopedic evaluation helps identify the fracture type and determine appropriate treatment. Patients experiencing injuries after road accidents, falls, or sports activities should seek medical attention rather than attempting to manage serious fractures at home.",
+          "Dr. Saket Mundhada provides orthopedic care in Nagpur. Treatment recommendations depend on the patient's condition, examination findings, and medical requirements.",
           "Patients experiencing joint pain or mobility difficulties should also seek an appropriate specialist assessment. Those searching for the best knee Surgeon in nagpur should consider a specialist's relevant qualifications, experience, and suitability for their specific knee condition."
         ]
       },
@@ -2003,7 +2003,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
     conclusion:
       "A bone fracture can affect daily activities and mobility, but appropriate diagnosis and treatment can support recovery. Depending on the injury, treatment may include immobilisation, bone repositioning, surgery, or physiotherapy. Following medical advice and attending regular check-ups are important steps towards healing.\n\n" +
       "If you suspect a fracture after an accident or fall, seek timely medical assessment to understand the most appropriate treatment for your condition.\n\n" +
-      "Book an orthopaedic consultation in Nagpur with Dr. Saket Mundhada to explore fracture and trauma treatment options."
+      "Book an orthopedic consultation in Nagpur with Dr. Saket Mundhada to explore fracture and trauma treatment options."
   },
 
 
@@ -2025,8 +2025,8 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
     // =========================================================
 
     tags: [
-      'Orthopaedic surgeon nagpur',
-      'best orthopaedic surgeon nagpur',
+      'Orthopedic surgeon nagpur',
+      'best orthopedic surgeon nagpur',
       'Best Joint Replacement surgeon Nagpur',
       'Arthroscopy Specialist Nagpur',
       'Shoulder Specialist Nagpur',
@@ -2043,7 +2043,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
 
     author: 'Dr. Saket Mundhada',
 
-    authorTitle: 'Orthopaedic & Joint Replacement Specialist',
+    authorTitle: 'Orthopedic & Joint Replacement Specialist',
 
     date: 'November 17, 2026',
 
@@ -2185,7 +2185,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
         heading: "A Note for Patients With Shoulder Pain",
 
         paragraphs: [
-          "Shoulder problems need a different specialist. Rotator cuff tears, frozen shoulder, and joint instability are managed by orthopaedic surgeons who focus on the shoulder. If your pain is above the collarbone rather than below the knee, look for a shoulder specialist. Patients in Nagpur searching for the best shoulder surgeon in Nagpur benefit from a consultation with a surgeon who treats shoulder conditions every day."
+          "Shoulder problems need a different specialist. Rotator cuff tears, frozen shoulder, and joint instability are managed by orthopedic surgeons who focus on the shoulder. If your pain is above the collarbone rather than below the knee, look for a shoulder specialist. Patients in Nagpur searching for the best shoulder surgeon in Nagpur benefit from a consultation with a surgeon who treats shoulder conditions every day."
         ]
       },
 
@@ -2254,15 +2254,15 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
     title:
       "Bow Legs in Children: Causes, Symptoms and Treatment Options",
 
-    category: 'Paediatric Orthopaedics',
+    category: 'Paediatric Orthopedics',
 
     // =========================================================
     // NEW SEO KEYWORDS
     // =========================================================
 
     tags: [
-      'Orthopaedic surgeon nagpur',
-      'best orthopaedic surgeon nagpur',
+      'Orthopedic surgeon nagpur',
+      'best orthopedic surgeon nagpur',
       'Best Joint Replacement surgeon Nagpur',
       'Arthroscopy Specialist Nagpur',
       'Shoulder Specialist Nagpur',
@@ -2279,7 +2279,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
 
     author: 'Dr. Saket Mundhada',
 
-    authorTitle: 'Orthopaedic & Joint Replacement Specialist',
+    authorTitle: 'Orthopedic & Joint Replacement Specialist',
 
     date: 'December 7, 2026',
 
@@ -2301,7 +2301,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
       'Bow Legs in Children Guide | Dr. Saket Mundhada',
 
     metaDescription:
-      "Learn about bow legs (genu varum) in children, including causes, warning signs, diagnosis and treatment options. Consult an orthopaedic specialist in Nagpur.",
+      "Learn about bow legs (genu varum) in children, including causes, warning signs, diagnosis and treatment options. Consult an orthopedic specialist in Nagpur.",
 
     shortDescription:
       "Bow legs are often a normal part of growing up, but sometimes need medical attention. Learn about causes, warning signs, diagnosis and treatment options for children.",
@@ -2320,7 +2320,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
           "Bow legs, medically called genu varum, is a condition in which a child's legs curve outward. When the child stands with their ankles together, a gap can be seen between the knees.",
           "This is quite common in newborn babies because of the way their legs are positioned inside the womb. As they grow, their bones gradually change shape and alignment.",
           "In most cases, the legs become straighter without any special treatment. This is known as normal developmental or physiological bowing. Children with normal developmental bowing usually walk, run and play comfortably without experiencing pain.",
-          "However, if the bowing looks severe, affects only one leg or becomes more noticeable over time, it is important to get it checked by an orthopaedic specialist."
+          "However, if the bowing looks severe, affects only one leg or becomes more noticeable over time, it is important to get it checked by an orthopedic specialist."
         ]
       },
 
@@ -2418,7 +2418,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
 
         paragraphs: [
           "It is natural for parents to feel concerned when they notice something unusual about their child's legs. While most cases improve with age, certain signs should not be ignored.",
-          "Consider visiting an orthopaedic specialist if:"
+          "Consider visiting an orthopedic specialist if:"
         ],
 
         bulletPoints: [
@@ -2554,8 +2554,8 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
 
         paragraphs: [
           "Noticing bowed legs in your child can be worrying, but it is important to remember that most cases are a normal part of growing up. What matters is understanding whether the legs are developing as expected or need medical attention.",
-          "Dr. Saket Mundhada, an orthopaedic surgeon in Nagpur with qualifications including MBBS, MS Orthopaedics and FARS, provides orthopaedic care for children and adults.",
-          "His Paediatric Orthopaedics service covers childhood bone and joint conditions, including bow legs and knock knees. His Knee Deformity Correction service provides information about treatment options for different knee alignment concerns.",
+          "Dr. Saket Mundhada, an orthopedic surgeon in Nagpur with qualifications including MBBS, MS Orthopedics and FARS, provides orthopedic care for children and adults.",
+          "His Paediatric Orthopedics service covers childhood bone and joint conditions, including bow legs and knock knees. His Knee Deformity Correction service provides information about treatment options for different knee alignment concerns.",
           "During a consultation, Dr. Saket Mundhada evaluates the child's leg alignment, understands their medical history and recommends further tests or treatment whenever required.",
           "Parents can bring previous X-rays, medical reports and photographs showing changes in their child's leg alignment to the appointment."
         ]
@@ -2565,11 +2565,11 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
         heading: 'Where to Consult: SMC Clinic, Nagpur',
 
         paragraphs: [
-          'If you are worried about your child\'s leg alignment, you can book an orthopaedic consultation with Dr. Saket Mundhada in Nagpur for a proper evaluation and the most suitable plan for your child.'
+          'If you are worried about your child\'s leg alignment, you can book an orthopedic consultation with Dr. Saket Mundhada in Nagpur for a proper evaluation and the most suitable plan for your child.'
         ],
 
         bulletPoints: [
-          'SMC Orthopaedic SuperSpeciality Centre, Ganeshpeth: Monday to Saturday, 5:00 PM to 8:30 PM.',
+          'SMC Orthopedic SuperSpeciality Centre, Ganeshpeth: Monday to Saturday, 5:00 PM to 8:30 PM.',
           'Call: +91 85188 81929'
         ]
       }
@@ -2589,7 +2589,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
         question: "When should I worry about my child's bow legs?",
 
         answer:
-          "Consider an orthopaedic evaluation if the bowing is severe, affects only one leg, is getting worse, persists beyond the usual age of improvement, or is associated with pain, limping or delayed walking."
+          "Consider an orthopedic evaluation if the bowing is severe, affects only one leg, is getting worse, persists beyond the usual age of improvement, or is associated with pain, limping or delayed walking."
       },
 
       {
@@ -2630,9 +2630,9 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
     ],
 
     conclusion:
-      "Bow legs in children are most often a normal part of growing up, and many children improve without any treatment. However, severe, one-sided or worsening bowing, or bowing along with pain, limping or growth problems, should be assessed by an orthopaedic specialist.\n\n" +
+      "Bow legs in children are most often a normal part of growing up, and many children improve without any treatment. However, severe, one-sided or worsening bowing, or bowing along with pain, limping or growth problems, should be assessed by an orthopedic specialist.\n\n" +
       "Understanding the cause is the key to choosing the right approach, which may range from simple monitoring to supplements, bracing or surgery.\n\n" +
-      "If you are concerned about your child's leg alignment, book an orthopaedic consultation with Dr. Saket Mundhada in Nagpur for a proper evaluation."
+      "If you are concerned about your child's leg alignment, book an orthopedic consultation with Dr. Saket Mundhada in Nagpur for a proper evaluation."
   }
 
 ];

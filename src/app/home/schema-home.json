@@ -14,11 +14,11 @@
       "@id": "https://drsaketmundhada.com/#physician",
       "name": "Dr. Saket Mundhada",
       "alternateName": ["Dr. Saket G. Mundhada", "Dr. Saket Ghanshyam Mundhada"],
-      "jobTitle": "Orthopaedic and Joint Replacement Surgeon",
+      "jobTitle": "Orthopedic and Joint Replacement Surgeon",
       "url": "https://drsaketmundhada.com/",
       "image": "https://drsaketmundhada.com/assets/images/dr.png",
       "telephone": "+918518881929",
-      "description": "Orthopaedic and joint replacement surgeon in Nagpur with over 13 years of practice. MBBS, MS Orthopaedics (KEM Mumbai), FARS. Knee, hip and shoulder replacement, arthroscopy, sports injuries and trauma.",
+      "description": "Orthopedic and joint replacement surgeon in Nagpur with over 13 years of practice. MBBS, MS Orthopedics (KEM Mumbai), FARS. Knee, hip and shoulder replacement, arthroscopy, sports injuries and trauma.",
       "medicalSpecialty": "https://schema.org/Orthopedic",
       "alumniOf": {
         "@type": "CollegeOrUniversity",
@@ -26,7 +26,7 @@
       },
       "hasCredential": [
         { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "MBBS" },
-        { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "MS (Orthopaedics)" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "MS (Orthopedics)" },
         { "@type": "EducationalOccupationalCredential", "credentialCategory": "fellowship", "name": "FARS" }
       ],
       "knowsAbout": [
@@ -51,8 +51,8 @@
     {
       "@type": "MedicalClinic",
       "@id": "https://drsaketmundhada.com/#clinic",
-      "name": "SMC Orthopaedic SuperSpeciality Centre",
-      "description": "Orthopaedic clinic of Dr. Saket Mundhada for joint replacement, arthroscopy and sports injury, in Ganeshpeth, Nagpur.",
+      "name": "SMC Orthopedic SuperSpeciality Centre",
+      "description": "Orthopedic clinic of Dr. Saket Mundhada for joint replacement, arthroscopy and sports injury, in Ganeshpeth, Nagpur.",
       "url": "https://drsaketmundhada.com/location",
       "image": "https://drsaketmundhada.com/assets/images/Image-6.jpeg",
       "telephone": "+918518881929",

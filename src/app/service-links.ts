@@ -40,7 +40,7 @@ export const SERVICES: Record<string, ServiceLink[]> = {
   'other-services': [
     { label: 'Fracture And Trauma',           slug: 'fracture-and-trauma-in-nagpur' },
     { label: 'Foot And Ankle',                slug: 'foot-and-ankle-in-nagpur' },
-    { label: 'Paediatric Orthopaedics',       slug: 'paediatric-orthopaedics-in-nagpur' },
+    { label: 'Paediatric Orthopedics',       slug: 'paediatric-orthopaedics-in-nagpur' },
     { label: 'Non Operative Spine Treatment', slug: 'non-operative-spine-treatment-in-nagpur' },
     { label: 'Hand And Microsurgery',         slug: 'hand-and-microsurgery-in-nagpur' },
   ],
