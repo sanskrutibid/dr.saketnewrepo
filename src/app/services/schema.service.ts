@@ -37,6 +37,7 @@ const DOCTOR = {
     { category: 'degree', name: 'MS (Orthopedics)' },
     { category: 'fellowship', name: 'FARS' }
   ],
+  hospital: 'NSH Hospital, Nagpur',
   knowsAbout: [
     'Knee replacement', 'Hip replacement', 'Shoulder replacement', 'Arthroscopy',
     'ACL reconstruction', 'Sports injuries', 'Fracture and trauma surgery', 'Regenerative medicine'
@@ -351,6 +352,7 @@ export class SchemaService {
       })),
       knowsAbout: DOCTOR.knowsAbout,
       areaServed: { '@type': 'City', name: CLINIC.city },
+      hospitalAffiliation: { '@type': 'Hospital', name: DOCTOR.hospital },
       worksFor: { '@id': ID_CLINIC }
     };
     if (SAME_AS.length) data.sameAs = SAME_AS;

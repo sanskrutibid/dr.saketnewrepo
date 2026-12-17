@@ -1,4 +1,4 @@
-// seo.service.ts  -  EK HI FILE. Data (titles/descriptions) upar hai, logic neeche.
+﻿// seo.service.ts  -  EK HI FILE. Data (titles/descriptions) upar hai, logic neeche.
 // Update karna ho to sirf upar ke PAGE_SEO / SERVICE_SEO / DEFAULT_SEO badlo.
 
 import { Inject, Injectable } from '@angular/core';
@@ -94,7 +94,7 @@ const PAGE_SEO: { [path: string]: PageSeo } = {
   '/location': {
     title: 'Clinic Locations in Nagpur | Dr. Saket Mundhada',
     description:
-      'Consulting at SMC Orthopedic SuperSpeciality Centre, Ganeshpeth, Nagpur. Timings and directions.'
+      'Consulting at SMC Orthopedic SuperSpeciality Centre, Ganeshpeth, and NSH Hospital, Nagpur. Timings and directions.'
   },
   '/gallery': {
     title: 'Clinic & Surgery Gallery | Dr. Saket Mundhada, Nagpur',
@@ -109,12 +109,12 @@ const PAGE_SEO: { [path: string]: PageSeo } = {
   '/contact': {
     title: 'Contact Dr. Saket Mundhada | Orthopedic Surgeon, Nagpur',
     description:
-      'Call +91 85188 81929 or visit SMC Orthopedic SuperSpeciality Centre, Model Mill Square, Ganeshpeth, Nagpur. Mon to Sat: clinic 5 to 8:30 PM.'
+      'Call +91 85188 81929 or visit SMC Orthopedic SuperSpeciality Centre, Model Mill Square, Ganeshpeth, Nagpur. Mon to Sat: clinic 5 to 8:30 PM, NSH Hospital 11 AM to 4 PM.'
   },
   '/appointment': {
     title: 'Book an Appointment | Dr. Saket Mundhada, Nagpur',
     description:
-      'Book a consultation with Dr. Saket Mundhada, orthopedic and joint replacement surgeon, Nagpur. Monday to Saturday: clinic 5 to 8:30 PM.'
+      'Book a consultation with Dr. Saket Mundhada, orthopedic and joint replacement surgeon, Nagpur. Monday to Saturday: clinic 5 to 8:30 PM, NSH Hospital 11 AM to 4 PM.'
   },
   '/terms': {
     title: 'Terms and Conditions | Dr. Saket Mundhada',
@@ -360,7 +360,7 @@ export function ogImageFor(path: string): string {
 }
 
 interface BlogSeo extends PageSeo {
-  path: string;   // e.g. '/my-post'
+  path: string;   // e.g. '/blog/my-post'
   image: string;  // absolute URL
 }
 
@@ -392,7 +392,7 @@ export class SeoService {
    */
   setBlogSeo(p: { slug: string; title: string; description: string; image: string }): void {
     this.blogSeo = {
-      path: `/${p.slug}`,
+      path: `/blog/${p.slug}`,   // CHANGED: pehle `/${p.slug}` tha
       title: p.title,
       description: p.description,
       image: p.image
@@ -445,25 +445,22 @@ export class SeoService {
   updateSeo(url: string): void {
     const currentPath = cleanPath(url);
 
-    // Blog posts live at /<slug>: use what the blog-detail component set
+    // CHANGED: Blog posts live at /blog/<slug>: use what the blog-detail component set
     if (this.blogSeo && this.blogSeo.path === currentPath) {
       this.apply(currentPath, this.blogSeo, this.blogSeo.image, 'article');
       return;
     }
 
-    // Old /blog/<slug> addresses: fall back to a title built from the slug
+    // /blog/<slug> addresses before the blog-detail component has set its SEO:
+    // fall back to a title built from the slug
     if (currentPath.startsWith('/blog/')) {
-      if (this.blogSeo && this.blogSeo.path === currentPath) {
-        this.apply(currentPath, this.blogSeo, this.blogSeo.image, 'article');
-      } else {
-        const name = this.nameFromSlug(currentPath.replace('/blog/', ''));
-        this.apply(
-          currentPath,
-          { title: `${name} | Dr. Saket Mundhada`, description: DEFAULT_SEO.description },
-          DEFAULT_OG_IMAGE,
-          'article'
-        );
-      }
+      const name = this.nameFromSlug(currentPath.replace('/blog/', ''));
+      this.apply(
+        currentPath,
+        { title: `${name} | Dr. Saket Mundhada`, description: DEFAULT_SEO.description },
+        DEFAULT_OG_IMAGE,
+        'article'
+      );
       return;
     }
 

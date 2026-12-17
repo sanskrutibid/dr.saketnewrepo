@@ -46,17 +46,7 @@ export class BlogService {
       .slice(0, count);
   }
 
-  /**
-   * Generate an SEO-friendly slug from the blog title.
-   *
-   * Example:
-   *
-   * Knee Replacement: A Complete Guide to Treatment, Surgery and Recovery
-   *
-   * becomes:
-   *
-   * knee-replacement-a-complete-guide-to-treatment-surgery-and-recovery
-   */
+  /** Generate an SEO-friendly slug from the blog title. */
   generateSlug(title: string): string {
     return title
       .toLowerCase()
@@ -67,8 +57,8 @@ export class BlogService {
   }
 
   /**
-   * The blog's own short slug. This is the one address each article lives at
-   * (for example /knee-replacement-guide), and the one the sitemap and canonical use.
+   * The blog's own short slug. Each article lives at /blog/<slug>
+   * (for example /blog/knee-replacement-guide).
    */
   getBlogSlug(blog: BlogPost): string {
     return blog.slug;
@@ -95,6 +85,6 @@ export class BlogService {
       g => this.guideToTreatment[g].path === treatmentPath
     );
     const blog = slug ? this.blogs.find(b => b.slug === slug) : undefined;
-    return blog ? { title: blog.title, path: '/' + blog.slug } : undefined;
+    return blog ? { title: blog.title, path: '/blog/' + blog.slug } : undefined;
   }
 }

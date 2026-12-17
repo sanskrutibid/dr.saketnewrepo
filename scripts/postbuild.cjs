@@ -8,13 +8,11 @@
  * Apache serves a flat  <route>.html  file for each address (see .htaccess),
  * so this script:
  *   1. moves  about/index.html  ->  about.html   (the homepage stays index.html)
+ *      and  blog/<slug>/index.html -> blog/<slug>.html
  *   2. uses the prerendered 404 page as 404.html (the ErrorDocument)
  *   3. adds <lastmod> to the blog guides in sitemap.xml (dates come from blog.data.ts)
  *   4. checks every URL in sitemap.xml: own file, own title, own canonical, one H1,
  *      real text in the HTML. The build fails if any check fails.
- *
- * Adding a NEW Angular route needs no change here: it is prerendered by
- * src/app/app.routes.server.ts ('**').
  */
 const fs = require('fs');
 const path = require('path');
@@ -61,7 +59,7 @@ if (fs.existsSync(f404)) {
   fs.writeFileSync(f404, h, 'utf8');
 }
 
-// ---------- 3. sitemap lastmod for blog guides ----------
+// ---------- 3. sitemap lastmod for blog guides (/blog/<slug>) ----------
 const sitemapPath = path.join(dist, 'sitemap.xml');
 try {
   const data = fs.readFileSync(path.join(ROOT, 'src', 'app', 'blog', 'blog.data.ts'), 'utf8');
@@ -75,8 +73,8 @@ try {
     if (isNaN(d.getTime())) return;
     const iso = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
     xml = xml.replace(
-      new RegExp(`<url><loc>${SITE}/${p.slug}</loc></url>`),
-      `<url><loc>${SITE}/${p.slug}</loc><lastmod>${iso}</lastmod></url>`
+      new RegExp(`<url><loc>${SITE}/blog/${p.slug}</loc></url>`),
+      `<url><loc>${SITE}/blog/${p.slug}</loc><lastmod>${iso}</lastmod></url>`
     );
   });
   fs.writeFileSync(sitemapPath, xml, 'utf8');

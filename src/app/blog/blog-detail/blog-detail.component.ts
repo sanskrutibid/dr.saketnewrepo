@@ -3,8 +3,8 @@ import { CommonModule, isPlatformBrowser } from '@angular/common';
 import { ActivatedRoute, RouterModule, Router } from '@angular/router';
 import { BlogService } from '../blog.service';
 import { BlogPost } from '../blog.model';
-import { SchemaService } from '../../services/schema.service'; // ADDED
-import { SeoService } from '../../services/seo.service'; // ADDED
+import { SchemaService } from '../../services/schema.service';
+import { SeoService } from '../../services/seo.service';
 
 @Component({
   selector: 'app-blog-detail',
@@ -22,8 +22,8 @@ export class BlogDetailComponent implements OnInit {
     private route: ActivatedRoute,
     private router: Router,
     private blogService: BlogService,
-    private schema: SchemaService, // ADDED
-    private seo: SeoService, // ADDED
+    private schema: SchemaService,
+    private seo: SeoService,
     @Inject(PLATFORM_ID) private platformId: object
   ) {}
 
@@ -33,11 +33,10 @@ export class BlogDetailComponent implements OnInit {
       if (slug) {
         this.blog = this.blogService.getBlogBySlug(slug);
         if (this.blog) {
-          // ADDED: the URL must always show the blog's own slug. If the visitor came through a
-          // different URL (for example an old long one), switch to the real slug and stop here;
-          // this component runs again for the new URL.
+          // The URL must always be /blog/<short-slug>. If the visitor came through a
+          // different slug (for example an old long one), switch to /blog/<real slug>.
           if (this.blog.slug !== slug) {
-            this.router.navigate(['/', this.blog.slug], { replaceUrl: true });
+            this.router.navigate(['/blog', this.blog.slug], { replaceUrl: true });
             return;
           }
 
@@ -51,11 +50,9 @@ export class BlogDetailComponent implements OnInit {
           const rawImage = this.blog.image.startsWith('http')
             ? this.blog.image
             : 'https://drsaketmundhada.com/' + this.blog.image.replace(/^\//, '');
-          // Some image file names contain spaces (e.g. "PRP Regenerative Treatment_ _Blog Post_.png").
-          // WhatsApp / Facebook need a properly encoded URL, so encode it once.
+          // Some image file names contain spaces; encode the URL once for WhatsApp / Facebook.
           const image = rawImage.includes('%') ? rawImage : encodeURI(rawImage);
 
-          // ADDED: BlogPosting + breadcrumb schema for this post
           this.schema.blogPost({
             title: this.blog.title,
             description,
@@ -68,7 +65,6 @@ export class BlogDetailComponent implements OnInit {
             faqs: this.blog.faqs
           });
 
-          // ADDED: title, description, og:url, og:image and og:type=article for this post
           this.seo.setBlogSeo({
             slug: this.blog.slug,
             title: this.blog.metaTitle || this.blog.title,
@@ -82,7 +78,7 @@ export class BlogDetailComponent implements OnInit {
     });
   }
 
-  // ADDED: Google ko date ISO format (YYYY-MM-DD) mein chahiye.
+  // Google needs the date in ISO format (YYYY-MM-DD).
   private toIsoDate(value: string): string {
     if (/^\d{4}-\d{2}-\d{2}/.test(value)) {
       return value;

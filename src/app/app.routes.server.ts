@@ -6,16 +6,17 @@ import { BLOG_POSTS } from './blog/blog.data';
  * its headings and text (crawlers and AI assistants do not need to run scripts).
  */
 export const serverRoutes: ServerRoute[] = [
-  // Blog guides live at /<slug> (e.g. /knee-replacement-guide)
+  // Blog guides live at /blog/<slug> (e.g. /blog/knee-replacement-guide)
   {
-    path: ':slug',
+    path: 'blog/:slug',
     renderMode: RenderMode.Prerender,
     async getPrerenderParams() {
       return BLOG_POSTS.map(post => ({ slug: post.slug }));
     }
   },
-  // Old /blog/<slug> addresses are 301-redirected by Apache; inside the app they just redirect.
-  { path: 'blog/:slug', renderMode: RenderMode.Client },
+  // Old /<slug> addresses are 301-redirected by Apache to /blog/<slug>;
+  // inside the app they just redirect.
+  { path: ':slug', renderMode: RenderMode.Client },
   { path: '404', renderMode: RenderMode.Prerender },
   { path: '**', renderMode: RenderMode.Prerender }
 ];

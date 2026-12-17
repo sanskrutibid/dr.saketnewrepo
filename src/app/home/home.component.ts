@@ -177,6 +177,9 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
   distance = 200;
 
   testimonials = [
+    {"id":1,"name":"Jyoti Meshram","rating":5,"date":"a month ago","treatment":"NSH Hospital Patient","text":"Consultant dr. Saket mundhada sir best orthologist and their treatment is excellent 👍 good performance NSH team and Nursing staff my happy experience with all doctors and caring unit","initial":"J","avatarBg":"#673ab7"},
+    {"id":3,"name":"Patient Review","rating":5,"date":"a month ago","treatment":"Leg Fracture Treatment","text":"I visited NSH hospital for Leg fracture consultant dr saket mundhada sir immediately treatment started dr saket sir very knowledgeable and made sure that very good treatment options. the hospital atmosphere was good and nurses,wardboy and suvidha service good. Wishing fast and good quality progress of this hospital.","initial":"N","avatarBg":"#009688"},
+    {"id":4,"name":"Pramod Sahu","rating":5,"date":"Recent Review","treatment":"Right Tibia Femur Implant Removal Surgery","text":"Namste, Hmra naam pramod sahu hai hm pichale 4 din se NSH Hospital me admit hai yahaper Hmra ilaaz Dr saket mundhada Saheb kar rhe hai, Hmra opretion hua hai Right Tibia Femur implant Removal surgery hui hai saket sir ne hme bola tha opretion ke baad apko aaram ho jayega aur aj hme bahut aaram hai sir apka bahut bahut dhanyawad sir bahut ache hai hme hmari bhasha me samjaye hai ,aur ye hospital ke karmchari b bahut jada ache hai hmlog bahut khush hokar ja rahe hai aur subko bolenge doctor Sahab saket sir ko kuch problem rahi to जरूर bataye ga dhanyawad","initial":"P","avatarBg":"#4caf50"},
     {
       id: 5,
       name: 'Aman',
