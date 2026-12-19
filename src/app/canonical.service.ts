@@ -1,70 +1,169 @@
-import { Injectable, Inject } from '@angular/core';
+
+import { Injectable, Inject, OnDestroy } from '@angular/core';
 import { DOCUMENT } from '@angular/common';
 import { Router, NavigationEnd } from '@angular/router';
-import { filter } from 'rxjs/operators';
+import { filter, Subscription } from 'rxjs';
 
-@Injectable({ providedIn: 'root' })
-export class CanonicalService {
+@Injectable({
+  providedIn: 'root'
+})
+export class CanonicalService implements OnDestroy {
+
   private readonly baseUrl = 'https://drsaketmundhada.com';
-  private started = false;
 
-  // Duplicate URLs -> the one URL Google should index
+  private started = false;
+  private routerSubscription?: Subscription;
+
+  /**
+   * Duplicate URLs -> Main canonical URLs
+   */
   private readonly canonicalOverrides: Record<string, string> = {
     '/home': '/',
 
-    // old category URLs (they redirect, listed here as a safety net)
     '/knee': '/knee-replacement-in-nagpur',
+
     '/shoulder': '/shoulder-replacement-in-nagpur',
+
     '/hip': '/total-hip-replacement-in-nagpur',
+
     '/regenerative': '/prp-therapy-in-nagpur',
+
     '/other-services': '/fracture-and-trauma-treatment-in-nagpur'
   };
 
-  constructor(private router: Router, @Inject(DOCUMENT) private doc: Document) {}
+  /**
+   * Permanently removed unrelated legacy URLs.
+   * These must also return HTTP 410 from the server.
+   */
+  private readonly invalidLegacyPaths = new Set<string>([
+    '/keshavam-city-7',
+    '/keshavam-city-9',
+    '/keshavam-city-10',
+    '/vraj',
+    '/ayodhya',
+    '/location/plots-in-nagpur'
+  ]);
 
+  constructor(
+    private router: Router,
+    @Inject(DOCUMENT) private doc: Document
+  ) {}
+
+  /**
+   * Initialize canonical URL handling.
+   */
   init(): void {
-    if (this.started) return; // avoid duplicate subscriptions
+
+    if (this.started) {
+      return;
+    }
+
     this.started = true;
 
-    this.router.events
-      .pipe(filter((e): e is NavigationEnd => e instanceof NavigationEnd))
-      .subscribe(e => this.setCanonical(e.urlAfterRedirects));
+    // Set canonical for current route.
+    this.setCanonical(this.router.url);
+
+    // Update canonical whenever Angular route changes.
+    this.routerSubscription = this.router.events
+      .pipe(
+        filter(
+          (event): event is NavigationEnd =>
+            event instanceof NavigationEnd
+        )
+      )
+      .subscribe(event => {
+        this.setCanonical(event.urlAfterRedirects);
+      });
+
   }
 
-  private setCanonical(rawUrl: string): void {
-    // remove query string and #fragment
-    let path = rawUrl.split('?')[0].split('#')[0].toLowerCase();
+  /**
+   * Normalize URL path.
+   */
+  private normalizePath(rawUrl: string): string {
 
-    // remove trailing slash (except for home page)
+    let path = rawUrl
+      .split('?')[0]
+      .split('#')[0]
+      .toLowerCase();
+
+    if (!path.startsWith('/')) {
+      path = '/' + path;
+    }
+
+    // Remove trailing slash except homepage.
     if (path.length > 1 && path.endsWith('/')) {
       path = path.slice(0, -1);
     }
 
-    // /location/knee-replacement-specialist-xxx is a duplicate of /knee-replacement-specialist-xxx
-    // (the /location page itself is left alone)
-    if (path.startsWith('/location/')) {
-      path = path.replace('/location', '');
+    return path;
+  }
+
+  /**
+   * Update canonical URL.
+   */
+  private setCanonical(rawUrl: string): void {
+
+    let path = this.normalizePath(rawUrl);
+
+    // Do not assign a Saket canonical to known unrelated legacy URLs.
+    if (this.invalidLegacyPaths.has(path)) {
+      this.removeCanonical();
+      return;
     }
 
-    // duplicate pages -> their main URL
+    // Apply configured canonical overrides.
     if (this.canonicalOverrides[path]) {
       path = this.canonicalOverrides[path];
     }
 
-    const url = this.baseUrl + path; // home becomes https://drsaketmundhada.com/
+    const canonicalUrl = `${this.baseUrl}${path}`;
 
-    // remove any extra canonical tags, keep/create exactly one
-    const existing = Array.from(
-      this.doc.querySelectorAll<HTMLLinkElement>("link[rel='canonical']")
+    // Find existing canonical tags.
+    const canonicalTags = Array.from(
+      this.doc.querySelectorAll<HTMLLinkElement>(
+        'link[rel="canonical"]'
+      )
     );
-    existing.slice(1).forEach(el => el.remove());
 
-    const link: HTMLLinkElement = existing[0] ?? this.doc.createElement('link');
-    link.setAttribute('rel', 'canonical');
-    link.setAttribute('href', url);
+    // Keep only one canonical tag.
+    canonicalTags
+      .slice(1)
+      .forEach(tag => tag.remove());
 
-    if (!existing[0]) {
-      this.doc.head.appendChild(link);
+    // Use existing tag or create a new one.
+    const canonicalLink =
+      canonicalTags[0] ??
+      this.doc.createElement('link');
+
+    canonicalLink.setAttribute('rel', 'canonical');
+    canonicalLink.setAttribute('href', canonicalUrl);
+
+    // Add canonical if it does not exist.
+    if (canonicalTags.length === 0) {
+      this.doc.head.appendChild(canonicalLink);
     }
+
   }
+
+  /**
+   * Remove canonical from known invalid legacy URLs.
+   */
+  private removeCanonical(): void {
+
+    this.doc
+      .querySelectorAll('link[rel="canonical"]')
+      .forEach(tag => tag.remove());
+
+  }
+
+  /**
+   * Unsubscribe when service is destroyed.
+   */
+  ngOnDestroy(): void {
+
+    this.routerSubscription?.unsubscribe();
+
+  }
+
 }
