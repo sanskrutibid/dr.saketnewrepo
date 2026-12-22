@@ -44,8 +44,9 @@ export const routes: Routes = [
     // Must stay ABOVE the ':slug' redirect route and the '**' not-found route.
     { path: 'digital-card', loadComponent: () => import('./digital-card/digital-card.component').then(m => m.DigitalCardComponent) },
 
-    // ===== FAQ page (footer link) =====
-    { path: 'faq', loadComponent: () => import('./faq/faq.component').then(m => m.FaqComponent) },
+    // ===== Questions page (formerly FAQ) =====
+    { path: 'question', loadComponent: () => import('./faq/faq.component').then(m => m.FaqComponent) },
+    { path: 'faq', redirectTo: 'question', pathMatch: 'full' },
 
     // ===== Legal pages (footer links) =====
     { path: 'terms', loadComponent: () => import('./terms/terms.component').then(m => m.TermsComponent) },

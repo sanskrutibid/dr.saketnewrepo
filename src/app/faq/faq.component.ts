@@ -13,7 +13,7 @@ export class FaqComponent implements OnInit {
 
   ngOnInit(): void {
     this.title.setTitle(
-      'FAQs | Dr. Saket Mundhada – Orthopedic Surgeon in Nagpur'
+      'Questions | Dr. Saket Mundhada - Orthopedic Surgeon in Nagpur'
     );
     this.meta.updateTag({
       name: 'description',
