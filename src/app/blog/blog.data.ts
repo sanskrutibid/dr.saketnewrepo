@@ -2633,6 +2633,258 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
       "Bow legs in children are most often a normal part of growing up, and many children improve without any treatment. However, severe, one-sided or worsening bowing, or bowing along with pain, limping or growth problems, should be assessed by an orthopedic specialist.\n\n" +
       "Understanding the cause is the key to choosing the right approach, which may range from simple monitoring to supplements, bracing or surgery.\n\n" +
       "If you are concerned about your child's leg alignment, book an orthopedic consultation with Dr. Saket Mundhada in Nagpur for a proper evaluation."
+  },
+
+
+  // =========================================================
+  // BLOG 9 - CORE DECOMPRESSION FOR HIP AVN
+  // =========================================================
+
+  {
+    id: 'core-decompression-hip-avn-guide',
+    slug: 'core-decompression-hip-avn-guide',
+
+    title:
+      'Core Decompression for Hip AVN: Can Early Treatment Save Your Natural Hip?',
+
+    category: 'Hip Surgery & Care',
+
+    tags: [
+      'Orthopedic surgeon nagpur',
+      'best orthopedic surgeon nagpur',
+      'Best Joint Replacement surgeon Nagpur',
+      'Arthroscopy Specialist Nagpur',
+      'Shoulder Specialist Nagpur',
+      'Best Knee Surgeon Nagpur',
+      'Knee Replacement Surgeon Nagpur',
+      'Hip Replacement surgeon Nagpur',
+      'Sports Injury Specialist Nagpur',
+      'Deformity Correction Surgeon Nagpur',
+      'Trauma Specialist Nagpur',
+      'Joint Preservation Surgeon Nagpur',
+      'PRP and Regenerative Medicine specialist Nagpur',
+      'ACL specialist Nagpur'
+    ],
+
+    author: 'Dr. Saket Mundhada',
+
+    authorTitle: 'Orthopedic & Joint Replacement Specialist',
+
+    date: 'December 22, 2026',
+
+    readTime: '5 min read',
+
+    image: 'assets/images/blog/core-decompression-hip-avn.jpg',
+
+    imageAlt: 'Core decompression treatment for hip AVN in Nagpur',
+
+    imageTitle: 'Dr. Saket Mundhada',
+
+    metaTitle: 'Core Decompression for Hip AVN | Dr. Saket Mundhada',
+
+    metaDescription:
+      'Learn about hip AVN, its early signs, and how core decompression may help preserve your natural hip. Explore procedure, recovery and FAQs.',
+
+    shortDescription:
+      'Hip AVN can lead to collapse of the femoral head. Learn how core decompression may help selected patients with early-stage AVN preserve their natural hip.',
+
+    introduction:
+      'Hip pain can make simple activities like walking, climbing stairs, standing or even sitting uncomfortable. Sometimes, this pain is caused by a condition called Avascular Necrosis (AVN) of the hip.\n\n' +
+      'AVN develops when the blood supply to the hip bone is reduced or interrupted. Without enough blood, the bone starts becoming weak and may gradually get damaged. If the condition is not treated at the right time, the rounded head of the thigh bone can collapse, making hip movement difficult.\n\n' +
+      'The good news is that when hip AVN is diagnosed early, treatments are available that may help save the natural hip joint. One such treatment is Core Decompression Surgery.',
+
+    sections: [
+
+      {
+        heading: 'What Causes Hip AVN?',
+
+        paragraphs: [
+          'The hip joint needs a healthy blood supply to keep the bone strong. When this blood supply gets disturbed, the bone cells may start dying. Sometimes, AVN can also develop without any known reason.',
+          'Some common reasons behind hip AVN include:'
+        ],
+
+        bulletPoints: [
+          'Long-term use of steroid medicines',
+          'Excessive alcohol consumption',
+          'Previous hip injuries or fractures',
+          'Certain blood-related disorders',
+          'Conditions that affect blood circulation'
+        ]
+      },
+
+      {
+        heading: 'What Are the Early Signs of Hip AVN?',
+
+        paragraphs: [
+          'In the beginning, some people may not notice any symptoms. If you experience continuous hip or groin pain, it is important to get it checked rather than ignoring it. As the condition develops, you may experience:'
+        ],
+
+        bulletPoints: [
+          'Pain in the hip or groin area',
+          'Pain while walking or standing for long periods',
+          'Difficulty moving the hip comfortably',
+          'Pain that sometimes spreads towards the thigh or knee',
+          'Limping or discomfort while doing daily activities'
+        ]
+      },
+
+      {
+        heading: 'What Is Core Decompression Treatment?',
+
+        paragraphs: [
+          'Core Decompression is a surgical treatment mainly used for selected patients with early-stage hip AVN, before the hip bone starts collapsing.',
+          'In simple words, the surgeon makes a small hole or channel in the affected area of the hip bone. This helps reduce pressure inside the bone and may support the growth of new blood vessels.',
+          'The main aim is to help the damaged bone heal, reduce pain and protect the natural hip joint for as long as possible.'
+        ]
+      },
+
+      {
+        heading: 'How Is Core Decompression Surgery Performed?',
+
+        paragraphs: [
+          'The procedure is usually performed under anaesthesia. In some cases, the surgeon may also recommend bone grafting or additional biological treatments depending on the condition of the bone.'
+        ],
+
+        subsections: [
+          {
+            title: 'Step 1: Examination and Diagnosis',
+            description:
+              'The doctor checks your symptoms and medical history. MRI and X-rays may be used to understand how much of the hip bone is affected.'
+          },
+          {
+            title: 'Step 2: Creating a Small Opening',
+            description:
+              'A small channel is carefully made in the thigh bone, reaching the affected area of the femoral head.'
+          },
+          {
+            title: 'Step 3: Reducing Pressure',
+            description:
+              'This opening helps reduce pressure inside the affected bone and may encourage better blood flow and natural healing.'
+          },
+          {
+            title: 'Step 4: Recovery and Follow-Up',
+            description:
+              'After surgery, you are monitored and given instructions about walking, weight-bearing and physiotherapy.'
+          }
+        ]
+      },
+
+      {
+        heading: 'Who Can Benefit from Core Decompression?',
+
+        paragraphs: [
+          'This treatment is not suitable for everyone. The doctor needs to check the stage of AVN and the condition of the hip bone before recommending surgery. It may be suitable for patients who:'
+        ],
+
+        bulletPoints: [
+          'Have been diagnosed with early-stage hip AVN',
+          'Have hip pain but no collapse of the femoral head',
+          'Have an affected area of bone that is suitable for this procedure',
+          'Want to explore options that may help preserve their natural hip joint'
+        ]
+      },
+
+      {
+        heading: 'What Are the Benefits of Core Decompression?',
+
+        paragraphs: [
+          'Results are different for every patient, and the procedure cannot guarantee that AVN will stop progressing. For suitable patients, it may offer several benefits:'
+        ],
+
+        bulletPoints: [
+          'Aims to preserve the original hip joint',
+          'May help relieve pain caused by AVN',
+          'May encourage new blood vessel growth and bone repair',
+          'May delay the need for hip replacement in some patients',
+          'Generally less extensive surgery than hip replacement'
+        ]
+      },
+
+      {
+        heading: 'What Is Recovery Like After Surgery?',
+
+        paragraphs: [
+          'Recovery takes time and depends on the condition of the hip bone and your healing process. You may need crutches or a walker for some time to avoid putting too much weight on the operated hip.'
+        ],
+
+        bulletPoints: [
+          'Follow the doctor\'s instructions about walking and weight-bearing',
+          'Do the recommended physiotherapy exercises',
+          'Avoid activities that put excessive pressure on the hip',
+          'Attend regular follow-up appointments',
+          'Return to normal daily activities gradually'
+        ]
+      },
+
+      {
+        heading: 'Can Core Decompression Prevent Hip Replacement?',
+
+        paragraphs: [
+          'Core Decompression aims to preserve the natural hip joint and may delay or prevent hip replacement in some patients with early-stage AVN.',
+          'However, if the hip bone has already collapsed or the joint is severely damaged, Total Hip Replacement may be a more suitable treatment.'
+        ]
+      },
+
+      {
+        heading: 'Where to Consult: SMC Clinic, Nagpur',
+
+        paragraphs: [
+          'If you are experiencing regular hip pain or discomfort while walking, you can consult Dr. Saket Mundhada at SMC Clinic, Nagpur to understand the condition and explore suitable treatment options.'
+        ],
+
+        bulletPoints: [
+          'Location: SMC Clinic, Nagpur (see Google Maps button below)'
+        ]
+      }
+
+    ],
+
+    faqs: [
+      {
+        question: 'What is Core Decompression treatment for hip AVN?',
+        answer:
+          'It is a surgical procedure for selected patients with early-stage hip AVN. A small channel is created in the affected bone to reduce internal pressure and support natural healing.'
+      },
+      {
+        question: 'Is Core Decompression suitable for early-stage hip AVN?',
+        answer:
+          'It may be, especially when the femoral head has not collapsed. The doctor evaluates this through clinical examination and imaging.'
+      },
+      {
+        question: 'Can Core Decompression prevent hip replacement surgery?',
+        answer:
+          'In some patients it may help delay or avoid hip replacement. Results depend on the stage and severity of AVN.'
+      },
+      {
+        question: 'Is Core Decompression surgery painful?',
+        answer:
+          'It is performed under anaesthesia, so you do not feel pain during surgery. Some discomfort afterwards can usually be managed with prescribed medication.'
+      },
+      {
+        question: 'How long does it take to recover after Core Decompression?',
+        answer:
+          'Recovery varies. Many patients need crutches or a walker for several weeks, and the surgeon guides the gradual return to normal activities.'
+      },
+      {
+        question: 'Can I walk normally after Core Decompression surgery?',
+        answer:
+          'Most patients gradually return to walking as the hip heals. Follow weight-bearing restrictions and physiotherapy instructions carefully.'
+      },
+      {
+        question: 'How is Core Decompression different from hip replacement?',
+        answer:
+          'Core Decompression aims to preserve the natural joint in selected early-stage cases. Hip replacement replaces the damaged joint and is generally considered after significant collapse or damage.'
+      },
+      {
+        question: 'When should I consult an orthopaedic specialist for hip AVN?',
+        answer:
+          'If you have persistent hip or groin pain, difficulty walking or discomfort while moving your hip.'
+      }
+    ],
+
+    conclusion:
+      'Hip AVN should not be ignored, especially when symptoms are noticed early. With timely diagnosis and the right treatment, it may be possible to protect the natural hip joint and maintain better mobility.\n\n' +
+      'Core Decompression is one treatment option for selected patients with early-stage AVN. If you are experiencing regular hip pain, consult an orthopaedic specialist to explore suitable treatment options.'
   }
 
 ];
