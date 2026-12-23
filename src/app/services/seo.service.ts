@@ -1,4 +1,4 @@
-﻿// seo.service.ts  -  EK HI FILE. Data (titles/descriptions) upar hai, logic neeche.
+// seo.service.ts  -  EK HI FILE. Data (titles/descriptions) upar hai, logic neeche.
 // Update karna ho to sirf upar ke PAGE_SEO / SERVICE_SEO / DEFAULT_SEO badlo.
 
 import { Inject, Injectable } from '@angular/core';
@@ -495,7 +495,7 @@ export class SeoService {
 
     // 3. New tags
     this.metaService.addTag({ name: 'description', content: seo.description });
-    if (path === '/' || path === '/home') { this.metaService.addTag({ name: 'keywords', content: 'best orthopedic doctor in Nagpur, best orthopedic surgeon in Nagpur, best shoulder surgeon in Nagpur, best knee surgeon in Nagpur, best joint replacement surgeon in Nagpur' }); }
+    { this.metaService.addTag({ name: 'keywords', content: 'best orthopedic doctor in Nagpur, best orthopedic surgeon in Nagpur, best shoulder surgeon in Nagpur, best knee surgeon in Nagpur, best joint replacement surgeon in Nagpur' }); }
     this.metaService.addTag({ property: 'og:title', content: seo.title });
     this.metaService.addTag({ property: 'og:description', content: seo.description });
     this.metaService.addTag({ property: 'og:type', content: ogType });
