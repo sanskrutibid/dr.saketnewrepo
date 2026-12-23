@@ -1,4 +1,3 @@
-
 # ===============================================================
 # Dr. Saket Mundhada - Apache .htaccess
 # Domain: drsaketmundhada.com
@@ -42,8 +41,7 @@ RewriteRule ^location/plots-in-nagpur/?$ - [G,L,NC]
 # ===============================================================
 # 3. REMOVE TRAILING SLASH
 # ===============================================================
-# Old FAQ URL -> New Questions URL
-RewriteRule ^faq/?$ https://drsaketmundhada.com/question [R=301,L]
+
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^(.+)/$ https://drsaketmundhada.com/$1 [R=301,L]
 
@@ -117,6 +115,10 @@ RewriteRule ^blog/([a-z0-9-]+)$ blog/$1.html [L]
 # Fallback to root <slug>.html
 RewriteCond %{DOCUMENT_ROOT}/$1.html -f
 RewriteRule ^blog/([a-z0-9-]+)$ $1.html [L]
+
+# New blog: if its HTML file is not on the server yet, send visitors
+# to the related treatment page (temporary) instead of showing 404
+RewriteRule ^blog/core-decompression-hip-avn-guide/?$ https://drsaketmundhada.com/core-decompression-hip-in-nagpur [R=302,L]
 
 # ===============================================================
 # 7. LOCATION PAGES
