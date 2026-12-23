@@ -1,3 +1,4 @@
+
 # ===============================================================
 # Dr. Saket Mundhada - Apache .htaccess
 # Domain: drsaketmundhada.com
@@ -31,20 +32,17 @@ RewriteRule ^(.*)$ https://drsaketmundhada.com/$1 [R=301,L]
 # ===============================================================
 # URL CONFIGURATION
 # ===============================================================
-
-
-
 # ===============================================================
 # 3. REMOVE TRAILING SLASH
 # ===============================================================
-
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^(.+)/$ https://drsaketmundhada.com/$1 [R=301,L]
 
 # ===============================================================
 # 4. SEO REDIRECTS
 # ===============================================================
-
+# Old FAQ URL -> New Questions URL
+RewriteRule ^faq/?$ https://drsaketmundhada.com/question [R=301,L]
 RewriteCond %{THE_REQUEST} \s/+index\.html[\s?]
 RewriteRule ^index\.html$ https://drsaketmundhada.com/ [R=301,L]
 
@@ -77,6 +75,8 @@ RewriteRule ^prp-in-nagpur/?$ https://drsaketmundhada.com/prp-therapy-in-nagpur 
 # ===============================================================
 # 6. BLOG URLS
 # ===============================================================
+# Temporary redirect for old core decompression blog URL
+RewriteRule ^blog/core-decompression-hip-avn-guide/?$ https://drsaketmundhada.com/core-decompression-hip-in-nagpur [R=302,L]
 
 # Old long-title blog addresses -> short slugs
 
@@ -112,18 +112,12 @@ RewriteRule ^blog/([a-z0-9-]+)$ blog/$1.html [L]
 RewriteCond %{DOCUMENT_ROOT}/$1.html -f
 RewriteRule ^blog/([a-z0-9-]+)$ $1.html [L]
 
-# New blog: if its HTML file is not on the server yet, send visitors
-# to the related treatment page (temporary) instead of showing 404
-RewriteRule ^blog/core-decompression-hip-avn-guide/?$ https://drsaketmundhada.com/core-decompression-hip-in-nagpur [R=302,L]
-
 # ===============================================================
 # 7. LOCATION PAGES
 # ===============================================================
-
 RewriteRule ^(location/)?knee-replacement-specialist-nagpur/?$ https://drsaketmundhada.com/knee-replacement-in-nagpur [R=301,L]
 
 RewriteRule ^location/(knee-replacement-specialist-near-[a-z-]+-nagpur)/?$ https://drsaketmundhada.com/$1 [R=301,L]
-
 # ===============================================================
 # 8. LEGACY CATEGORY URLS WITH ?tab=N
 # ===============================================================
@@ -211,8 +205,6 @@ RewriteRule ^other-services$ https://drsaketmundhada.com/fracture-and-trauma-tre
 # ===============================================================
 # 9. PRERENDERED PAGES
 # ===============================================================
-
-RewriteRule ^location/$ https://drsaketmundhada.com/location [R=301,L]
 
 # Serve page's own .html file if it exists
 RewriteCond %{REQUEST_FILENAME}.html -f
