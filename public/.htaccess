@@ -30,14 +30,10 @@ RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^(.*)$ https://drsaketmundhada.com/$1 [R=301,L]
 
 # ===============================================================
-# 2. PERMANENTLY REMOVED OLD MUKUNDA URLS
-# HTTP 410 = GONE
-# Only keep these rules if these URLs are permanently removed.
+# URL CONFIGURATION
 # ===============================================================
 
-RewriteRule ^(keshavam-city-7|keshavam-city-9|keshavam-city-10|vraj|ayodhya)/?$ - [G,L,NC]
 
-RewriteRule ^location/plots-in-nagpur/?$ - [G,L,NC]
 
 # ===============================================================
 # 3. REMOVE TRAILING SLASH
