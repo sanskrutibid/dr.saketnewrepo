@@ -76,7 +76,7 @@ const UNIQUE_SERVICE_TITLES = true;
 const DEFAULT_SEO: PageSeo = {
   title: 'Best Orthopedic Doctor in Nagpur | Dr. Saket Mundhada',
   description:
-    'Best orthopedic surgeon in Nagpur for knee, shoulder & joint replacement: Dr. Saket Mundhada, 13+ years, 2,000+ joint replacements. Book now!'
+    'Best orthopedic surgeon in Nagpur for knee, shoulder & joint replacement: Dr. Saket Mundhada, 15+ years, 2,000+ joint replacements. Book now!'
 };
 
 // ---------- EXACT-URL PAGES ----------
@@ -89,7 +89,7 @@ const PAGE_SEO: { [path: string]: PageSeo } = {
   '/about': {
     title: 'About Dr. Saket Mundhada | Orthopedic Surgeon, Nagpur',
     description:
-      'MBBS, MS Orthopedics (KEM Mumbai), FARS. 13+ years of experience in joint replacement, arthroscopy and sports medicine in Nagpur.'
+      'MBBS, MS Orthopedics (KEM Mumbai), FARS. 15+ years of experience in joint replacement, arthroscopy and sports medicine in Nagpur.'
   },
   '/location': {
     title: 'Clinic Locations in Nagpur | Dr. Saket Mundhada',
@@ -302,7 +302,7 @@ const CATEGORY_SEO: CategorySeo[] = [
     seo: {
       title: 'Hip Replacement Surgeon in Nagpur | Dr. Saket Mundhada',
       description:
-        'Total hip replacement, hemi replacement, AVN hip and core decompression in Nagpur, by a surgeon with 13+ years in joint replacement.'
+        'Total hip replacement, hemi replacement, AVN hip and core decompression in Nagpur, by a surgeon with 15+ years in joint replacement.'
     }
   },
   {
@@ -425,8 +425,8 @@ export class SeoService {
       return {
         title: `${name} | Dr. Saket Mundhada`,
         description: area
-          ? `Knee replacement specialist for patients near ${area}, Nagpur. Dr. Saket Mundhada, 13+ years and 2,000+ joint replacements. Call ${PHONE}.`
-          : `Knee replacement specialist in Nagpur. Dr. Saket Mundhada, 13+ years and 2,000+ joint replacements. Call ${PHONE}.`
+          ? `Knee replacement specialist for patients near ${area}, Nagpur. Dr. Saket Mundhada, 15+ years and 2,000+ joint replacements. Call ${PHONE}.`
+          : `Knee replacement specialist in Nagpur. Dr. Saket Mundhada, 15+ years and 2,000+ joint replacements. Call ${PHONE}.`
       };
     }
 

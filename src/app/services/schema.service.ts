@@ -30,7 +30,7 @@ const DOCTOR = {
   phone: '+918518881929',
   specialty: 'https://schema.org/Orthopedic',
   description:
-    'Orthopedic and joint replacement surgeon in Nagpur with over 13 years of practice. MBBS, MS Orthopedics (KEM Mumbai), FARS. Knee, hip and shoulder replacement, arthroscopy, sports injuries and trauma.',
+    'Orthopedic and joint replacement surgeon in Nagpur with over 15 years of practice. MBBS, MS Orthopedics (KEM Mumbai), FARS. Knee, hip and shoulder replacement, arthroscopy, sports injuries and trauma.',
   alumniOf: 'Seth G.S. Medical College and KEM Hospital, Mumbai',
   credentials: [
     { category: 'degree', name: 'MBBS' },

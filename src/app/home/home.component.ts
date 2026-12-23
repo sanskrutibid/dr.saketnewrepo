@@ -430,7 +430,7 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
 
   /*
    * Counters: only figures the site already uses elsewhere
-   * (13+ years, 2,000+ joint replacements, 800+ arthroscopies).
+   * (15+ years, 2,000+ joint replacements, 800+ arthroscopies).
    * Awards and "happy patients" counters removed (no source).
    * Final values are the initial values so the prerendered HTML
    * prints the real number; the count-up runs in the browser only.
@@ -439,8 +439,8 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
   stats = [
     {
       label: 'Years in Practice',
-      target: 13,
-      currentValue: 13,
+      target: 15,
+      currentValue: 15,
       icon: 'fas fa-award'
     },
     {
@@ -474,8 +474,8 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
     {
       image: 'assets/images/r-1.png',
       title: 'Years in practice',
-      target: 13,
-      current: 13
+      target: 15,
+      current: 15
     },
     {
       image: 'assets/images/r-3.png',
