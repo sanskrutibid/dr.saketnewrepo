@@ -1,4 +1,4 @@
-// seo.service.ts  -  EK HI FILE. Data (titles/descriptions) upar hai, logic neeche.
+﻿// seo.service.ts  -  EK HI FILE. Data (titles/descriptions) upar hai, logic neeche.
 // Update karna ho to sirf upar ke PAGE_SEO / SERVICE_SEO / DEFAULT_SEO badlo.
 
 import { Inject, Injectable } from '@angular/core';
@@ -76,55 +76,55 @@ const UNIQUE_SERVICE_TITLES = true;
 const DEFAULT_SEO: PageSeo = {
   title: 'Best Orthopedic Doctor in Nagpur | Dr. Saket Mundhada',
   description:
-    'Dr. Saket Mundhada, orthopedic surgeon in Nagpur, with 13+ years of experience, 2,000+ joint replacements and 800+ arthroscopies. Book now!'
+    'Best orthopedic surgeon in Nagpur for knee, shoulder & joint replacement: Dr. Saket Mundhada, 13+ years, 2,000+ joint replacements. Book now!'
 };
 
 // ---------- EXACT-URL PAGES ----------
 const PAGE_SEO: { [path: string]: PageSeo } = {
   '/services': {
-    title: 'Orthopaedic Services in Nagpur | Dr. Saket Mundhada',
+    title: 'Orthopedic Services in Nagpur | Dr. Saket Mundhada',
     description:
       'Knee, hip and shoulder replacement, arthroscopy, PRP and regenerative treatment, trauma, foot, ankle and hand surgery in Nagpur by Dr. Saket Mundhada.'
   },
   '/about': {
-    title: 'About Dr. Saket Mundhada | Orthopaedic Surgeon, Nagpur',
+    title: 'About Dr. Saket Mundhada | Orthopedic Surgeon, Nagpur',
     description:
-      'MBBS, MS Orthopaedics (KEM Mumbai), FARS. 13+ years of experience in joint replacement, arthroscopy and sports medicine in Nagpur.'
+      'MBBS, MS Orthopedics (KEM Mumbai), FARS. 13+ years of experience in joint replacement, arthroscopy and sports medicine in Nagpur.'
   },
   '/location': {
     title: 'Clinic Locations in Nagpur | Dr. Saket Mundhada',
     description:
-      'Consulting at SMC Orthopaedic SuperSpeciality Centre, Ganeshpeth, and NSH Hospital, Nagpur. Timings and directions.'
+      'Consulting at SMC Orthopedic SuperSpeciality Centre, Ganeshpeth, and NSH Hospital, Nagpur. Timings and directions.'
   },
   '/gallery': {
     title: 'Clinic & Surgery Gallery | Dr. Saket Mundhada, Nagpur',
     description:
-      'Explore photos of SMC Orthopaedic SuperSpeciality Centre, Nagpur, showcasing its modern facilities and patient care services.'
+      'Explore photos of SMC Orthopedic SuperSpeciality Centre, Nagpur, showcasing its modern facilities and patient care services.'
   },
   '/blog': {
-    title: 'Orthopaedic Health Articles | Dr. Saket Mundhada',
+    title: 'Orthopedic Health Articles | Dr. Saket Mundhada',
     description:
-      'Articles on knee pain, joint replacement recovery, sports injuries and when surgery is actually needed, written by an orthopaedic surgeon in Nagpur.'
+      'Articles on knee pain, joint replacement recovery, sports injuries and when surgery is actually needed, written by an orthopedic surgeon in Nagpur.'
   },
   '/contact': {
-    title: 'Contact Dr. Saket Mundhada | Orthopaedic Surgeon, Nagpur',
+    title: 'Contact Dr. Saket Mundhada | Orthopedic Surgeon, Nagpur',
     description:
-      'Call +91 85188 81929 or visit SMC Orthopaedic SuperSpeciality Centre, Model Mill Square, Ganeshpeth, Nagpur. Mon to Sat: clinic 5 to 8:30 PM, NSH Hospital 11 AM to 4 PM.'
+      'Call +91 85188 81929 or visit SMC Orthopedic SuperSpeciality Centre, Model Mill Square, Ganeshpeth, Nagpur. Mon to Sat: clinic 5 to 8:30 PM, NSH Hospital 11 AM to 4 PM.'
   },
   '/appointment': {
     title: 'Book an Appointment | Dr. Saket Mundhada, Nagpur',
     description:
-      'Book a consultation with Dr. Saket Mundhada, orthopaedic and joint replacement surgeon, Nagpur. Monday to Saturday: clinic 5 to 8:30 PM, NSH Hospital 11 AM to 4 PM.'
+      'Book a consultation with Dr. Saket Mundhada, orthopedic and joint replacement surgeon, Nagpur. Monday to Saturday: clinic 5 to 8:30 PM, NSH Hospital 11 AM to 4 PM.'
   },
   '/terms': {
     title: 'Terms and Conditions | Dr. Saket Mundhada',
     description:
-      'Terms of use for the website of Dr. Saket Mundhada, orthopaedic and joint replacement surgeon in Nagpur.'
+      'Terms of use for the website of Dr. Saket Mundhada, orthopedic and joint replacement surgeon in Nagpur.'
   },
   '/privacy': {
     title: 'Privacy Policy | Dr. Saket Mundhada',
     description:
-      'Privacy policy for the website of Dr. Saket Mundhada, orthopaedic and joint replacement surgeon in Nagpur.'
+      'Privacy policy for the website of Dr. Saket Mundhada, orthopedic and joint replacement surgeon in Nagpur.'
   }
 };
 
@@ -227,7 +227,7 @@ const SERVICE_SEO: { [slug: string]: PageSeo } = {
   'pelvi-acetabular-fracture-treatment-in-nagpur': {
     title: 'Pelvi-Acetabular Fracture Treatment in Nagpur | Dr. Saket Mundhada',
     description:
-      'Get pelvi-acetabular fracture treatment in Nagpur with Dr. Saket Mundhada. Explore specialized orthopaedic care for pelvic injuries and recovery support.'
+      'Get pelvi-acetabular fracture treatment in Nagpur with Dr. Saket Mundhada. Explore specialized orthopedic care for pelvic injuries and recovery support.'
   },
   'core-decompression-hip-in-nagpur': {
     title: 'Core Decompression Hip Surgery in Nagpur | Dr. Saket Mundhada',
@@ -254,24 +254,24 @@ const SERVICE_SEO: { [slug: string]: PageSeo } = {
   'adipose-stem-cell-therapy-in-nagpur': {
     title: 'Adipose Stem Cell Therapy in Nagpur | Dr. Saket Mundhada',
     description:
-      'Explore adipose stem cell therapy in Nagpur with Dr. Saket Mundhada. Learn about this treatment approach for joint conditions and personalized orthopaedic care.'
+      'Explore adipose stem cell therapy in Nagpur with Dr. Saket Mundhada. Learn about this treatment approach for joint conditions and personalized orthopedic care.'
   },
 
   // ---------- TRAUMA, FOOT, ANKLE, PAEDIATRIC, SPINE, HAND ----------
   'fracture-and-trauma-treatment-in-nagpur': {
     title: 'Fracture and Trauma Treatment in Nagpur | Dr. Saket Mundhada',
     description:
-      'Get fracture and trauma treatment in Nagpur with Dr. Saket Mundhada. Explore specialized orthopaedic care for bone injuries, fractures and recovery needs.'
+      'Get fracture and trauma treatment in Nagpur with Dr. Saket Mundhada. Explore specialized orthopedic care for bone injuries, fractures and recovery needs.'
   },
   'foot-and-ankle-treatment-in-nagpur': {
     title: 'Foot and Ankle Treatment in Nagpur | Dr. Saket Mundhada',
     description:
-      'Find foot and ankle treatment in Nagpur with Dr. Saket Mundhada. Explore specialized orthopaedic care for injuries, joint pain and improved mobility.'
+      'Find foot and ankle treatment in Nagpur with Dr. Saket Mundhada. Explore specialized orthopedic care for injuries, joint pain and improved mobility.'
   },
   'paediatric-orthopaedics-in-nagpur': {
-    title: 'Paediatric Orthopaedics in Nagpur | Dr. Saket Mundhada',
+    title: 'Paediatric Orthopedics in Nagpur | Dr. Saket Mundhada',
     description:
-      'Find paediatric orthopaedic care in Nagpur with Dr. Saket Mundhada. Explore specialized treatment for children\'s bone, joint and musculoskeletal conditions.'
+      'Find paediatric orthopedic care in Nagpur with Dr. Saket Mundhada. Explore specialized treatment for children\'s bone, joint and musculoskeletal conditions.'
   },
   'non-operative-spine-treatment-in-nagpur': {
     title: 'Non-Operative Spine Treatment in Nagpur | Dr. Saket Mundhada',
@@ -316,7 +316,7 @@ const CATEGORY_SEO: CategorySeo[] = [
   {
     slugs: REGENERATIVE_SLUGS,
     seo: {
-      title: 'PRP & Regenerative Orthopaedics in Nagpur | Dr. Saket Mundhada',
+      title: 'PRP & Regenerative Orthopedics in Nagpur | Dr. Saket Mundhada',
       description:
         'PRP, GFC, GOLDIC and adipose stem cell therapy for joint pain in Nagpur. Non surgical options explained honestly.'
     }
@@ -326,7 +326,7 @@ const CATEGORY_SEO: CategorySeo[] = [
     seo: {
       title: 'Trauma, Foot, Ankle & Hand Surgery in Nagpur',
       description:
-        'Fracture and trauma care, foot and ankle surgery, paediatric orthopaedics, non-operative spine treatment and hand microsurgery in Nagpur.'
+        'Fracture and trauma care, foot and ankle surgery, paediatric orthopedics, non-operative spine treatment and hand microsurgery in Nagpur.'
     }
   }
 ];
@@ -360,7 +360,7 @@ export function ogImageFor(path: string): string {
 }
 
 interface BlogSeo extends PageSeo {
-  path: string;   // e.g. '/my-post'
+  path: string;   // e.g. '/blog/my-post'
   image: string;  // absolute URL
 }
 
@@ -392,7 +392,7 @@ export class SeoService {
    */
   setBlogSeo(p: { slug: string; title: string; description: string; image: string }): void {
     this.blogSeo = {
-      path: `/${p.slug}`,
+      path: `/blog/${p.slug}`,   // CHANGED: pehle `/${p.slug}` tha
       title: p.title,
       description: p.description,
       image: p.image
@@ -445,25 +445,22 @@ export class SeoService {
   updateSeo(url: string): void {
     const currentPath = cleanPath(url);
 
-    // Blog posts live at /<slug>: use what the blog-detail component set
+    // CHANGED: Blog posts live at /blog/<slug>: use what the blog-detail component set
     if (this.blogSeo && this.blogSeo.path === currentPath) {
       this.apply(currentPath, this.blogSeo, this.blogSeo.image, 'article');
       return;
     }
 
-    // Old /blog/<slug> addresses: fall back to a title built from the slug
+    // /blog/<slug> addresses before the blog-detail component has set its SEO:
+    // fall back to a title built from the slug
     if (currentPath.startsWith('/blog/')) {
-      if (this.blogSeo && this.blogSeo.path === currentPath) {
-        this.apply(currentPath, this.blogSeo, this.blogSeo.image, 'article');
-      } else {
-        const name = this.nameFromSlug(currentPath.replace('/blog/', ''));
-        this.apply(
-          currentPath,
-          { title: `${name} | Dr. Saket Mundhada`, description: DEFAULT_SEO.description },
-          DEFAULT_OG_IMAGE,
-          'article'
-        );
-      }
+      const name = this.nameFromSlug(currentPath.replace('/blog/', ''));
+      this.apply(
+        currentPath,
+        { title: `${name} | Dr. Saket Mundhada`, description: DEFAULT_SEO.description },
+        DEFAULT_OG_IMAGE,
+        'article'
+      );
       return;
     }
 
@@ -476,7 +473,7 @@ export class SeoService {
 
     // 1. Remove ALL old description / social tags (including duplicates from index.html)
     [
-      'meta[name="description"]',
+      'meta[name="description"]', 'meta[name="keywords"]',
       'meta[property="og:title"]',
       'meta[property="og:description"]',
       'meta[property="og:type"]',
@@ -498,6 +495,7 @@ export class SeoService {
 
     // 3. New tags
     this.metaService.addTag({ name: 'description', content: seo.description });
+    if (path === '/' || path === '/home') { this.metaService.addTag({ name: 'keywords', content: 'best orthopedic doctor in Nagpur, best orthopedic surgeon in Nagpur, best shoulder surgeon in Nagpur, best knee surgeon in Nagpur, best joint replacement surgeon in Nagpur' }); }
     this.metaService.addTag({ property: 'og:title', content: seo.title });
     this.metaService.addTag({ property: 'og:description', content: seo.description });
     this.metaService.addTag({ property: 'og:type', content: ogType });
