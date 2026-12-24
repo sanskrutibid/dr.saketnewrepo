@@ -365,7 +365,7 @@ export class SchemaService {
       '@id': ID_CLINIC,
       name: CLINIC.name,
       description: CLINIC.description,
-      url: `${SITE}/location`,
+      url: `${SITE}/`,
       image: CLINIC.image,
       telephone: DOCTOR.phone,
       medicalSpecialty: DOCTOR.specialty,
@@ -415,7 +415,6 @@ export class SchemaService {
       add('Services', `${SITE}/services`);
       add(SERVICE_INFO[last].name, pageUrl);
     } else if (/specialist/.test(last)) {
-      add('Locations', `${SITE}/location`);
       add(this.nameFromSlug(last), pageUrl);
     } else {
       add(this.nameFromSlug(last), pageUrl);

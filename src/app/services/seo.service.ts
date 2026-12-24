@@ -472,7 +472,8 @@ export class SeoService {
   }
 
   private apply(path: string, seo: PageSeo, image: string, ogType: string): void {
-    const pageUrl = path === '/' ? `${SITE}/` : `${SITE}${path}`;
+   const canonicalPath = canonicalPathFor(path);
+   const pageUrl = canonicalPath === '/' ? `${SITE}/` : `${SITE}${canonicalPath}`;
     const customImage = image !== DEFAULT_OG_IMAGE;
 
     // 1. Remove ALL old description / social tags (including duplicates from index.html)

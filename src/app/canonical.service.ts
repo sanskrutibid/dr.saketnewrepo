@@ -117,6 +117,11 @@ export class CanonicalService implements OnDestroy {
       path = this.canonicalOverrides[path];
     }
 
+    // Normalize location specialist URLs.
+    if (path.startsWith('/location/') && path.includes('specialist')) {
+      path = path.replace('/location', '');
+    }
+
     const canonicalUrl = `${this.baseUrl}${path}`;
 
     // Find existing canonical tags.
