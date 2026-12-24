@@ -109,6 +109,7 @@ export const routes: Routes = [
     { path: 'location/knee-replacement-specialist-near-ramdaspeth-nagpur', loadComponent: () => import('./location/knee-replacement-specialist-near-ramdaspeth-nagpur/knee-replacement-specialist-near-ramdaspeth-nagpur.component').then(m => m.KneeReplacementSpecialistNearRamdaspethNagpurComponent) },
     { path: 'knee-replacement-specialist-near-ramdaspeth-nagpur', loadComponent: () => import('./location/knee-replacement-specialist-near-ramdaspeth-nagpur/knee-replacement-specialist-near-ramdaspeth-nagpur.component').then(m => m.KneeReplacementSpecialistNearRamdaspethNagpurComponent) },
 
+    
     { path: 'location/knee-replacement-specialist-near-bajaj-nagar-nagpur', loadComponent: () => import('./location/knee-replacement-specialist-near-bajaj-nagar-nagpur/knee-replacement-specialist-near-bajaj-nagar-nagpur.component').then(m => m.KneeReplacementSpecialistNearBajajNagarNagpurComponent) },
     { path: 'knee-replacement-specialist-near-bajaj-nagar-nagpur', loadComponent: () => import('./location/knee-replacement-specialist-near-bajaj-nagar-nagpur/knee-replacement-specialist-near-bajaj-nagar-nagpur.component').then(m => m.KneeReplacementSpecialistNearBajajNagarNagpurComponent) },
 
