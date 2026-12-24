@@ -19,7 +19,7 @@
       "image": "https://drsaketmundhada.com/assets/images/dr.png",
       "telephone": "+918518881929",
       "description": "Orthopedic and joint replacement surgeon in Nagpur with over 15 years of practice. MBBS, MS Orthopedics (KEM Mumbai), FARS. Knee, hip and shoulder replacement, arthroscopy, sports injuries and trauma.",
-      "medicalSpecialty": "https://schema.org/Orthopedic",
+      "medicalSpecialty": "https://schema.org/Musculoskeletal",
       "alumniOf": {
         "@type": "CollegeOrUniversity",
         "name": "Seth G.S. Medical College and KEM Hospital, Mumbai"
@@ -60,7 +60,7 @@
       "url": "https://drsaketmundhada.com/location",
       "image": "https://drsaketmundhada.com/assets/images/Image-6.jpeg",
       "telephone": "+918518881929",
-      "medicalSpecialty": "https://schema.org/Orthopedic",
+      "medicalSpecialty": "https://schema.org/Musculoskeletal",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Model Mill Square, opposite Gajanan Mandir, near Ganeshpeth Police Station, Ganeshpeth",

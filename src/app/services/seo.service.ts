@@ -81,6 +81,10 @@ const DEFAULT_SEO: PageSeo = {
 
 // ---------- EXACT-URL PAGES ----------
 const PAGE_SEO: { [path: string]: PageSeo } = {
+  '/digital-card': {
+    title: 'Digital Card | Dr. Saket Mundhada, Orthopedic Surgeon in Nagpur',
+    description: "View the digital contact card of Dr. Saket Mundhada, including clinic details and appointment contact information in Nagpur."
+  },
   '/services': {
     title: 'Orthopedic Services in Nagpur | Dr. Saket Mundhada',
     description:

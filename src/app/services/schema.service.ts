@@ -28,7 +28,7 @@ const DOCTOR = {
   alternateName: ['Dr. Saket G. Mundhada', 'Dr. Saket Ghanshyam Mundhada'],
   jobTitle: 'Orthopedic and Joint Replacement Surgeon',
   phone: '+918518881929',
-  specialty: 'https://schema.org/Orthopedic',
+  specialty: 'https://schema.org/Musculoskeletal',
   description:
     'Orthopedic and joint replacement surgeon in Nagpur with over 15 years of practice. MBBS, MS Orthopedics (KEM Mumbai), FARS. Knee, hip and shoulder replacement, arthroscopy, sports injuries and trauma.',
   alumniOf: 'Seth G.S. Medical College and KEM Hospital, Mumbai',
