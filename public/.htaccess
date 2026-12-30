@@ -19,6 +19,15 @@ ErrorDocument 404 /404.html
 <IfModule mod_rewrite.c>
 
 RewriteEngine On
+RewriteRule ^blog/knee-replacement-guide/?$ https://drsaketmundhada.com/blog/a-complete-guide-to-treatment-surgery-and-recovery [R=301,L]
+RewriteRule ^blog/prp-regenerative-treatment-guide/?$ https://drsaketmundhada.com/blog/can-your-own-blood-help-support-healing [R=301,L]
+RewriteRule ^blog/shoulder-replacement-guide/?$ https://drsaketmundhada.com/blog/when-pain-starts-limiting-your-everyday-life [R=301,L]
+RewriteRule ^blog/meniscus-tear-guide/?$ https://drsaketmundhada.com/blog/causes-symptoms-diagnosis-treatment-and-recovery [R=301,L]
+RewriteRule ^blog/hip-replacement-surgery-guide/?$ https://drsaketmundhada.com/blog/early-signs-and-treatment-options-in-nagpur [R=301,L]
+RewriteRule ^blog/fracture-treatment-guide/?$ https://drsaketmundhada.com/blog/types-treatment-options-and-recovery [R=301,L]
+RewriteRule ^blog/foot-and-ankle-pain-guide/?$ https://drsaketmundhada.com/blog/when-to-stop-waiting-and-see-a-specialist [R=301,L]
+RewriteRule ^blog/bow-legs-in-children-guide/?$ https://drsaketmundhada.com/blog/causes-symptoms-and-treatment-options [R=301,L]
+RewriteRule ^blog/core-decompression-hip-avn-guide/?$ https://drsaketmundhada.com/blog/can-early-treatment-save-your-natural-hip [R=301,L]
 RewriteBase /
 
 # ===============================================================

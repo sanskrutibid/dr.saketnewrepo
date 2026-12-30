@@ -58,7 +58,7 @@ export class BlogService {
 
   /**
    * The blog's own short slug. Each article lives at /blog/<slug>
-   * (for example /blog/knee-replacement-guide).
+   * (for example /blog/a-complete-guide-to-treatment-surgery-and-recovery).
    */
   getBlogSlug(blog: BlogPost): string {
     return blog.slug;
@@ -66,13 +66,13 @@ export class BlogService {
 
   /** Each guide links to its treatment page, and that page links back (see service-faq). */
   private readonly guideToTreatment: Record<string, { label: string; path: string }> = {
-    'knee-replacement-guide': { label: 'Knee replacement in Nagpur', path: '/knee-replacement-in-nagpur' },
-    'prp-regenerative-treatment-guide': { label: 'PRP therapy in Nagpur', path: '/prp-therapy-in-nagpur' },
-    'shoulder-replacement-guide': { label: 'Shoulder replacement in Nagpur', path: '/shoulder-replacement-in-nagpur' },
-    'meniscus-tear-guide': { label: 'Meniscus tear treatment in Nagpur', path: '/meniscus-tear-treatment-in-nagpur' },
-    'fracture-treatment-guide': { label: 'Fracture and trauma treatment in Nagpur', path: '/fracture-and-trauma-treatment-in-nagpur' },
-    'hip-replacement-surgery-guide': { label: 'Total hip replacement in Nagpur', path: '/total-hip-replacement-in-nagpur' },
-    'foot-and-ankle-pain-guide': { label: 'Foot and ankle treatment in Nagpur', path: '/foot-and-ankle-treatment-in-nagpur' }
+    'a-complete-guide-to-treatment-surgery-and-recovery': { label: 'Knee replacement in Nagpur', path: '/knee-replacement-in-nagpur' },
+    'can-your-own-blood-help-support-healing': { label: 'PRP therapy in Nagpur', path: '/prp-therapy-in-nagpur' },
+    'when-pain-starts-limiting-your-everyday-life': { label: 'Shoulder replacement in Nagpur', path: '/shoulder-replacement-in-nagpur' },
+    'causes-symptoms-diagnosis-treatment-and-recovery': { label: 'Meniscus tear treatment in Nagpur', path: '/meniscus-tear-treatment-in-nagpur' },
+    'types-treatment-options-and-recovery': { label: 'Fracture and trauma treatment in Nagpur', path: '/fracture-and-trauma-treatment-in-nagpur' },
+    'early-signs-and-treatment-options-in-nagpur': { label: 'Total hip replacement in Nagpur', path: '/total-hip-replacement-in-nagpur' },
+    'when-to-stop-waiting-and-see-a-specialist': { label: 'Foot and ankle treatment in Nagpur', path: '/foot-and-ankle-treatment-in-nagpur' }
   };
 
   getTreatmentLink(guideSlug: string): { label: string; path: string } | undefined {

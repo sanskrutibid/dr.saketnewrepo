@@ -8,7 +8,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
   {
     id: 'knee-replacement-guide',
-    slug: 'knee-replacement-guide',
+    slug: 'a-complete-guide-to-treatment-surgery-and-recovery',
 
     title: 'Knee Replacement: A Complete Guide to Treatment, Surgery and Recovery',
 
@@ -296,7 +296,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
 
   {
     id: 'prp-regenerative-treatment-guide',
-    slug: 'prp-regenerative-treatment-guide',
+    slug: 'can-your-own-blood-help-support-healing',
 
     title:
       "PRP Regenerative Treatment: Can Your Own Blood Help Support Healing?",
@@ -640,7 +640,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
 
   {
     id: 'shoulder-replacement-guide',
-    slug: 'shoulder-replacement-guide',
+    slug: 'when-pain-starts-limiting-your-everyday-life',
 
     title:
       "Shoulder Replacement: When Pain Starts Limiting Your Everyday Life",
@@ -960,7 +960,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
 
   {
     id: 'meniscus-tear-guide',
-    slug: 'meniscus-tear-guide',
+    slug: 'causes-symptoms-diagnosis-treatment-and-recovery',
 
     title:
       "Meniscus Tear: Causes, Symptoms, Diagnosis, Treatment and Recovery",
@@ -1373,7 +1373,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
 
   {
     id: 'hip-replacement-surgery-guide',
-    slug: 'hip-replacement-surgery-guide',
+    slug: 'early-signs-and-treatment-options-in-nagpur',
 
     title:
       "When Do You Need Hip Replacement Surgery? Early Signs and Treatment Options in Nagpur",
@@ -1695,7 +1695,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
 
   {
     id: 'fracture-treatment-guide',
-    slug: 'fracture-treatment-guide',
+    slug: 'types-treatment-options-and-recovery',
 
     title:
       "Fracture Treatment in Nagpur: Types, Treatment Options and Recovery",
@@ -2013,7 +2013,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
 
   {
     id: 'foot-and-ankle-pain-guide',
-    slug: 'foot-and-ankle-pain-guide',
+    slug: 'when-to-stop-waiting-and-see-a-specialist',
 
     title:
       "Foot and Ankle Pain: When to Stop Waiting and See a Specialist",
@@ -2249,7 +2249,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
 
   {
     id: 'bow-legs-in-children-guide',
-    slug: 'bow-legs-in-children-guide',
+    slug: 'causes-symptoms-and-treatment-options',
 
     title:
       "Bow Legs in Children: Causes, Symptoms and Treatment Options",
@@ -2642,7 +2642,7 @@ If knee pain is affecting your mobility or quality of life, an evaluation by an 
 
   {
     id: 'core-decompression-hip-avn-guide',
-    slug: 'core-decompression-hip-avn-guide',
+    slug: 'can-early-treatment-save-your-natural-hip',
 
     title:
       'Core Decompression for Hip AVN: Can Early Treatment Save Your Natural Hip?',
